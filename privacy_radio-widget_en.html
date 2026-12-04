@@ -3,9 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Privacy Policy - Radio Widget</title>
-  <meta name="description" content="Privacy policy for the Radio Widget browser extension by rheysoft. We collect no personal data.">
+  <title>Privacy Policy - Radio Widget | rheysoft</title>
+  <meta name="description" content="Privacy policy for the Radio Widget browser extension by rheysoft: what is stored on your device and which requests the extension makes.">
   <meta name="referrer" content="no-referrer">
+  <link rel="alternate" hreflang="de" href="/privacy_radio-widget_de.html">
   <link rel="icon" href="/assets/brand/favicon-lozenge.ico" sizes="any" />
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/brand/lozenge-icon-32.png" />
   <link rel="icon" type="image/png" sizes="16x16" href="/assets/brand/lozenge-icon-16.png" />
@@ -14,7 +15,6 @@
   <link rel="stylesheet" href="/fonts.css">
   <link rel="stylesheet" href="/assets/css/site.css">
   <style>
-    html { scroll-behavior: smooth; }
     strong { color: var(--text); font-weight: 600; }
     code {
       font-family: var(--mono);
@@ -24,6 +24,21 @@
       padding: 1px 6px;
       border-radius: 3px;
       color: var(--accent2);
+    }
+    .lang-nav {
+      display: flex; flex-wrap: wrap; gap: 0.75rem;
+      margin-bottom: 2.5rem;
+      font-family: var(--mono); font-size: 0.75rem;
+    }
+    .meta-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--accent);
+      border-radius: 0 6px 6px 0;
+      padding: 1rem 1.25rem;
+      margin-bottom: 2rem;
+      font-family: var(--mono); font-size: 0.8rem;
+      color: var(--text-dim);
     }
     .tldr {
       background: var(--surface);
@@ -58,8 +73,16 @@
     }
     @media (max-width: 600px) {
       table { font-size: 13px; }
-      th, td { padding: 8px 8px; }
       .table-scroll { overflow-x: auto; }
+      .table-scroll table, .table-scroll tbody,
+      .table-scroll tr, .table-scroll td { display: block; width: 100%; }
+      .table-scroll thead {
+        position: absolute; width: 1px; height: 1px; overflow: hidden;
+        clip-path: inset(50%); white-space: nowrap;
+      }
+      .table-scroll tr { padding: 0.75rem 0; border-bottom: 1px solid var(--border); }
+      .table-scroll td { border: 0; padding: 0.15rem 0; overflow-wrap: break-word; }
+      .table-scroll td:first-child { font-weight: 600; color: var(--accent2); }
     }
   </style>
 </head>
@@ -78,161 +101,185 @@
 
 <main>
 
+<nav class="lang-nav" aria-label="Sprache / Language">
+  <a href="/privacy_radio-widget_de.html" hreflang="de" lang="de">Deutsch</a>
+  <a href="/privacy_radio-widget_en.html" aria-current="page">English</a>
+</nav>
+
 <div class="page-header">
+  <div class="label">English</div>
   <h1>Privacy Policy - Radio Widget</h1>
-  <div class="meta">Version 1.2.0 | Effective 2026-05-26 | Last updated November 2026</div>
 </div>
 
-<p>This privacy policy describes how the <strong>Radio Widget</strong> browser extension ("the extension") handles your data. It is published by <strong>rheysoft UG (haftungsbeschränkt)</strong>, reachable at <a href="mailto:rheysoft@gmail.com">rheysoft@gmail.com</a>. The extension is distributed via Firefox Add-ons (AMO) and the Microsoft Edge Add-ons store.</p>
+<div class="meta-box">Version 1.3.0 | Effective YYYY-MM-DD | Last updated December 2026</div>
+
+<p>This privacy policy describes how the <strong>Radio Widget</strong> browser extension ("the extension") handles your data. It is published by <strong>rheysoft UG (haftungsbeschränkt)</strong>, reachable at <a href="mailto:rheysoft@gmail.com">rheysoft@gmail.com</a>. The extension is distributed via Firefox Add-ons (AMO), Microsoft Edge Add-ons and the Chrome Web Store. It requires Firefox 153 or later, or Chrome or Edge 116 or later. Where the Firefox build and the build for Chrome and Edge behave differently, the section says so.</p>
 
 <div class="tldr">
-  <h2>TL;DR</h2>
+  <h2>Summary</h2>
   <ul>
-    <li>We do <strong>not</strong> collect or store any personal data about you. The extension does send some data to third parties on your behalf, including the search text you type, which goes to Radio Browser; sections 2 and 3 describe what is sent and to whom.</li>
-    <li>All your data (favorites, the stations you added yourself, the notes you wrote, your favorite groups, your wake-up alarm, per-station volumes, listening statistics, settings, license state) is stored inside your browser, in <code>chrome.storage.local</code>. Two parts of it leave your device: your license key, which is sent to Gumroad to verify Premium, and the ID of a station from the directory, which is sent to Radio Browser when that station starts (see section 1). Nothing is sent to a server we operate.</li>
-    <li>The extension talks to three third-party services on your behalf: <strong>Radio Browser</strong> (community station directory), <strong>Gumroad</strong> (only for Premium license verification, and only while a license key is stored: when you activate Premium, and when you open the side panel (the sidebar in Firefox) and the last successful check is at least 7 days old - or, after a check found the key invalid or could not reach Gumroad, each time you open it; the popup and the extension's background never contact Gumroad - see 3.2), and <strong>individual radio stations</strong> (audio stream; station logo only if you switch logo loading on).</li>
-    <li>Free version works completely without any account, license key, or third-party API call except Radio Browser.</li>
-    <li>You can delete all locally stored data at any time via <strong>"Clear all local data" in Settings</strong>.</li>
+    <li>rheysoft receives no data from the extension. We operate no server for it, and there is no analytics, telemetry or crash reporting.</li>
+    <li>Everything the extension keeps (favorites, your own stations, notes, groups, alarms, volumes, statistics, settings, license state) is stored in your browser, in <code>storage.local</code>. Two things you provide leave your device, each only to a third party: the search text and filters you use in Browse, to Radio Browser (3.1), and your license key, to Gumroad, only while Premium is being activated or verified (3.2).</li>
+    <li>Opening the extension sends nothing. Radio Browser is contacted only once you open the Browse tab, search, filter or use Radio Roulette. Starting a station sends nothing to Radio Browser; only the station's own stream server is contacted (3.3).</li>
+    <li>Station logos from the web are off by default. When you switch them on, the logo servers of the listed stations see your IP address (3.3).</li>
+    <li>Wake-up alarms are scheduled and stored locally only (section 4).</li>
+    <li>You can delete everything at any time with <strong>"Clear all local data"</strong> in Settings.</li>
   </ul>
 </div>
 
-<h2>1. What the extension stores locally</h2>
-<p>The extension uses <code>chrome.storage.local</code> to persist the following inside your browser. Two things from it are sent elsewhere: the ID of a station from the directory, to Radio Browser when that station starts (see 3.1), and your license key, to Gumroad when Premium is verified (see 3.2). Everything else stays on your device. The web addresses stored here - a station's stream or logo URL, a Radio Browser server name - are used only to connect to that address, as section 3 describes.</p>
+<h2>1. What the extension stores on your device</h2>
+<p>The extension stores the following with the browser's extension storage (<code>storage.local</code>). It does not use <code>storage.sync</code>, cookies, <code>localStorage</code> or any other storage. Nothing in this table leaves your device, except as described in section 3 (search text and filters to Radio Browser, the license key to Gumroad) and in section 5 (a backup file that you export yourself). Web addresses stored here, such as a stream or logo URL, are used only to connect to that address as section 3 describes.</p>
 <div class="table-scroll">
 <table>
-  <thead><tr><th>Stored data</th><th>Purpose</th></tr></thead>
+  <thead><tr><th>Stored data</th><th>Keys</th><th>Purpose and lifetime</th></tr></thead>
   <tbody>
-    <tr><td>List of favorite stations</td><td>So your favorites survive browser restarts. Each favorite keeps the station's details from the directory and the date and time you added it, which the "date added" sort uses.</td></tr>
-    <tr><td>Stations you added yourself (<code>customStations</code>)</td><td>The Premium "My stations" list: the name and stream URL you typed in or imported from a playlist, plus an optional country and tags, and the date and time you added the station and last edited it. Never transmitted anywhere - not to Radio Browser, not to Gumroad. The URL is validated on your device (<code>http:</code> or <code>https:</code> only) and is contacted only by the audio player, when you play that station or the wake-up alarm starts it.</td></tr>
-    <tr><td>Notes you wrote about stations (<code>stationNotes</code>)</td><td>The Premium "Station notes" feature: free text you typed, stored against the station it belongs to. Nothing is derived from it and nothing is stored alongside it. Never transmitted anywhere - not to Radio Browser, not to Gumroad. Deleting a station you added deletes its note with it; un-starring a favorite does not.</td></tr>
-    <tr><td>Favorite groups you created (<code>favoriteGroups</code>)</td><td>The Premium "Favorite groups" feature: the name you gave each group, the order of the groups, which of your favorites are in each, a random identifier for each group, and the date and time you created it. At most 20 groups. Deleting a group keeps its stations in your favorites; removing a station from your favorites also removes it from its group. Included in a backup export. Never transmitted anywhere - not to Radio Browser, not to Gumroad.</td></tr>
-    <tr><td>Last 10 played stations</td><td>"Recently played" list - cleared automatically when you close and restart the browser</td></tr>
-    <tr><td>Back/forward navigation stack (<code>playHistory</code>, <code>playHistoryIdx</code>)</td><td>Lets you step back and forward through the stations you moved between. Capped at 50 entries, and cleared when you close and restart the browser, so that this list never becomes a lasting record of your listening habits. Two stored items do keep a date for stations you listened to, both described below: the per-station volume, and the result of the last wake-up alarm.</td></tr>
-    <tr><td>Play counts per station (<code>playCounts</code>)</td><td>Sorting Favorites and "My stations" by most played, and the "Listening statistics" section in Settings, which shows how many plays were counted, how many different stations were played, and the ten most-started stations among your favorites and the stations you added yourself, whose names are looked up on your device. Holds only a number per station - no dates, no times, no durations - so it cannot say when you listened or for how long. One is added each time a station is started - from a list, by Radio Roulette, or by the wake-up alarm; moving back or forward to a station you already moved between does not add another. Except for the wake-up alarm, a station is counted before its stream is known to work, so one that then fails still counts; the wake-up alarm counts a station only once it is playing. At 2000 stations the smallest counts are dropped. Cleared on its own by "Reset statistics" in Settings, removed by "Clear all local data", and not included in a backup export. The counts themselves are never transmitted; the separate play count ping in 3.1 sends Radio Browser a station's ID when it starts.</td></tr>
-    <tr><td>Current player state (last station, volume, list context, toolbar icon state <code>iconPlaying</code> - Edge and Chrome only)</td><td>Resume playback after restart, show the correct play/pause state on the toolbar icon, and give the wake-up alarm a station: the last played station is what it plays when set to "Last played station", and what it falls back on when the station you chose does not start</td></tr>
-    <tr><td>Volume per station (<code>stationVolumes</code>)</td><td>Play each station at the volume you last chose for it. Written when you change the volume for the station currently in the player, and only while "Remember volume per station" under "Per-station volume" in Settings is on. For each station it holds the station's ID, that volume, and the date and time the volume was last set or last used; starting the station, other than by the wake-up alarm, updates that date at most once a day. The date exists only to decide which entry to drop first once 1000 stations are stored - but it does mean this entry records roughly when you last listened to each of those stations. Apart from the result of the last wake-up alarm, described below, it is the only stored item that keeps a date for something you listened to. One station's entry is removed with the icon to the right of the volume bar; all of them by "Clear all local data". Included in a backup export. Never transmitted anywhere - not to Radio Browser, not to Gumroad.</td></tr>
-    <tr><td>Per-station volume setting (<code>rememberStationVolumes</code>)</td><td>Remember whether "Remember volume per station" under "Per-station volume" in Settings is switched on. On by default. While it is off, no per-station volume is written or used, and the volumes already stored are kept rather than deleted, so switching it back on brings them back.</td></tr>
-    <tr><td>Wake-up alarm settings (<code>wakeAlarm</code>)</td><td>The Premium "Wake-up alarm": whether it is switched on, the time, which days it repeats on, its volume, and the date and time it is next due. If you choose a station instead of "Last played station", a copy of that station's details is kept with it - its ID, name, stream URL, logo URL, country, country code, language, tags and bitrate. If that station does not start, the alarm tries your last played station and then your favorites, up to three stations in all. Browsers can discard a scheduled alarm when they restart or when the extension updates, which is why it is kept here and set again from this entry. The entry itself is never sent anywhere and is not included in a backup export, so restoring a backup on another computer cannot set an alarm there. When the alarm goes off, though, the stream of each station it tries is contacted as described in 3.3, and the station that plays, if it comes from the directory, has its ID reported to Radio Browser as described in 3.1.</td></tr>
-    <tr><td>Result of the last wake-up alarm (<code>wakeAlarmLastResult</code>)</td><td>Let the side panel (the sidebar in Firefox) tell you, the next time you open it, that the alarm could not start a station, had no station to play, or was missed. Holds when the alarm ran, which of those happened (or that it played), the station's name where there is one, and how late it ran. It is one entry, not a log: each alarm replaces it, except one that goes off while something is already playing; the side panel or sidebar deletes it as soon as it has read it, whatever the outcome. The popup never reads it, so if you use only the popup, it stays until a later alarm replaces it or "Clear all local data" removes it. Not included in a backup export. Never transmitted anywhere.</td></tr>
-    <tr><td>UI preferences (theme, marquee toggle, pulse toggle, player mode <code>playerMode</code> - side panel (sidebar in Firefox) or popup)</td><td>Remember your settings</td></tr>
-    <tr><td>Custom theme colors (<code>customTheme</code>)</td><td>The background color and accent color you picked for the "Custom" theme. Stored separately from the theme selection above, so your two colors are still there if you switch to a preset theme and back.</td></tr>
-    <tr><td>Station-logo loading (<code>remoteLogos</code>)</td><td>Remember whether you switched on "Load and show station logos from the web" under Display options in Settings. Off by default; while it is off no logo request is made at all (see 3.3).</td></tr>
-    <tr><td>Tab last open in the side panel or sidebar (<code>activeTab</code>)</td><td>Reopen the side panel (sidebar in Firefox) on the tab you were last using - Player, Browse, Favorites or Settings - instead of always returning to Player</td></tr>
-    <tr><td>Tab bar position (<code>tabBarPosition</code>)</td><td>Remember whether you placed the tab bar at the top or the bottom</td></tr>
-    <tr><td>Sort order of Favorites (<code>favSortMode</code>)</td><td>Remember which of the three sort buttons you last chose for the Favorites list - by date added, A-Z, or most played</td></tr>
-    <tr><td>Sort order of "My stations" (<code>customSortMode</code>)</td><td>The same for the stations you added yourself, which sorts independently of Favorites - by date added, A-Z, or most played</td></tr>
-    <tr><td>Folded Favorites headings (<code>favGroupsUi</code>)</td><td>Remember which headings on the Favorites tab you folded shut - the section headings and the heading of each of your groups - so they are still folded the next time you open the tab. Not included in a backup export, so a restore on another computer does not fold anything there.</td></tr>
-    <tr><td>License key + verification cache (only if Premium activated)</td><td>Verify Premium without re-prompting on every launch</td></tr>
-    <tr><td>Random per-install identifier (<code>machineId</code>)</td><td>Bind license cache to this browser install - never transmitted</td></tr>
-    <tr><td>Cached list of Radio Browser API hostnames (<code>apiHosts</code>)</td><td>So a later session can reach a working mirror if the default one is unavailable. Written after a successful Radio Browser request. Contains no data about you.</td></tr>
-    <tr><td>Saved station list (<code>browseCache</code>)</td><td>Show the default station list - the directory's most-voted stations, before any search or filter - instead of an empty page when the station directory cannot be reached, and give Radio Roulette something to pick from then. It holds that list's public station data from the directory and the date and time the list was last loaded; it never holds your search text or the country or genre you filtered by. It is replaced the next time the default list loads from the directory, removed by "Clear all local data", and not included in a backup export.</td></tr>
+    <tr><td>Favorites</td><td><code>favorites</code></td><td>Your favorite stations with the station details from the directory and the date and time you added each, used for the "date added" sort. Up to 500.</td></tr>
+    <tr><td>Your own stations (Premium)</td><td><code>customStations</code></td><td>The "My stations" list: name and stream URL you typed in or imported from a playlist, optional country and tags, and when you added and last edited each. Up to 200. The URL is checked on your device (<code>http:</code> or <code>https:</code> only) and contacted only when the station plays.</td></tr>
+    <tr><td>Station notes (Premium)</td><td><code>stationNotes</code></td><td>Free text you wrote about a station, stored against that station. Deleting one of your own stations deletes its note; removing a favorite does not.</td></tr>
+    <tr><td>Favorite groups (Premium)</td><td><code>favoriteGroups</code>, <code>favGroupsUi</code></td><td>The groups you created: name, order, which favorites are in each, a random group ID and when it was created (up to 20 groups); and which headings of the Favorites tab you folded.</td></tr>
+    <tr><td>Recently played and back/forward history</td><td><code>recentlyPlayed</code>, <code>playHistory</code>, <code>playHistoryIdx</code></td><td>The last 10 stations you played, and the stations you moved between (up to 50) for the back and forward buttons. Both are cleared when the browser is closed and started again.</td></tr>
+    <tr><td>Play counts</td><td><code>playCounts</code></td><td>A number per station, nothing else: no dates, no times, no durations. Used for the "most played" sort and the listening statistics in Settings. One is added each time a station is started; a station started by a wake-up alarm counts only once it plays. At 2,000 stations the smallest counts are dropped. Cleared by "Reset statistics" in Settings.</td></tr>
+    <tr><td>Player state</td><td><code>lastStation</code>, <code>volume</code>, <code>playingList</code>, <code>playingIdx</code>, <code>playingSource</code>, <code>iconPlaying</code> (Chrome and Edge only)</td><td>The last station, the general volume, the list that Next and Previous walk through, and whether the toolbar icon shows "playing", so the player can resume after a restart.</td></tr>
+    <tr><td>Volume per station</td><td><code>stationVolumes</code>, <code>rememberStationVolumes</code></td><td>The volume you chose for a station, with the date and time it was last set or used (at most once a day), so the least used entry can be dropped once 1,000 are stored. This date records roughly when you last listened to that station. Written only while "Remember volume per station" is on (on by default); switching it off keeps the stored volumes without using them.</td></tr>
+    <tr><td>Wake-up alarms</td><td><code>wakeAlarms</code>, <code>wakeWhilePlaying</code>, <code>wakePremium</code></td><td>Up to 10 alarms (one Free, the others Premium): a random ID, when it was created, on or off, the time, the repeat days, the volume, when it is next due, and, if you chose one, a copy of the station's details. Also your choice of what an alarm does while something is already playing, and whether Premium was active at the last license check, so the background knows which alarms to schedule. See section 4.</td></tr>
+    <tr><td>Results of wake-up alarms</td><td><code>wakeAlarmResults</code></td><td>What each alarm did when it last went off (played, failed, missed, skipped, no station, or something was already playing), when, how late, and the station names involved. The side panel (sidebar in Firefox) shows them the next time you open it and then deletes them.</td></tr>
+    <tr><td>Settings</td><td><code>theme</code>, <code>customTheme</code>, <code>playerMode</code>, <code>showMarquee</code>, <code>showPulse</code>, <code>remoteLogos</code>, <code>activeTab</code>, <code>tabBarPosition</code>, <code>favSortMode</code>, <code>customSortMode</code></td><td>Theme and custom colors, side panel or popup mode, display options, whether station logos are loaded from the web (off by default, see 3.3), the tab last open, the tab bar position and the sort order of Favorites and "My stations".</td></tr>
+    <tr><td>License state (Premium)</td><td><code>licenseKey</code>, <code>licenseValid</code>, <code>licenseCheckedAt</code>, <code>lastSuccessfulVerify</code>, <code>licenseStateHash</code>, <code>licenseNextCheckAt</code></td><td>Your license key and the result and time of the last check, protected by a checksum, so Premium works without a check on every start; after a check that could not reach Gumroad, the earliest time of the next automatic check. See 3.2.</td></tr>
+    <tr><td>License records of this device</td><td><code>licenseActivatedOn</code>, <code>licenseLimitedOn</code>, <code>machineId</code></td><td>A random ID for this browser installation, created on your device and never sent; and up to 10 checksums per list, each made from that ID and a license key (never the key itself), of keys accepted on this device and keys refused here at the activation limit. They decide whether an activation counts as a new device at Gumroad. "Deactivate Premium" keeps them, so entering the same key again does not use another activation.</td></tr>
+    <tr><td>Directory data</td><td><code>browseCache</code>, <code>apiHosts</code></td><td>The default station list as Radio Browser returned it (up to 300 stations, with the time it was saved), shown when Browse opens and when the directory cannot be reached; and the names of Radio Browser servers. Contains no search text, no filter and nothing about you.</td></tr>
   </tbody>
 </table>
 </div>
-<p>You can read this data yourself. The parts that are yours - favorites, the stations you added, your notes, your favorite groups and your per-station volumes - come out in readable form via "Export backup" in Favorites (see section 6). For the raw contents of every key, open the extension's developer tools and run <code>chrome.storage.local.get(null, console.log)</code> in their console; the command works the same in Firefox and Edge. In Firefox, open <code>about:debugging</code>, choose This Firefox, and click Inspect next to Radio Widget. In Edge, open the developer tools on the extension's side panel or popup. Beyond that we do not name menu paths: whether extension storage gets its own panel in the developer tools differs between Firefox, Edge and Chrome and changes between browser versions.</p>
+<p>Earlier versions stored a single wake-up alarm (<code>wakeAlarm</code>) and its result (<code>wakeAlarmLastResult</code>), and older settings (<code>sleepTimer</code>, <code>showLogo</code>). Version 1.3.0 moves the alarm into <code>wakeAlarms</code>, shows the old result once, and removes these keys.</p>
+<p>You can read this data yourself: export a backup (section 5), or open the extension's developer tools (Firefox: <code>about:debugging</code>, This Firefox, Inspect next to Radio Widget; Chrome and Edge: developer tools on the side panel or popup) and run <code>chrome.storage.local.get(null, console.log)</code> in their console.</p>
 
-<h2>2. What the extension does NOT store or collect</h2>
+<h2>2. What the extension does not store or collect</h2>
 <ul>
-  <li>No name, no email, no address, no phone number</li>
-  <li>No IP address (we cannot see it; only the third parties you connect to can)</li>
-  <li>No browser fingerprint, and no device identifier created by the extension other than the random local <code>machineId</code> (never transmitted). Firefox itself, however, may attach an <code>Origin: moz-extension://&lt;ID&gt;</code> header to the extension's requests to Radio Browser. That ID is random, unique to your installation of the extension and stays the same while it is installed, so Radio Browser may receive a persistent identifier with such requests. We do not create this ID, never store or send it ourselves, and cannot stop Firefox from adding the header.</li>
-  <li>No usage analytics, telemetry or crash reports are sent to rheysoft; the only usage report is the play report to Radio Browser described in section 3.1. The "Listening statistics" in Settings are counted on your device and never leave it (see section 1)</li>
-  <li>No cookies set by the extension</li>
-  <li>No <code>chrome.storage.sync</code> - nothing syncs across devices</li>
+  <li>No name, email address, postal address or phone number, and no account.</li>
+  <li>No IP address. We never see it; only the servers your browser connects to (section 3) do.</li>
+  <li>No browser fingerprint and no device identifier other than the random local <code>machineId</code>, which is never sent. The browser itself adds an <code>Origin</code> header to the extension's requests to Radio Browser and Gumroad (3.6).</li>
+  <li>No analytics, no telemetry, no crash reports, no usage reports. The listening statistics in Settings are counted on your device and never leave it.</li>
+  <li>No cookies set by the extension, and no <code>storage.sync</code>: nothing is synchronised between devices.</li>
+  <li>No access to your tabs, browsing history, bookmarks or any website. The extension declares no host permissions.</li>
 </ul>
 
 <h2>3. Network connections</h2>
-<p>The extension makes outbound connections to the destinations below.</p>
-<p>The extension's Content Security Policy limits directory and license requests (3.1 and 3.2) to the hosts named there; no other destination can be contacted for those. It does <strong>not</strong> limit which host an audio stream or a station logo is fetched from (3.3): those connect to whatever address the station publishes in the Radio Browser directory. Station logos are <strong>off by default</strong> and are fetched only if you turn them on. The safeguards that do apply to 3.3 are described in that section.</p>
+<p>The extension's Content Security Policy allows data requests only to <code>*.radio-browser.info</code> (3.1) and <code>api.gumroad.com</code> (3.2). Audio streams and station logos (3.3) are loaded from the address each station publishes in the directory, or that you typed in yourself; those connections are not limited to particular hosts.</p>
 
 <h3>3.1 Radio Browser (<code>*.radio-browser.info</code>)</h3>
-<p>A community-operated, open directory of internet radio stations. The extension connects to fetch:</p>
+<p>Radio Browser is a community-operated, open directory of internet radio stations. Opening the side panel, the sidebar or the popup sends it nothing. It is contacted only after one of these actions:</p>
 <ul>
-  <li><strong>Station lists</strong>: The default list - up to 500 stations, sorted by votes - is loaded automatically each time you open the side panel (the sidebar in Firefox), not only when you browse or search; Radio Roulette loads it as well. When you browse or search, the list for your query and filters is loaded. A search is sent 300 ms after your last keystroke, so text you are still in the middle of typing is sent too. Sent: your search query and selected filters (country, genre), where there are any, and in Firefox the Origin header described in section 2. Received: list of stations.</li>
-  <li><strong>Country list</strong>: When you open the "By country" filter. Sent: no data about you except, in Firefox, the Origin header described in section 2. Received: list of countries.</li>
-  <li><strong>Play count ping</strong> (<code>/json/url/{uuid}</code>): When you start a station, its UUID is sent right away, before the stream is known to work. When the wake-up alarm starts a station, it is sent only once that station is actually playing. It is not sent when you move back or forward through the stations you moved between, and never for stations you added yourself. Sent: the station's UUID, and in Firefox the Origin header described in section 2. Used by Radio Browser to maintain popularity rankings.</li>
-  <li><strong>Mirror discovery</strong> (<code>/json/servers</code>): Once per opened side panel or sidebar - in practice, each time you open it - and only after another request has already succeeded. Sends no data about you except, in Firefox, the Origin header described in section 2. Returns the list of Radio Browser mirror hostnames, which is stored locally so a later session can reach a working mirror.</li>
+  <li><strong>Station list</strong>: the first time you open the Browse tab in a side panel or sidebar (also when it reopens on Browse, or when Play has nothing to play and switches to Browse), and when you use Radio Roulette, the default list (up to 500 stations, sorted by votes) is requested. Sent: nothing you typed or chose. Until the answer arrives, the saved list from section 1 is shown.</li>
+  <li><strong>Search and filters</strong>: when you search or set a filter, the list for that query is requested. Sent: your search text, and the country and genre where you set them. A search is sent 300 ms after your last keystroke, so text you are still typing is sent as well.</li>
+  <li><strong>Country list</strong>: when you open the "By country" filter. Sent: nothing you typed or chose.</li>
+  <li><strong>Server list</strong> (<code>/json/servers</code>): at most once per opened side panel or sidebar, and only after another request has succeeded. Sent: nothing you typed or chose. The server names are stored (<code>apiHosts</code>).</li>
 </ul>
-<p>Radio Browser receives your IP address with every request, as any web server does. What it logs, and for how long, is governed by its own policy. See <a href="https://www.radio-browser.info" target="_blank" rel="noopener">Radio Browser's website</a> for details.</p>
+<p>Starting a station sends nothing to Radio Browser. Versions up to 1.2.0 reported each started directory station to Radio Browser's click counter; that report has been removed. Radio Browser receives your IP address with every request, as any web server does, and the headers described in 3.6. What it logs is governed by its own terms; see <a href="https://www.radio-browser.info" target="_blank" rel="noopener noreferrer">radio-browser.info</a>.</p>
 
 <h3>3.2 Gumroad (<code>api.gumroad.com</code>)</h3>
-<p>Contacted only while a license key is stored; without one, Gumroad is never contacted. There is no timer: a check is made when you activate Premium, and when you open the side panel (the sidebar in Firefox) and the last successful check is at least 7 days old. If the stored result says the key is invalid, or the last check could not reach Gumroad, every opening of the side panel or sidebar checks again. The popup and the extension's background never contact Gumroad. Sent: the product ID, your license key and an <code>increment_uses_count</code> flag (whether this check counts as an activation). Received: a boolean validity flag and purchase metadata.</p>
-<p>If Gumroad cannot be reached, Premium stays active for 14 days from the last successful check, based on the locally cached result; after that, Premium is switched off until the next successful check.</p>
-<p>Gumroad acts as our payment processor and license vendor. See <a href="https://gumroad.com/privacy" target="_blank" rel="noopener">Gumroad's privacy policy</a> for how they handle the data you provide when buying.</p>
-
-<h3>3.3 Individual radio stations</h3>
-<p>Each station you play involves a direct connection between your browser and the station's stream server. The extension does not act as a proxy.</p>
+<p>Gumroad sells the Premium license and verifies it. Without a stored license key, Gumroad is never contacted. The side panel (sidebar in Firefox) sends a check in these cases; the popup and the extension's background never do:</p>
 <ul>
-  <li><strong>Audio stream</strong>: The browser makes an HTTP/HTTPS request to the station's stream URL. We set <code>Referrer-Policy: no-referrer</code>, so the extension's identifier is <strong>not</strong> sent in the <code>Referer</code> header. The extension accepts a stream URL only if it uses <code>http:</code> or <code>https:</code>; it does not restrict which host that URL points to.</li>
-  <li><strong>Station logo</strong>: <strong>Off by default.</strong> Station logos are hosted by whoever submitted the station to the directory, so the extension does not load them unless you turn on "Load and show station logos from the web" under Display options in Settings. While the setting is off, no request is made and a local placeholder is shown instead. While it is on, the <code>&lt;img&gt;</code> element sets <code>referrerpolicy="no-referrer"</code>, so logo requests are sent without a referrer. The URL is accepted only if it uses <code>http:</code> or <code>https:</code> - anything else is discarded and no request is made. That check rejects malformed directory entries; it does not restrict which host a valid logo URL points to. With the setting on, opening a station list connects your browser to every logo host in that list, and each of those hosts can see your IP address.</li>
+  <li><strong>Activate</strong>: when you enter a key and click Activate.</li>
+  <li><strong>Check again</strong>: when you click it. The button is shown only after a check found the key invalid or could not reach Gumroad.</li>
+  <li><strong>Automatic check when due</strong>: when you open the side panel or sidebar and the last successful check is at least 7 days old, or the stored license state no longer matches its checksum.</li>
+  <li><strong>After a failed check</strong> (no connection, server error, unreadable answer): no further automatic check for one day.</li>
+  <li><strong>After a refused key</strong>: no automatic check at all, until you click Check again or enter a key.</li>
 </ul>
-<p>Station operators see your IP address (unavoidable for any HTTP connection) and the fact that you connected to their stream.</p>
+<p>Sent: your license key, the product ID, and an activation flag (<code>increment_uses_count</code>) that says whether this check counts as a new device. It is "true" only when a key is activated that this device has not confirmed before; every other check sends "false". Received: whether the key is valid, how many devices it has been activated on, and purchase details that the extension does not store.</p>
+<p><strong>Firefox data consent.</strong> On Firefox the license key is declared as the optional data category "authentication information". Before any request to Gumroad the extension asks for this consent with Firefox's own dialog: Activate, Check again and "Allow and check" ask first. Without the consent no request is sent and nothing is stored. You can withdraw it at any time in the add-on's permissions in <code>about:addons</code>; from then on no check is sent. Premium users who updated from version 1.2.0 or earlier start without this consent; Settings shows how many days of Premium remain and offers "Allow and check". Chrome and Edge have no such dialog: there, clicking Activate is your choice to send the key, and a note under the button says what is sent.</p>
+<p><strong>30 days without a check.</strong> If no check reaches Gumroad (no connection, server error, or no consent on Firefox), Premium stays active for 30 days after the last successful check. After that Premium is off until a check succeeds. A key that Gumroad refused gets no such period.</p>
+<p>Gumroad receives your IP address and the headers described in 3.6. See <a href="https://gumroad.com/privacy" target="_blank" rel="noopener noreferrer">Gumroad's privacy policy</a>.</p>
+
+<h3>3.3 Stream servers and station logos</h3>
+<ul>
+  <li><strong>Audio stream</strong>: when a station plays, the browser connects directly to that station's stream address. The extension does not act as a proxy. Only <code>http:</code> and <code>https:</code> addresses are accepted.</li>
+  <li><strong>Station logos</strong>: <strong>off by default</strong>. While "Load and show station logos from the web" is off, no logo is requested and a local music-note icon is shown. When you switch it on, opening a station list loads the logo of every station in it from the server the directory lists for that station, before you play anything. Each of those servers sees your IP address. Only <code>http:</code> and <code>https:</code> addresses are accepted.</li>
+</ul>
+<p>Stream and logo requests carry neither an <code>Origin</code> nor a <code>Referer</code> header (3.6). Each stream or logo server sees your IP address and which stream or image you requested.</p>
 
 <h3>3.4 Adding and importing your own stations</h3>
-<p>A station you add by hand, and a playlist you import ("Import playlist" in Favorites), involve no network connection of their own. The <code>.m3u</code> or <code>.pls</code> file you choose, or the text you paste, is read and parsed on your device; nothing is uploaded, and no address in it is contacted until that station is played, by you or by the wake-up alarm - at which point it is an ordinary stream connection as described in 3.3. The extension makes no reachability check against a URL you typed, so no request goes out to it until you press play or the wake-up alarm starts it. Because these hosts come from you rather than from the directory, nobody has vetted them.</p>
+<p>Adding a station by hand and importing a playlist (<code>.m3u</code>, <code>.m3u8</code>, <code>.pls</code>) make no request. The file or text is read on your device and nothing is uploaded. No address in it is contacted until that station plays; there is no reachability check. These addresses come from you, not from the directory, so nobody has vetted them.</p>
 
-<h2>4. Extension permissions</h2>
-<p>Radio Widget declares the permissions below. Which ones apply depends on the build: on Firefox the extension runs as an event page with a sidebar; the Chromium build, which is the one published for Edge, runs as a service worker with a side panel, so the two builds do not declare the same set. Where Chrome is named below, it means that same Chromium build: Radio Widget is not published in the Chrome Web Store. Nothing here grants access to your tabs, browsing history, bookmarks, cookies, clipboard or any website - the extension declares no host permissions at all.</p>
+<h3>3.5 Links to other rheysoft extensions</h3>
+<p>The About section of the extension can show links to other rheysoft extensions in your browser's add-on store. In version 1.3.0 this is one link, to Session Depot on Firefox Add-ons, shown only in Firefox. Showing the link sends nothing. A click opens the store page in a new tab like any other link, without a referrer; the store then receives your visit like any other page you open, under its own privacy policy.</p>
+
+<h3>3.6 What the browser adds to requests</h3>
 <ul>
-  <li><strong><code>storage</code></strong> (Firefox, Edge and Chrome): keep the data listed in section 1 inside your browser. Local only - <code>chrome.storage.sync</code> is not used, so nothing travels to another device.</li>
-  <li><strong><code>alarms</code></strong> (Firefox, Edge and Chrome): run the sleep timer and the wake-up alarm, and on Firefox also keep the background page awake while audio is playing. The scheduling itself is local and sends nothing. When the wake-up alarm goes off, it contacts the stream of every station it tries - up to three, including any that fail to start - as described in 3.3. Only the station that actually plays is reported to Radio Browser as described in 3.1, and only if it comes from the directory rather than from the stations you added yourself.</li>
-  <li><strong><code>commands</code></strong> (Firefox, Edge and Chrome): the keyboard shortcuts - play/pause, next station, previous station, plus one for opening the widget on Edge and Chrome. Like <code>sidebar_action</code> below it is a manifest declaration rather than a permission prompt, and it reads no data of any kind.</li>
-  <li><strong><code>sidePanel</code></strong> (Edge and Chrome only): show the player in the browser's side panel.</li>
-  <li><strong><code>sidebar_action</code></strong> (Firefox only): the same thing under Firefox's own name for it - show the player in the sidebar. It is a manifest declaration rather than a permission prompt.</li>
-  <li><strong><code>offscreen</code></strong> (Edge and Chrome only): keep a hidden audio document alive so playback continues when the side panel is closed. Firefox neither needs nor requests this - its event page holds the audio itself.</li>
+  <li><strong>No <code>Referer</code></strong>: every request of the extension (data requests, streams, logos) and every link it opens is sent with no referrer, so no server learns the address of the extension page.</li>
+  <li><strong><code>Origin</code> on requests to Radio Browser and Gumroad</strong>: the browser adds this header and the extension cannot remove it. On Firefox it is <code>moz-extension://&lt;ID&gt;</code>, where the ID is created at random for your installation and stays the same while the extension is installed; Radio Browser and Gumroad can therefore recognise requests from the same installation. On Chrome and Edge it is <code>chrome-extension://&lt;ID&gt;</code>, where the ID belongs to the store build and is the same for every user who installed it from that store; it does not identify your installation. We never store or send either ID ourselves.</li>
+  <li><strong>Streams and logos</strong>: sent without <code>Origin</code> and without <code>Referer</code>.</li>
 </ul>
 
-<h2>5. Premium and payment</h2>
-<p>The Premium upgrade is a one-time purchase processed by Gumroad. The extension never sees your payment details (card number, PayPal account). You receive a license key from Gumroad after purchase; you enter that key in the extension to unlock Premium features.</p>
-<p>The same license key unlocks Premium in Firefox and Edge separately - you enter it once in each browser.</p>
+<h2>4. Wake-up alarms</h2>
+<p>Alarms are created, stored and scheduled on your device only, with the browser's <code>alarms</code> API. Setting, changing or deleting an alarm sends nothing. When an alarm goes off, it plays its station, or your last played station, and if that does not start it tries further stations from your favorites, up to three stations in all. Each station it tries is an ordinary stream connection (3.3); nothing is sent to Radio Browser. The browser must be running and the computer awake at the alarm time. Without Premium only the oldest alarm goes off; the others are paused, and you can still switch them off or delete them.</p>
 
-<h2>6. Your rights</h2>
-<p>You have the right to:</p>
+<h2>5. Backups</h2>
+<p><strong>Full backup</strong> (Settings, Backup; free): one file with your favorites, your own stations, notes, per-station volumes, favorite groups, the settings theme, custom colors, tab bar position, display options, station-logo setting, per-station volume setting, sort orders, general volume and the alarm-while-playing choice, the play counts (listening statistics, no dates), and your wake-up alarms with their stations. It does <strong>not</strong> contain your license key or any license data, the device ID (<code>machineId</code>), recently played stations, the back/forward history, the player state, the saved directory data, folded headings, the panel mode, the tab last open or alarm results.</p>
+<p><strong>Favorites backup</strong> (Favorites, Premium): your favorites, your own stations, notes, per-station volumes and favorite groups.</p>
+<p>A backup is saved by the browser as an ordinary download; the extension uploads nothing. Anyone with access to your download folder, including backup or cloud-sync software, can read it.</p>
+<p><strong>Import</strong> reads the file on your device. Nothing is written until you confirm. Favorites, stations, notes, volumes and groups are merged with what you have. Settings from the file replace your current settings; if the file would switch station logos on, the confirmation says so, because the browser then contacts the logo servers (3.3). Play counts keep the higher of the stored and the imported number. Wake-up alarms are imported only if you tick "Also import wake-up alarms", and then arrive switched off. An import never touches the license.</p>
+
+<h2>6. Extension permissions</h2>
 <ul>
-  <li><strong>Access</strong> your data: all of it is in <code>chrome.storage.local</code> on your own device. Section 1 describes everything the extension stores, without naming every internal storage key, and tells you how to read it.</li>
-  <li><strong>Export</strong> your data: "Export backup" in Favorites. The file contains your favorite stations (with the date and time you added each), the stations you added yourself (including the stream URLs you typed in or imported from a playlist, and the date and time you added and last edited each), any notes you wrote about stations in your own words, your favorite groups (with the date and time each was created), and the volume you set for each station (with the date and time each was last set or used). The extension does not upload the file; it is saved as an ordinary text download. From the moment it is downloaded, where it is kept and whether it is passed on are your responsibility. Anything with access to your download folder can read it, including backup or cloud-sync software, so keep or delete it as you would any other personal file.</li>
-  <li><strong>Erase</strong> all your data: "Clear all local data" in Settings. This wipes every key the extension uses.</li>
-  <li><strong>Deactivate Premium</strong> on a device without losing your license key: "Deactivate Premium on this device" in Settings.</li>
-  <li><strong>Object</strong> to processing: uninstall the extension. We have no data to delete on our side because we don't store any.</li>
-  <li><strong>Lodge a complaint</strong> with your data protection authority (in the EU, this would typically be the authority in your country of residence).</li>
+  <li><strong><code>storage</code></strong> (all browsers): store the data in section 1 on your device.</li>
+  <li><strong><code>alarms</code></strong> (all browsers): the sleep timer and the wake-up alarms, and on Firefox keeping the background page awake while audio plays. Local only.</li>
+  <li><strong><code>sidePanel</code></strong> (Chrome and Edge) and <strong><code>sidebar_action</code></strong> (Firefox): show the player in the side panel or sidebar.</li>
+  <li><strong><code>offscreen</code></strong> (Chrome and Edge): a hidden audio document that keeps playing when the side panel is closed. Firefox plays audio in its background page instead.</li>
+  <li><strong><code>commands</code></strong> (all browsers): keyboard shortcuts. Reads no data.</li>
 </ul>
-<p>To exercise any right that requires action from us, write to <a href="mailto:rheysoft@gmail.com">rheysoft@gmail.com</a>. Because we store no personal data about you, we generally cannot act on access or erasure requests other than confirming this fact.</p>
+<p>The extension declares no host permissions and no access to tabs, history, bookmarks, cookies or the clipboard.</p>
 
-<h2>7. Legal basis (GDPR Art. 6)</h2>
-<p>Where the extension processes data on your behalf (e.g. fetching station lists from Radio Browser), the legal basis is <strong>legitimate interest</strong> (Art. 6(1)(f) GDPR) - namely, providing the functionality you installed the extension for. License verification involves a contractual relationship under Art. 6(1)(b) when you purchase Premium.</p>
-<p>The play count ping described in 3.1 is the one request that is not needed to play a station. It is likewise based on legitimate interest (Art. 6(1)(f) GDPR) - supporting the community popularity ranking of the directory whose station lists you use - and contains only the station's ID. The extension currently has no setting to switch it off. We do not rely on consent (Art. 6(1)(a)) for the requests described in section 3.</p>
+<h2>7. Premium and payment</h2>
+<p>Premium is a one-time purchase processed by Gumroad. The extension never sees your payment details. After the purchase Gumroad gives you a license key, which you enter in the extension; one key can be activated on up to 5 devices or browsers.</p>
 
-<h2>8. Children's privacy</h2>
-<p>The extension is not directed at children under 13. We do not knowingly collect data from children. Since we collect nothing from anyone, this is largely a formality.</p>
+<h2>8. Data declarations in the stores</h2>
+<p>On Firefox the extension declares, in its manifest, the data category "search terms" as required (the search text and filters sent to Radio Browser, 3.1) and "authentication information" as optional (the license key sent to Gumroad, 3.2). Firefox shows the required category when you install the extension and both in <code>about:addons</code>. The privacy disclosures of the Edge Add-ons and Chrome Web Store listings name the same two data flows. No other data is collected, and none is sold, used for advertising or transferred for any other purpose.</p>
 
-<h2>9. Data retention</h2>
+<h2>9. Your rights</h2>
 <ul>
-  <li><strong>Locally stored data</strong>: kept until you delete it (or uninstall the extension, which deletes everything), except where section 1 says an item is cleared or replaced sooner.</li>
-  <li><strong>License verification cache</strong>: replaced on each successful check. Checks are not timed: while a license key is stored, one is made when you activate Premium and when you open the side panel (the sidebar in Firefox) and the last successful check is at least 7 days old, or on every opening after a check found the key invalid or could not reach Gumroad (see 3.2).</li>
-  <li><strong>Radio Browser logs</strong>: governed by their retention policy.</li>
-  <li><strong>Gumroad records</strong>: governed by their retention policy.</li>
+  <li><strong>Access and export</strong>: everything is in your browser (section 1); a backup (section 5) gives you a readable copy.</li>
+  <li><strong>Erasure</strong>: "Clear all local data" in Settings deletes every key the extension stores. Uninstalling the extension deletes them as well.</li>
+  <li><strong>Deactivate Premium</strong> on one device without losing your key: "Deactivate Premium on this device" in Settings.</li>
+  <li><strong>Withdraw the Firefox data consent</strong> for the license check at any time in <code>about:addons</code> (3.2).</li>
+  <li><strong>Object</strong>: stop using a function or uninstall the extension.</li>
+  <li><strong>Complaint</strong>: you may complain to a data protection supervisory authority (section 15).</li>
+</ul>
+<p>We hold no personal data about you, so for access or erasure requests we can only confirm that. Write to <a href="mailto:rheysoft@gmail.com">rheysoft@gmail.com</a>.</p>
+
+<h2>10. Legal basis (GDPR Art. 6)</h2>
+<p>Requests to Radio Browser and to stream and logo servers provide the functions you use (Art. 6(1)(b) GDPR) and are in the legitimate interest of providing the extension's functionality (Art. 6(1)(f)). The license check serves the Premium purchase contract (Art. 6(1)(b)); on Firefox it is additionally made only with the data consent described in 3.2. Loading station logos from the web is your choice in Settings.</p>
+
+<h2>11. Children</h2>
+<p>The extension is not directed at children under 13. We collect no data from anyone.</p>
+
+<h2>12. Retention</h2>
+<ul>
+  <li><strong>On your device</strong>: until you delete it, reset it or uninstall the extension, unless section 1 names a shorter lifetime.</li>
+  <li><strong>Radio Browser, Gumroad, stream and logo servers</strong>: under their own retention rules.</li>
 </ul>
 
-<h2>10. Cross-border transfers</h2>
-<p>When you connect to Radio Browser or a station's stream server, your browser may exchange data with servers outside your country of residence. The extension itself does not transfer data across borders; the browser does, the same way it would when visiting any website.</p>
-<p>Gumroad operates in the United States. By purchasing Premium, you accept that license-verification requests will reach Gumroad's US-based infrastructure.</p>
+<h2>13. Transfers outside the EU</h2>
+<p>Radio Browser, stream and logo servers can be located in any country; your browser connects to them as it would to any website. Gumroad is based in the United States, so license checks reach servers in the US.</p>
 
-<h2>11. Changes to this policy</h2>
-<p>We may update this policy when the extension's behavior changes (for example, if new functionality requires a new third-party service). The "Last updated" date at the top reflects the most recent change.</p>
-<p>An update can add a feature that keeps more on your device than what came before it, and can switch that feature on for existing installs, not only for new ones. Version 1.2.0 is such a case: before it, the extension kept one volume for all stations, with no date; "Remember volume per station" is on by default, after an update too, and keeps a volume for each station you set one for, together with the date it was last set or used - roughly when you last listened to that station (see section 1). What an update will not do is start collecting data about you: a feature that sends nothing off your device will not begin sending data in a later version.</p>
+<h2>14. Changes to this policy</h2>
+<p>We update this policy when the extension's handling of data changes. The version and date at the top show the current state. A feature that sends nothing from your device will not start sending data in a later version without this policy saying so first.</p>
 
-<h2>12. Data controller and contact</h2>
-<p>The controller responsible for the processing of personal data under the
-General Data Protection Regulation (GDPR) is:</p>
+<h2>15. Controller and contact</h2>
+<p>The controller under the General Data Protection Regulation (GDPR) is:</p>
 <p>
   rheysoft UG (haftungsbeschränkt)<br>
   Weinbergstr. 38<br>
   01445 Radebeul, Germany<br>
   Email: <a href="mailto:rheysoft@gmail.com">rheysoft@gmail.com</a>
 </p>
-<p>Small business per §19 German VAT Act
-(Kleinunternehmer); no VAT charged.</p>
 <p>Imprint: <a href="https://rheysoft.com/impressum.html">rheysoft.com/impressum.html</a></p>
+<p>The competent supervisory authority for the controller is:</p>
+<p>
+  Sächsische Datenschutz- und Transparenzbeauftragte<br>
+  Postfach 11 01 32, 01330 Dresden, Germany<br>
+  <a href="https://www.datenschutz.sachsen.de" target="_blank" rel="noopener noreferrer">www.datenschutz.sachsen.de</a>
+</p>
+<p>You may also contact the supervisory authority of your habitual residence or place of work.</p>
 
 </main>
 
@@ -243,7 +290,7 @@ General Data Protection Regulation (GDPR) is:</p>
   <p>
     Product privacy policies: <a href="/privacy_radio-widget_en.html">Radio Widget</a>
   </p>
-  <p>&copy; 2026 rheysoft UG (haftungsbeschränkt) | <a href="https://rheysoft.com/">rheysoft.com</a></p>
+  <p>&copy; 2026 rheysoft UG (haftungsbeschränkt) | All rights reserved</p>
 </footer>
 </body>
 </html>

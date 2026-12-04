@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Datenschutzerklärung - Radio Widget | rheysoft</title>
+  <meta name="description" content="Datenschutzerklärung der Browser-Erweiterung Radio Widget von rheysoft: was auf Ihrem Gerät gespeichert wird und welche Anfragen die Erweiterung stellt.">
+  <meta name="referrer" content="no-referrer">
+  <link rel="alternate" hreflang="en" href="/privacy_radio-widget_en.html">
+  <link rel="icon" href="/assets/brand/favicon-lozenge.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/brand/lozenge-icon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/brand/lozenge-icon-16.png" />
+  <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon-180.png" />
+  <meta name="theme-color" content="#0e1a2e" />
+  <link rel="stylesheet" href="/fonts.css">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <style>
+    strong { color: var(--text); font-weight: 600; }
+    code {
+      font-family: var(--mono);
+      font-size: 0.92em;
+      background: rgba(0,0,0,0.25);
+      border: 1px solid var(--border);
+      padding: 1px 6px;
+      border-radius: 3px;
+      color: var(--accent2);
+    }
+    .lang-nav {
+      display: flex; flex-wrap: wrap; gap: 0.75rem;
+      margin-bottom: 2.5rem;
+      font-family: var(--mono); font-size: 0.75rem;
+    }
+    .meta-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--accent);
+      border-radius: 0 6px 6px 0;
+      padding: 1rem 1.25rem;
+      margin-bottom: 2rem;
+      font-family: var(--mono); font-size: 0.8rem;
+      color: var(--text-dim);
+    }
+    .tldr {
+      background: var(--surface);
+      border-left: 3px solid var(--accent);
+      padding: 18px 22px;
+      margin: 26px 0;
+      border-radius: 0 6px 6px 0;
+    }
+    .tldr h2 { margin: 0 0 0.6rem; }
+    .tldr ul { margin-bottom: 0; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 16px 0 22px;
+      font-size: 14.5px;
+    }
+    th, td {
+      text-align: left;
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+      color: var(--text);
+    }
+    th {
+      color: var(--accent);
+      font-family: var(--mono);
+      font-size: 11px;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      border-bottom: 1px solid rgba(200,168,75,0.35);
+    }
+    @media (max-width: 600px) {
+      table { font-size: 13px; }
+      .table-scroll { overflow-x: auto; }
+      .table-scroll table, .table-scroll tbody,
+      .table-scroll tr, .table-scroll td { display: block; width: 100%; }
+      .table-scroll thead {
+        position: absolute; width: 1px; height: 1px; overflow: hidden;
+        clip-path: inset(50%); white-space: nowrap;
+      }
+      .table-scroll tr { padding: 0.75rem 0; border-bottom: 1px solid var(--border); }
+      .table-scroll td { border: 0; padding: 0.15rem 0; overflow-wrap: break-word; }
+      .table-scroll td:first-child { font-weight: 600; color: var(--accent2); }
+    }
+  </style>
+</head>
+<body>
+
+<nav class="site-nav" aria-label="Hauptnavigation">
+  <a href="/" class="nav-brand" aria-label="rheysoft - Home">
+    <img src="/assets/brand/lockup-horizontal-720x206.png" alt="rheysoft" width="119" height="34" />
+  </a>
+  <ul class="nav-links">
+    <li><a href="/impressum.html">Impressum</a></li>
+    <li><a href="/datenschutz.html">Datenschutz</a></li>
+    <li><a href="/privacy.html">Privacy</a></li>
+  </ul>
+</nav>
+
+<main>
+
+<nav class="lang-nav" aria-label="Sprache / Language">
+  <a href="/privacy_radio-widget_de.html" aria-current="page">Deutsch</a>
+  <a href="/privacy_radio-widget_en.html" hreflang="en" lang="en">English</a>
+</nav>
+
+<div class="page-header">
+  <div class="label">Deutsch</div>
+  <h1>Datenschutzerklärung - Radio Widget</h1>
+</div>
+
+<div class="meta-box">Version 1.3.0 | Gültig ab YYYY-MM-DD | Zuletzt aktualisiert Dezember 2026</div>
+
+<p>Diese Datenschutzerklärung beschreibt, wie die Browser-Erweiterung <strong>Radio Widget</strong> ("die Erweiterung") mit Ihren Daten umgeht. Herausgeber ist die <strong>rheysoft UG (haftungsbeschränkt)</strong>, erreichbar unter <a href="mailto:rheysoft@gmail.com">rheysoft@gmail.com</a>. Die Erweiterung wird über Firefox Add-ons (AMO), Microsoft Edge Add-ons und den Chrome Web Store verteilt. Sie benötigt Firefox 153 oder neuer bzw. Chrome oder Edge 116 oder neuer. Wo sich die Firefox-Version und die Version für Chrome und Edge unterschiedlich verhalten, ist das im jeweiligen Abschnitt angegeben.</p>
+
+<div class="tldr">
+  <h2>Zusammenfassung</h2>
+  <ul>
+    <li>rheysoft erhält keine Daten von der Erweiterung. Wir betreiben keinen Server dafür, und es gibt keine Analyse, keine Telemetrie und keine Absturzberichte.</li>
+    <li>Alles, was die Erweiterung speichert (Favoriten, eigene Sender, Notizen, Gruppen, Wecker, Lautstärken, Statistik, Einstellungen, Lizenzstatus), liegt in Ihrem Browser, in <code>storage.local</code>. Zwei Dinge, die Sie selbst angeben, verlassen Ihr Gerät, jeweils nur an einen Dritten: Suchtext und Filter aus "Entdecken" an Radio Browser (3.1) und Ihr Lizenzschlüssel an Gumroad, nur während Premium aktiviert oder geprüft wird (3.2).</li>
+    <li>Das Öffnen der Erweiterung sendet nichts. Radio Browser wird erst kontaktiert, wenn Sie den Tab "Entdecken" öffnen, suchen, filtern oder Radio Roulette verwenden. Das Starten eines Senders sendet nichts an Radio Browser; kontaktiert wird nur der Stream-Server des Senders (3.3).</li>
+    <li>Senderlogos aus dem Internet sind standardmäßig aus. Wenn Sie sie einschalten, sehen die Logo-Server der angezeigten Sender Ihre IP-Adresse (3.3).</li>
+    <li>Wecker werden nur lokal geplant und gespeichert (Abschnitt 4).</li>
+    <li>Sie können jederzeit alles löschen, mit <strong>"Alle lokalen Daten löschen"</strong> in den Einstellungen.</li>
+  </ul>
+</div>
+
+<h2>1. Was die Erweiterung auf Ihrem Gerät speichert</h2>
+<p>Die Erweiterung speichert Folgendes im Erweiterungsspeicher des Browsers (<code>storage.local</code>). Sie verwendet weder <code>storage.sync</code> noch Cookies, <code>localStorage</code> oder einen anderen Speicher. Nichts aus dieser Tabelle verlässt Ihr Gerät, außer wie in Abschnitt 3 beschrieben (Suchtext und Filter an Radio Browser, Lizenzschlüssel an Gumroad) und in Abschnitt 5 (eine Backup-Datei, die Sie selbst exportieren). Gespeicherte Webadressen, etwa die Adresse eines Streams oder Logos, werden nur verwendet, um diese Adresse wie in Abschnitt 3 beschrieben aufzurufen.</p>
+<div class="table-scroll">
+<table>
+  <thead><tr><th>Gespeicherte Daten</th><th>Schlüssel</th><th>Zweck und Dauer</th></tr></thead>
+  <tbody>
+    <tr><td>Favoriten</td><td><code>favorites</code></td><td>Ihre Lieblingssender mit den Senderangaben aus dem Verzeichnis und Datum und Uhrzeit des Hinzufügens, für die Sortierung "Hinzugefügt". Bis zu 500.</td></tr>
+    <tr><td>Eigene Sender (Premium)</td><td><code>customStations</code></td><td>Die Liste "Meine Sender": Name und Stream-Adresse, die Sie eingegeben oder aus einer Playlist importiert haben, optional Land und Tags, sowie wann Sie den Sender hinzugefügt und zuletzt bearbeitet haben. Bis zu 200. Die Adresse wird auf Ihrem Gerät geprüft (nur <code>http:</code> oder <code>https:</code>) und nur aufgerufen, wenn der Sender spielt.</td></tr>
+    <tr><td>Sendernotizen (Premium)</td><td><code>stationNotes</code></td><td>Freier Text, den Sie zu einem Sender geschrieben haben, beim jeweiligen Sender gespeichert. Das Löschen eines eigenen Senders löscht seine Notiz; das Entfernen eines Favoriten nicht.</td></tr>
+    <tr><td>Favoritengruppen (Premium)</td><td><code>favoriteGroups</code>, <code>favGroupsUi</code></td><td>Die Gruppen, die Sie angelegt haben: Name, Reihenfolge, welche Favoriten darin sind, eine zufällige Gruppen-ID und wann sie angelegt wurde (bis zu 20 Gruppen); dazu, welche Überschriften im Tab "Favoriten" Sie zugeklappt haben.</td></tr>
+    <tr><td>Zuletzt gehört und Vor/Zurück-Verlauf</td><td><code>recentlyPlayed</code>, <code>playHistory</code>, <code>playHistoryIdx</code></td><td>Die letzten 10 gespielten Sender und die Sender, zwischen denen Sie gewechselt haben (bis zu 50), für die Vor- und Zurück-Tasten. Beides wird gelöscht, wenn der Browser geschlossen und neu gestartet wird.</td></tr>
+    <tr><td>Wiedergabezähler</td><td><code>playCounts</code></td><td>Eine Zahl je Sender, sonst nichts: kein Datum, keine Uhrzeit, keine Dauer. Für die Sortierung "Meistgespielt" und die Hörstatistik in den Einstellungen. Bei jedem Start eines Senders wird eins hinzugezählt; ein Sender, den ein Wecker startet, zählt erst, wenn er spielt. Ab 2.000 Sendern werden die kleinsten Zähler entfernt. Gelöscht mit "Statistik zurücksetzen" in den Einstellungen.</td></tr>
+    <tr><td>Wiedergabezustand</td><td><code>lastStation</code>, <code>volume</code>, <code>playingList</code>, <code>playingIdx</code>, <code>playingSource</code>, <code>iconPlaying</code> (nur Chrome und Edge)</td><td>Der letzte Sender, die allgemeine Lautstärke, die Liste, durch die "Weiter" und "Zurück" gehen, und ob das Symbol in der Symbolleiste "spielt" zeigt, damit der Player nach einem Neustart fortsetzen kann.</td></tr>
+    <tr><td>Lautstärke je Sender</td><td><code>stationVolumes</code>, <code>rememberStationVolumes</code></td><td>Die Lautstärke, die Sie für einen Sender gewählt haben, mit Datum und Uhrzeit, wann sie zuletzt gesetzt oder genutzt wurde (höchstens einmal am Tag aktualisiert), damit bei 1.000 gespeicherten Einträgen der am längsten ungenutzte entfernt werden kann. Dieses Datum hält ungefähr fest, wann Sie den Sender zuletzt gehört haben. Wird nur geschrieben, solange "Lautstärke je Sender merken" an ist (standardmäßig an); beim Ausschalten bleiben die gespeicherten Lautstärken erhalten, werden aber nicht verwendet.</td></tr>
+    <tr><td>Wecker</td><td><code>wakeAlarms</code>, <code>wakeWhilePlaying</code>, <code>wakePremium</code></td><td>Bis zu 10 Wecker (einer kostenlos, die übrigen Premium): eine zufällige ID, wann er angelegt wurde, an oder aus, die Uhrzeit, die Wiederholungstage, die Lautstärke, wann er als Nächstes fällig ist und, falls Sie einen gewählt haben, eine Kopie der Senderangaben. Dazu Ihre Wahl, was ein Wecker tut, während schon etwas spielt, und ob Premium bei der letzten Lizenzprüfung aktiv war, damit der Hintergrund weiß, welche Wecker er planen soll. Siehe Abschnitt 4.</td></tr>
+    <tr><td>Ergebnisse der Wecker</td><td><code>wakeAlarmResults</code></td><td>Was jeder Wecker beim letzten Auslösen getan hat (gespielt, fehlgeschlagen, verpasst, übersprungen, kein Sender, oder es lief schon etwas), wann, wie verspätet und die beteiligten Sendernamen. Die Seitenleiste zeigt sie beim nächsten Öffnen an und löscht sie dann.</td></tr>
+    <tr><td>Einstellungen</td><td><code>theme</code>, <code>customTheme</code>, <code>playerMode</code>, <code>showMarquee</code>, <code>showPulse</code>, <code>remoteLogos</code>, <code>activeTab</code>, <code>tabBarPosition</code>, <code>favSortMode</code>, <code>customSortMode</code></td><td>Design und eigene Farben, Seitenleisten- oder Popup-Ansicht, Anzeigeoptionen, ob Senderlogos aus dem Internet geladen werden (standardmäßig aus, siehe 3.3), der zuletzt offene Tab, die Position der Tab-Leiste und die Sortierung von "Favoriten" und "Meine Sender".</td></tr>
+    <tr><td>Lizenzstatus (Premium)</td><td><code>licenseKey</code>, <code>licenseValid</code>, <code>licenseCheckedAt</code>, <code>lastSuccessfulVerify</code>, <code>licenseStateHash</code>, <code>licenseNextCheckAt</code></td><td>Ihr Lizenzschlüssel sowie Ergebnis und Zeitpunkt der letzten Prüfung, durch eine Prüfsumme geschützt, damit Premium ohne Prüfung bei jedem Start funktioniert; nach einer Prüfung, die Gumroad nicht erreicht hat, der früheste Zeitpunkt der nächsten automatischen Prüfung. Siehe 3.2.</td></tr>
+    <tr><td>Lizenzeinträge dieses Geräts</td><td><code>licenseActivatedOn</code>, <code>licenseLimitedOn</code>, <code>machineId</code></td><td>Eine zufällige ID für diese Browser-Installation, auf Ihrem Gerät erzeugt und nie gesendet; dazu je Liste bis zu 10 Prüfsummen, jeweils aus dieser ID und einem Lizenzschlüssel gebildet (nie der Schlüssel selbst), für Schlüssel, die auf diesem Gerät angenommen wurden, und für Schlüssel, die hier am Aktivierungslimit abgelehnt wurden. Sie entscheiden, ob eine Aktivierung bei Gumroad als neues Gerät zählt. "Premium auf diesem Gerät deaktivieren" behält sie, damit eine erneute Eingabe desselben Schlüssels keine weitere Aktivierung verbraucht.</td></tr>
+    <tr><td>Verzeichnisdaten</td><td><code>browseCache</code>, <code>apiHosts</code></td><td>Die Standard-Senderliste, wie Radio Browser sie geliefert hat (bis zu 300 Sender, mit dem Zeitpunkt des Speicherns), angezeigt beim Öffnen von "Entdecken" und wenn das Verzeichnis nicht erreichbar ist; dazu die Namen der Radio-Browser-Server. Enthält keinen Suchtext, keinen Filter und nichts über Sie.</td></tr>
+  </tbody>
+</table>
+</div>
+<p>Frühere Versionen speicherten einen einzelnen Wecker (<code>wakeAlarm</code>) und sein Ergebnis (<code>wakeAlarmLastResult</code>) sowie ältere Einstellungen (<code>sleepTimer</code>, <code>showLogo</code>). Version 1.3.0 übernimmt den Wecker in <code>wakeAlarms</code>, zeigt das alte Ergebnis einmal an und entfernt diese Schlüssel.</p>
+<p>Sie können diese Daten selbst einsehen: Exportieren Sie ein Backup (Abschnitt 5), oder öffnen Sie die Entwicklerwerkzeuge der Erweiterung (Firefox: <code>about:debugging</code>, Dieser Firefox, "Untersuchen" bei Radio Widget; Chrome und Edge: Entwicklerwerkzeuge der Seitenleiste oder des Popups) und führen Sie in deren Konsole <code>chrome.storage.local.get(null, console.log)</code> aus.</p>
+
+<h2>2. Was die Erweiterung nicht speichert oder erhebt</h2>
+<ul>
+  <li>Keinen Namen, keine E-Mail-Adresse, keine Postanschrift, keine Telefonnummer und kein Konto.</li>
+  <li>Keine IP-Adresse. Wir sehen sie nie; nur die Server, mit denen Ihr Browser sich verbindet (Abschnitt 3), sehen sie.</li>
+  <li>Keinen Browser-Fingerabdruck und keine Gerätekennung außer der zufälligen lokalen <code>machineId</code>, die nie gesendet wird. Der Browser selbst fügt den Anfragen der Erweiterung an Radio Browser und Gumroad einen <code>Origin</code>-Header hinzu (3.6).</li>
+  <li>Keine Analyse, keine Telemetrie, keine Absturzberichte, keine Nutzungsberichte. Die Hörstatistik in den Einstellungen wird auf Ihrem Gerät gezählt und verlässt es nie.</li>
+  <li>Keine Cookies der Erweiterung und kein <code>storage.sync</code>: Nichts wird zwischen Geräten abgeglichen.</li>
+  <li>Kein Zugriff auf Ihre Tabs, Ihren Browserverlauf, Lesezeichen oder Websites. Die Erweiterung deklariert keine Host-Berechtigungen.</li>
+</ul>
+
+<h2>3. Netzwerkverbindungen</h2>
+<p>Die Content Security Policy der Erweiterung erlaubt Datenanfragen nur an <code>*.radio-browser.info</code> (3.1) und <code>api.gumroad.com</code> (3.2). Audio-Streams und Senderlogos (3.3) werden von der Adresse geladen, die der jeweilige Sender im Verzeichnis angibt oder die Sie selbst eingegeben haben; diese Verbindungen sind nicht auf bestimmte Hosts beschränkt.</p>
+
+<h3>3.1 Radio Browser (<code>*.radio-browser.info</code>)</h3>
+<p>Radio Browser ist ein gemeinschaftlich betriebenes, offenes Verzeichnis von Internetradiosendern. Das Öffnen der Seitenleiste oder des Popups sendet nichts dorthin. Radio Browser wird nur nach einer dieser Aktionen kontaktiert:</p>
+<ul>
+  <li><strong>Senderliste</strong>: Wenn Sie den Tab "Entdecken" in einer Seitenleiste zum ersten Mal öffnen (auch wenn sie auf "Entdecken" wieder öffnet oder "Abspielen" nichts zu spielen hat und zu "Entdecken" wechselt) und wenn Sie Radio Roulette verwenden, wird die Standardliste angefragt (bis zu 500 Sender, nach Stimmen sortiert). Gesendet: nichts, was Sie eingegeben oder gewählt haben. Bis die Antwort eintrifft, wird die gespeicherte Liste aus Abschnitt 1 angezeigt.</li>
+  <li><strong>Suche und Filter</strong>: Wenn Sie suchen oder einen Filter setzen, wird die Liste zu dieser Anfrage abgerufen. Gesendet: Ihr Suchtext sowie Land und Genre, sofern gesetzt. Eine Suche wird 300 ms nach Ihrem letzten Tastendruck gesendet, also auch Text, den Sie noch eingeben.</li>
+  <li><strong>Länderliste</strong>: Wenn Sie den Filter "Nach Land" öffnen. Gesendet: nichts, was Sie eingegeben oder gewählt haben.</li>
+  <li><strong>Serverliste</strong> (<code>/json/servers</code>): höchstens einmal je geöffneter Seitenleiste und nur, nachdem eine andere Anfrage erfolgreich war. Gesendet: nichts, was Sie eingegeben oder gewählt haben. Die Servernamen werden gespeichert (<code>apiHosts</code>).</li>
+</ul>
+<p>Das Starten eines Senders sendet nichts an Radio Browser. Bis Version 1.2.0 meldete die Erweiterung jeden gestarteten Verzeichnissender an den Klickzähler von Radio Browser; diese Meldung ist entfernt. Radio Browser erhält bei jeder Anfrage Ihre IP-Adresse, wie jeder Webserver, und die in 3.6 beschriebenen Header. Was Radio Browser protokolliert, richtet sich nach dessen eigenen Bedingungen; siehe <a href="https://www.radio-browser.info" target="_blank" rel="noopener noreferrer">radio-browser.info</a>.</p>
+
+<h3>3.2 Gumroad (<code>api.gumroad.com</code>)</h3>
+<p>Gumroad verkauft die Premium-Lizenz und prüft sie. Ohne gespeicherten Lizenzschlüssel wird Gumroad nie kontaktiert. Die Seitenleiste sendet in diesen Fällen eine Prüfung; das Popup und der Hintergrund der Erweiterung nie:</p>
+<ul>
+  <li><strong>Aktivieren</strong>: wenn Sie einen Schlüssel eingeben und auf "Aktivieren" klicken.</li>
+  <li><strong>Erneut prüfen</strong>: wenn Sie darauf klicken. Die Schaltfläche erscheint nur, nachdem eine Prüfung den Schlüssel als ungültig gemeldet oder Gumroad nicht erreicht hat.</li>
+  <li><strong>Automatische Prüfung, wenn fällig</strong>: wenn Sie die Seitenleiste öffnen und die letzte erfolgreiche Prüfung mindestens 7 Tage zurückliegt oder der gespeicherte Lizenzstatus nicht mehr zu seiner Prüfsumme passt.</li>
+  <li><strong>Nach einer fehlgeschlagenen Prüfung</strong> (keine Verbindung, Serverfehler, unlesbare Antwort): einen Tag lang keine weitere automatische Prüfung.</li>
+  <li><strong>Nach einem abgelehnten Schlüssel</strong>: keine automatische Prüfung mehr, bis Sie auf "Erneut prüfen" klicken oder einen Schlüssel eingeben.</li>
+</ul>
+<p>Gesendet: Ihr Lizenzschlüssel, die Produkt-ID und ein Aktivierungskennzeichen (<code>increment_uses_count</code>), das angibt, ob diese Prüfung als neues Gerät zählt. Es ist nur dann "true", wenn ein Schlüssel aktiviert wird, den dieses Gerät noch nicht bestätigt hat; jede andere Prüfung sendet "false". Empfangen: ob der Schlüssel gültig ist, auf wie vielen Geräten er aktiviert wurde, und Kaufangaben, die die Erweiterung nicht speichert.</p>
+<p><strong>Datenfreigabe in Firefox.</strong> In Firefox ist der Lizenzschlüssel als optionale Datenkategorie "Authentifizierungs-Informationen" deklariert. Vor jeder Anfrage an Gumroad bittet die Erweiterung mit dem eigenen Dialog von Firefox um diese Freigabe: "Aktivieren", "Erneut prüfen" und "Erlauben und prüfen" fragen zuerst. Ohne die Freigabe wird keine Anfrage gesendet und nichts gespeichert. Sie können sie jederzeit in den Berechtigungen des Add-ons unter <code>about:addons</code> zurücknehmen; danach wird keine Prüfung mehr gesendet. Premium-Nutzer, die von Version 1.2.0 oder älter aktualisiert haben, starten ohne diese Freigabe; die Einstellungen zeigen, wie viele Tage Premium noch bleiben, und bieten "Erlauben und prüfen" an. Chrome und Edge haben keinen solchen Dialog: Dort ist Ihr Klick auf "Aktivieren" Ihre Entscheidung, den Schlüssel zu senden, und ein Hinweis unter der Schaltfläche nennt, was gesendet wird.</p>
+<p><strong>30 Tage ohne Prüfung.</strong> Erreicht keine Prüfung Gumroad (keine Verbindung, Serverfehler oder in Firefox keine Freigabe), bleibt Premium 30 Tage nach der letzten erfolgreichen Prüfung aktiv. Danach ist Premium aus, bis eine Prüfung gelingt. Ein von Gumroad abgelehnter Schlüssel erhält diese Frist nicht.</p>
+<p>Gumroad erhält Ihre IP-Adresse und die in 3.6 beschriebenen Header. Siehe die <a href="https://gumroad.com/privacy" target="_blank" rel="noopener noreferrer">Datenschutzerklärung von Gumroad</a>.</p>
+
+<h3>3.3 Stream-Server und Senderlogos</h3>
+<ul>
+  <li><strong>Audio-Stream</strong>: Wenn ein Sender spielt, verbindet sich der Browser direkt mit der Stream-Adresse dieses Senders. Die Erweiterung dient nicht als Proxy. Nur Adressen mit <code>http:</code> und <code>https:</code> werden angenommen.</li>
+  <li><strong>Senderlogos</strong>: <strong>standardmäßig aus</strong>. Solange "Senderlogos aus dem Internet laden und anzeigen" aus ist, wird kein Logo angefragt und ein lokales Notensymbol angezeigt. Wenn Sie die Einstellung einschalten, lädt das Öffnen einer Senderliste das Logo jedes Senders darin von dem Server, den das Verzeichnis für diesen Sender angibt, noch bevor Sie etwas abspielen. Jeder dieser Server sieht Ihre IP-Adresse. Nur Adressen mit <code>http:</code> und <code>https:</code> werden angenommen.</li>
+</ul>
+<p>Stream- und Logo-Anfragen enthalten weder einen <code>Origin</code>- noch einen <code>Referer</code>-Header (3.6). Jeder Stream- oder Logo-Server sieht Ihre IP-Adresse und welchen Stream oder welches Bild Sie abgerufen haben.</p>
+
+<h3>3.4 Eigene Sender hinzufügen und importieren</h3>
+<p>Das Hinzufügen eines Senders von Hand und der Import einer Playlist (<code>.m3u</code>, <code>.m3u8</code>, <code>.pls</code>) stellen keine Anfrage. Die Datei oder der Text wird auf Ihrem Gerät gelesen, nichts wird hochgeladen. Keine Adresse daraus wird aufgerufen, bevor dieser Sender spielt; eine Erreichbarkeitsprüfung gibt es nicht. Diese Adressen stammen von Ihnen, nicht aus dem Verzeichnis, und wurden daher von niemandem geprüft.</p>
+
+<h3>3.5 Links zu anderen rheysoft-Erweiterungen</h3>
+<p>Der Abschnitt "Über" der Erweiterung kann Links zu anderen rheysoft-Erweiterungen im Add-on-Store Ihres Browsers zeigen. In Version 1.3.0 ist das ein Link, zu Session Depot auf Firefox Add-ons, nur in Firefox angezeigt. Das Anzeigen des Links sendet nichts. Ein Klick öffnet die Store-Seite wie jeden anderen Link in einem neuen Tab, ohne Referrer; der Store erhält Ihren Besuch dann wie bei jeder anderen Seite, die Sie öffnen, nach seiner eigenen Datenschutzerklärung.</p>
+
+<h3>3.6 Was der Browser den Anfragen hinzufügt</h3>
+<ul>
+  <li><strong>Kein <code>Referer</code></strong>: Jede Anfrage der Erweiterung (Datenanfragen, Streams, Logos) und jeder Link, den sie öffnet, wird ohne Referrer gesendet, sodass kein Server die Adresse der Erweiterungsseite erfährt.</li>
+  <li><strong><code>Origin</code> bei Anfragen an Radio Browser und Gumroad</strong>: Der Browser fügt diesen Header hinzu, die Erweiterung kann ihn nicht entfernen. In Firefox lautet er <code>moz-extension://&lt;ID&gt;</code>; die ID wird für Ihre Installation zufällig erzeugt und bleibt gleich, solange die Erweiterung installiert ist. Radio Browser und Gumroad können Anfragen derselben Installation daher wiedererkennen. In Chrome und Edge lautet er <code>chrome-extension://&lt;ID&gt;</code>; die ID gehört zur Store-Version und ist für alle gleich, die die Erweiterung aus diesem Store installiert haben. Sie kennzeichnet nicht Ihre Installation. Wir selbst speichern oder senden keine dieser IDs.</li>
+  <li><strong>Streams und Logos</strong>: ohne <code>Origin</code> und ohne <code>Referer</code> gesendet.</li>
+</ul>
+
+<h2>4. Wecker</h2>
+<p>Wecker werden nur auf Ihrem Gerät angelegt, gespeichert und geplant, mit der <code>alarms</code>-Schnittstelle des Browsers. Das Anlegen, Ändern oder Löschen eines Weckers sendet nichts. Löst ein Wecker aus, spielt er seinen Sender oder Ihren zuletzt gespielten Sender; startet dieser nicht, versucht er weitere Sender aus Ihren Favoriten, insgesamt bis zu drei Sender. Jeder versuchte Sender ist eine gewöhnliche Stream-Verbindung (3.3); an Radio Browser wird nichts gesendet. Der Browser muss zur Weckzeit laufen und der Computer wach sein. Ohne Premium löst nur der älteste Wecker aus; die anderen sind pausiert, und Sie können sie weiterhin ausschalten oder löschen.</p>
+
+<h2>5. Backups</h2>
+<p><strong>Vollständiges Backup</strong> (Einstellungen, Backup; kostenlos): eine Datei mit Ihren Favoriten, eigenen Sendern, Notizen, Lautstärken je Sender, Favoritengruppen, den Einstellungen Design, eigene Farben, Position der Tab-Leiste, Anzeigeoptionen, Senderlogo-Einstellung, Einstellung zur Lautstärke je Sender, Sortierungen, allgemeine Lautstärke und Verhalten des Weckers während der Wiedergabe, den Wiedergabezählern (Hörstatistik, ohne Datum) und Ihren Weckern mit ihren Sendern. Es enthält <strong>nicht</strong> Ihren Lizenzschlüssel oder andere Lizenzdaten, die Geräte-ID (<code>machineId</code>), zuletzt gehörte Sender, den Vor/Zurück-Verlauf, den Wiedergabezustand, die gespeicherten Verzeichnisdaten, zugeklappte Überschriften, die Ansicht, den zuletzt offenen Tab und Weckerergebnisse.</p>
+<p><strong>Favoriten-Backup</strong> (Favoriten, Premium): Ihre Favoriten, eigenen Sender, Notizen, Lautstärken je Sender und Favoritengruppen.</p>
+<p>Ein Backup wird vom Browser als gewöhnlicher Download gespeichert; die Erweiterung lädt nichts hoch. Wer Zugriff auf Ihren Download-Ordner hat, einschließlich Backup- oder Cloud-Sync-Software, kann es lesen.</p>
+<p>Der <strong>Import</strong> liest die Datei auf Ihrem Gerät. Nichts wird geschrieben, bevor Sie bestätigen. Favoriten, Sender, Notizen, Lautstärken und Gruppen werden mit Ihren vorhandenen zusammengeführt. Einstellungen aus der Datei ersetzen Ihre aktuellen Einstellungen; würde die Datei Senderlogos einschalten, sagt die Bestätigung das, weil der Browser dann die Logo-Server kontaktiert (3.3). Bei Wiedergabezählern bleibt der höhere von gespeichertem und importiertem Wert. Wecker werden nur importiert, wenn Sie "Auch Wecker importieren" ankreuzen, und kommen dann ausgeschaltet an. Ein Import verändert die Lizenz nie.</p>
+
+<h2>6. Berechtigungen der Erweiterung</h2>
+<ul>
+  <li><strong><code>storage</code></strong> (alle Browser): die Daten aus Abschnitt 1 auf Ihrem Gerät speichern.</li>
+  <li><strong><code>alarms</code></strong> (alle Browser): Sleep-Timer und Wecker, in Firefox zusätzlich das Wachhalten der Hintergrundseite während der Wiedergabe. Nur lokal.</li>
+  <li><strong><code>sidePanel</code></strong> (Chrome und Edge) und <strong><code>sidebar_action</code></strong> (Firefox): den Player in der Seitenleiste anzeigen.</li>
+  <li><strong><code>offscreen</code></strong> (Chrome und Edge): ein unsichtbares Audiodokument, das weiterspielt, wenn die Seitenleiste geschlossen ist. Firefox spielt Audio stattdessen in seiner Hintergrundseite.</li>
+  <li><strong><code>commands</code></strong> (alle Browser): Tastenkürzel. Liest keine Daten.</li>
+</ul>
+<p>Die Erweiterung deklariert keine Host-Berechtigungen und keinen Zugriff auf Tabs, Verlauf, Lesezeichen, Cookies oder die Zwischenablage.</p>
+
+<h2>7. Premium und Bezahlung</h2>
+<p>Premium ist ein einmaliger Kauf, abgewickelt über Gumroad. Die Erweiterung sieht Ihre Zahlungsdaten nie. Nach dem Kauf erhalten Sie von Gumroad einen Lizenzschlüssel, den Sie in der Erweiterung eingeben; ein Schlüssel kann auf bis zu 5 Geräten oder Browsern aktiviert werden.</p>
+
+<h2>8. Datenangaben in den Stores</h2>
+<p>In Firefox deklariert die Erweiterung in ihrem Manifest die Datenkategorie "Suchbegriffe" als erforderlich (Suchtext und Filter an Radio Browser, 3.1) und "Authentifizierungs-Informationen" als optional (der Lizenzschlüssel an Gumroad, 3.2). Firefox zeigt die erforderliche Kategorie bei der Installation und beide unter <code>about:addons</code>. Die Datenschutzangaben der Einträge bei Edge Add-ons und im Chrome Web Store nennen dieselben zwei Datenflüsse. Andere Daten werden nicht erhoben, und keine werden verkauft, für Werbung genutzt oder zu einem anderen Zweck weitergegeben.</p>
+
+<h2>9. Ihre Rechte</h2>
+<ul>
+  <li><strong>Auskunft und Export</strong>: Alles liegt in Ihrem Browser (Abschnitt 1); ein Backup (Abschnitt 5) gibt Ihnen eine lesbare Kopie.</li>
+  <li><strong>Löschung</strong>: "Alle lokalen Daten löschen" in den Einstellungen löscht jeden Schlüssel, den die Erweiterung speichert. Das Deinstallieren der Erweiterung löscht sie ebenfalls.</li>
+  <li><strong>Premium deaktivieren</strong> auf einem Gerät, ohne den Schlüssel zu verlieren: "Premium auf diesem Gerät deaktivieren" in den Einstellungen.</li>
+  <li><strong>Datenfreigabe in Firefox zurücknehmen</strong> für die Lizenzprüfung, jederzeit unter <code>about:addons</code> (3.2).</li>
+  <li><strong>Widerspruch</strong>: eine Funktion nicht mehr verwenden oder die Erweiterung deinstallieren.</li>
+  <li><strong>Beschwerde</strong>: Sie können sich bei einer Datenschutz-Aufsichtsbehörde beschweren (Abschnitt 15).</li>
+</ul>
+<p>Wir haben keine personenbezogenen Daten über Sie gespeichert; auf Auskunfts- oder Löschanfragen können wir daher nur das bestätigen. Schreiben Sie an <a href="mailto:rheysoft@gmail.com">rheysoft@gmail.com</a>.</p>
+
+<h2>10. Rechtsgrundlage (Art. 6 DSGVO)</h2>
+<p>Anfragen an Radio Browser sowie an Stream- und Logo-Server erbringen die Funktionen, die Sie nutzen (Art. 6 Abs. 1 lit. b DSGVO), und liegen im berechtigten Interesse, die Funktionen der Erweiterung bereitzustellen (Art. 6 Abs. 1 lit. f DSGVO). Die Lizenzprüfung dient dem Kaufvertrag über Premium (Art. 6 Abs. 1 lit. b DSGVO); in Firefox erfolgt sie zusätzlich nur mit der in 3.2 beschriebenen Datenfreigabe. Das Laden von Senderlogos aus dem Internet ist Ihre Wahl in den Einstellungen.</p>
+
+<h2>11. Kinder</h2>
+<p>Die Erweiterung richtet sich nicht an Kinder unter 13 Jahren. Wir erheben von niemandem Daten.</p>
+
+<h2>12. Speicherdauer</h2>
+<ul>
+  <li><strong>Auf Ihrem Gerät</strong>: bis Sie die Daten löschen, zurücksetzen oder die Erweiterung deinstallieren, sofern Abschnitt 1 keine kürzere Dauer nennt.</li>
+  <li><strong>Radio Browser, Gumroad, Stream- und Logo-Server</strong>: nach deren eigenen Regeln.</li>
+</ul>
+
+<h2>13. Übermittlung außerhalb der EU</h2>
+<p>Radio Browser sowie Stream- und Logo-Server können in jedem Land stehen; Ihr Browser verbindet sich mit ihnen wie mit jeder Website. Gumroad hat seinen Sitz in den USA; Lizenzprüfungen erreichen daher Server in den USA.</p>
+
+<h2>14. Änderungen dieser Datenschutzerklärung</h2>
+<p>Wir aktualisieren diese Erklärung, wenn sich der Umgang der Erweiterung mit Daten ändert. Version und Datum oben zeigen den aktuellen Stand. Eine Funktion, die nichts von Ihrem Gerät sendet, beginnt in einer späteren Version nicht damit, Daten zu senden, ohne dass diese Erklärung es vorher sagt.</p>
+
+<h2>15. Verantwortliche Stelle und Kontakt</h2>
+<p>Verantwortlich im Sinne der Datenschutz-Grundverordnung (DSGVO) ist:</p>
+<p>
+  rheysoft UG (haftungsbeschränkt)<br>
+  Weinbergstr. 38<br>
+  01445 Radebeul, Deutschland<br>
+  E-Mail: <a href="mailto:rheysoft@gmail.com">rheysoft@gmail.com</a>
+</p>
+<p>Impressum: <a href="https://rheysoft.com/impressum.html">rheysoft.com/impressum.html</a></p>
+<p>Zuständige Aufsichtsbehörde für die verantwortliche Stelle ist:</p>
+<p>
+  Sächsische Datenschutz- und Transparenzbeauftragte<br>
+  Postfach 11 01 32, 01330 Dresden<br>
+  <a href="https://www.datenschutz.sachsen.de" target="_blank" rel="noopener noreferrer">www.datenschutz.sachsen.de</a>
+</p>
+<p>Sie können sich auch an die Aufsichtsbehörde Ihres gewöhnlichen Aufenthaltsorts oder Arbeitsplatzes wenden.</p>
+
+</main>
+
+<footer>
+  <p>
+    <a href="/impressum.html">Impressum</a><span class="sep" aria-hidden="true">|</span><a href="/datenschutz.html">Datenschutz</a><span class="sep" aria-hidden="true">|</span><a href="/privacy.html">Privacy Policy</a>
+  </p>
+  <p>
+    Produkt-Datenschutzerklärungen: <a href="/privacy_radio-widget_de.html">Radio Widget</a>
+  </p>
+  <p>&copy; 2026 rheysoft UG (haftungsbeschränkt) | Alle Rechte vorbehalten</p>
+</footer>
+</body>
+</html>
