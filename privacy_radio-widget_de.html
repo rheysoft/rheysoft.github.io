@@ -120,8 +120,8 @@
   <ul>
     <li>rheysoft erhält keine Daten von der Erweiterung. Wir betreiben keinen Server dafür, und es gibt keine Analyse, keine Telemetrie und keine Absturzberichte.</li>
     <li>Alles, was die Erweiterung speichert (Favoriten, eigene Sender, Notizen, Gruppen, Wecker, Lautstärken, Statistik, Einstellungen, Lizenzstatus), liegt in Ihrem Browser, in <code>storage.local</code>. Zwei Dinge, die Sie selbst angeben, verlassen Ihr Gerät, jeweils nur an einen Dritten: Suchtext und Filter aus "Entdecken" an Radio Browser (3.1) und Ihr Lizenzschlüssel an Gumroad, nur während Premium aktiviert oder geprüft wird (3.2).</li>
-    <li>Das Öffnen der Erweiterung sendet nichts. Radio Browser wird erst kontaktiert, wenn Sie den Tab "Entdecken" öffnen, suchen, filtern oder Radio Roulette verwenden. Das Starten eines Senders sendet nichts an Radio Browser; kontaktiert wird nur der Stream-Server des Senders (3.3).</li>
-    <li>Senderlogos aus dem Internet sind standardmäßig aus. Wenn Sie sie einschalten, sehen die Logo-Server der angezeigten Sender Ihre IP-Adresse (3.3).</li>
+    <li>Das Öffnen der Erweiterung sendet nichts, mit einer Ausnahme: Wenn Senderlogos aus dem Internet eingeschaltet sind, lädt das Öffnen der Seitenleiste oder des Popups das Logo des zuletzt gespielten Senders, und die Seitenleiste lädt zusätzlich die Logos der zuletzt gehörten Sender (3.3). Radio Browser wird erst kontaktiert, wenn Sie den Tab "Entdecken" öffnen, suchen, filtern oder Radio Roulette verwenden. Das Starten eines Senders sendet nichts an Radio Browser; kontaktiert wird nur der Stream-Server des Senders (3.3).</li>
+    <li>Senderlogos aus dem Internet sind standardmäßig aus. Wenn Sie sie einschalten, sehen die Logo-Server der angezeigten Sender Ihre IP-Adresse, auch die der Sender, deren Logos schon beim Öffnen der Erweiterung geladen werden (3.3).</li>
     <li>Wecker werden nur lokal geplant und gespeichert (Abschnitt 4).</li>
     <li>Sie können jederzeit alles löschen, mit <strong>"Alle lokalen Daten löschen"</strong> in den Einstellungen.</li>
   </ul>
@@ -193,7 +193,7 @@
 <h3>3.3 Stream-Server und Senderlogos</h3>
 <ul>
   <li><strong>Audio-Stream</strong>: Wenn ein Sender spielt, verbindet sich der Browser direkt mit der Stream-Adresse dieses Senders. Die Erweiterung dient nicht als Proxy. Nur Adressen mit <code>http:</code> und <code>https:</code> werden angenommen.</li>
-  <li><strong>Senderlogos</strong>: <strong>standardmäßig aus</strong>. Solange "Senderlogos aus dem Internet laden und anzeigen" aus ist, wird kein Logo angefragt und ein lokales Notensymbol angezeigt. Wenn Sie die Einstellung einschalten, lädt das Öffnen einer Senderliste das Logo jedes Senders darin von dem Server, den das Verzeichnis für diesen Sender angibt, noch bevor Sie etwas abspielen. Jeder dieser Server sieht Ihre IP-Adresse. Nur Adressen mit <code>http:</code> und <code>https:</code> werden angenommen.</li>
+  <li><strong>Senderlogos</strong>: <strong>standardmäßig aus</strong>. Solange "Senderlogos aus dem Internet laden und anzeigen" aus ist, wird kein Logo angefragt und ein lokales Notensymbol angezeigt. Wenn Sie die Einstellung einschalten, lädt das Öffnen einer Senderliste das Logo jedes Senders darin von dem Server, den das Verzeichnis für diesen Sender angibt, noch bevor Sie etwas abspielen. Das Öffnen der Seitenleiste oder des Popups lädt außerdem das Logo des zuletzt gespielten Senders, und die Seitenleiste lädt die Logos der zuletzt gehörten Sender, gleich auf welchem Tab sie öffnet. Jeder dieser Server sieht Ihre IP-Adresse. Nur Adressen mit <code>http:</code> und <code>https:</code> werden angenommen.</li>
 </ul>
 <p>Stream- und Logo-Anfragen enthalten weder einen <code>Origin</code>- noch einen <code>Referer</code>-Header (3.6). Jeder Stream- oder Logo-Server sieht Ihre IP-Adresse und welchen Stream oder welches Bild Sie abgerufen haben.</p>
 
@@ -219,12 +219,18 @@
 <p>Ein Backup wird vom Browser als gewöhnlicher Download gespeichert; die Erweiterung lädt nichts hoch. Wer Zugriff auf Ihren Download-Ordner hat, einschließlich Backup- oder Cloud-Sync-Software, kann es lesen.</p>
 <p>Der <strong>Import</strong> liest die Datei auf Ihrem Gerät. Nichts wird geschrieben, bevor Sie bestätigen. Favoriten, Sender, Notizen, Lautstärken und Gruppen werden mit Ihren vorhandenen zusammengeführt. Einstellungen aus der Datei ersetzen Ihre aktuellen Einstellungen; würde die Datei Senderlogos einschalten, sagt die Bestätigung das, weil der Browser dann die Logo-Server kontaktiert (3.3). Bei Wiedergabezählern bleibt der höhere von gespeichertem und importiertem Wert. Wecker werden nur importiert, wenn Sie "Auch Wecker importieren" ankreuzen, und kommen dann ausgeschaltet an. Ein Import verändert die Lizenz nie.</p>
 
-<h2>6. Berechtigungen der Erweiterung</h2>
+<h2>6. Berechtigungen und weitere Manifest-Einträge</h2>
+<p>Berechtigungen, wie sie im Manifest unter <code>permissions</code> stehen:</p>
 <ul>
   <li><strong><code>storage</code></strong> (alle Browser): die Daten aus Abschnitt 1 auf Ihrem Gerät speichern.</li>
   <li><strong><code>alarms</code></strong> (alle Browser): Sleep-Timer und Wecker, in Firefox zusätzlich das Wachhalten der Hintergrundseite während der Wiedergabe. Nur lokal.</li>
-  <li><strong><code>sidePanel</code></strong> (Chrome und Edge) und <strong><code>sidebar_action</code></strong> (Firefox): den Player in der Seitenleiste anzeigen.</li>
-  <li><strong><code>offscreen</code></strong> (Chrome und Edge): ein unsichtbares Audiodokument, das weiterspielt, wenn die Seitenleiste geschlossen ist. Firefox spielt Audio stattdessen in seiner Hintergrundseite.</li>
+  <li><strong><code>sidePanel</code></strong> (nur Chrome und Edge): den Player in der Seitenleiste anzeigen.</li>
+  <li><strong><code>offscreen</code></strong> (nur Chrome und Edge): ein unsichtbares Audiodokument, das weiterspielt, wenn die Seitenleiste geschlossen ist. Firefox spielt Audio stattdessen in seiner Hintergrundseite.</li>
+</ul>
+<p>In Firefox fragt die Erweiterung nur <code>storage</code> und <code>alarms</code> an.</p>
+<p>Weitere Manifest-Einträge. Sie sind keine Berechtigungen und geben keinen Zugriff auf Daten:</p>
+<ul>
+  <li><strong><code>side_panel</code></strong> (Chrome und Edge) und <strong><code>sidebar_action</code></strong> (Firefox): die Seite, die den Player in der Seitenleiste zeigt.</li>
   <li><strong><code>commands</code></strong> (alle Browser): Tastenkürzel. Liest keine Daten.</li>
 </ul>
 <p>Die Erweiterung deklariert keine Host-Berechtigungen und keinen Zugriff auf Tabs, Verlauf, Lesezeichen, Cookies oder die Zwischenablage.</p>

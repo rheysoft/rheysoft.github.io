@@ -120,8 +120,8 @@
   <ul>
     <li>rheysoft receives no data from the extension. We operate no server for it, and there is no analytics, telemetry or crash reporting.</li>
     <li>Everything the extension keeps (favorites, your own stations, notes, groups, alarms, volumes, statistics, settings, license state) is stored in your browser, in <code>storage.local</code>. Two things you provide leave your device, each only to a third party: the search text and filters you use in Browse, to Radio Browser (3.1), and your license key, to Gumroad, only while Premium is being activated or verified (3.2).</li>
-    <li>Opening the extension sends nothing. Radio Browser is contacted only once you open the Browse tab, search, filter or use Radio Roulette. Starting a station sends nothing to Radio Browser; only the station's own stream server is contacted (3.3).</li>
-    <li>Station logos from the web are off by default. When you switch them on, the logo servers of the listed stations see your IP address (3.3).</li>
+    <li>Opening the extension sends nothing, with one exception: when station logos from the web are switched on, opening the side panel, the sidebar or the popup loads the logo of the last played station, and the side panel or sidebar also loads the logos of your recently played stations (3.3). Radio Browser is contacted only once you open the Browse tab, search, filter or use Radio Roulette. Starting a station sends nothing to Radio Browser; only the station's own stream server is contacted (3.3).</li>
+    <li>Station logos from the web are off by default. When you switch them on, the logo servers of the stations shown see your IP address, including those whose logos are loaded as soon as you open the extension (3.3).</li>
     <li>Wake-up alarms are scheduled and stored locally only (section 4).</li>
     <li>You can delete everything at any time with <strong>"Clear all local data"</strong> in Settings.</li>
   </ul>
@@ -193,7 +193,7 @@
 <h3>3.3 Stream servers and station logos</h3>
 <ul>
   <li><strong>Audio stream</strong>: when a station plays, the browser connects directly to that station's stream address. The extension does not act as a proxy. Only <code>http:</code> and <code>https:</code> addresses are accepted.</li>
-  <li><strong>Station logos</strong>: <strong>off by default</strong>. While "Load and show station logos from the web" is off, no logo is requested and a local music-note icon is shown. When you switch it on, opening a station list loads the logo of every station in it from the server the directory lists for that station, before you play anything. Each of those servers sees your IP address. Only <code>http:</code> and <code>https:</code> addresses are accepted.</li>
+  <li><strong>Station logos</strong>: <strong>off by default</strong>. While "Load and show station logos from the web" is off, no logo is requested and a local music-note icon is shown. When you switch it on, opening a station list loads the logo of every station in it from the server the directory lists for that station, before you play anything. Opening the side panel, the sidebar or the popup also loads the logo of the last played station, and the side panel or sidebar loads the logos of your recently played stations, whichever tab it opens on. Each of those servers sees your IP address. Only <code>http:</code> and <code>https:</code> addresses are accepted.</li>
 </ul>
 <p>Stream and logo requests carry neither an <code>Origin</code> nor a <code>Referer</code> header (3.6). Each stream or logo server sees your IP address and which stream or image you requested.</p>
 
@@ -219,12 +219,18 @@
 <p>A backup is saved by the browser as an ordinary download; the extension uploads nothing. Anyone with access to your download folder, including backup or cloud-sync software, can read it.</p>
 <p><strong>Import</strong> reads the file on your device. Nothing is written until you confirm. Favorites, stations, notes, volumes and groups are merged with what you have. Settings from the file replace your current settings; if the file would switch station logos on, the confirmation says so, because the browser then contacts the logo servers (3.3). Play counts keep the higher of the stored and the imported number. Wake-up alarms are imported only if you tick "Also import wake-up alarms", and then arrive switched off. An import never touches the license.</p>
 
-<h2>6. Extension permissions</h2>
+<h2>6. Permissions and other manifest entries</h2>
+<p>Permissions, as listed under <code>permissions</code> in the manifest:</p>
 <ul>
   <li><strong><code>storage</code></strong> (all browsers): store the data in section 1 on your device.</li>
   <li><strong><code>alarms</code></strong> (all browsers): the sleep timer and the wake-up alarms, and on Firefox keeping the background page awake while audio plays. Local only.</li>
-  <li><strong><code>sidePanel</code></strong> (Chrome and Edge) and <strong><code>sidebar_action</code></strong> (Firefox): show the player in the side panel or sidebar.</li>
-  <li><strong><code>offscreen</code></strong> (Chrome and Edge): a hidden audio document that keeps playing when the side panel is closed. Firefox plays audio in its background page instead.</li>
+  <li><strong><code>sidePanel</code></strong> (Chrome and Edge only): show the player in the side panel.</li>
+  <li><strong><code>offscreen</code></strong> (Chrome and Edge only): a hidden audio document that keeps playing when the side panel is closed. Firefox plays audio in its background page instead.</li>
+</ul>
+<p>On Firefox the extension asks for <code>storage</code> and <code>alarms</code> only.</p>
+<p>Other manifest entries. They are not permissions and give no access to data:</p>
+<ul>
+  <li><strong><code>side_panel</code></strong> (Chrome and Edge) and <strong><code>sidebar_action</code></strong> (Firefox): the page that shows the player in the side panel or sidebar.</li>
   <li><strong><code>commands</code></strong> (all browsers): keyboard shortcuts. Reads no data.</li>
 </ul>
 <p>The extension declares no host permissions and no access to tabs, history, bookmarks, cookies or the clipboard.</p>
