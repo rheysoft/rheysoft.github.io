@@ -1,0 +1,1625 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Datenschutzerklärung / Privacy Policy - Session Widget | rheysoft</title>
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="referrer" content="no-referrer" />
+  <link rel="icon" href="/assets/brand/favicon-lozenge.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/brand/lozenge-icon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/brand/lozenge-icon-16.png" />
+  <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon-180.png" />
+  <meta name="theme-color" content="#0e1a2e" />
+  <link rel="stylesheet" href="/fonts.css">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <style>
+    strong { color: var(--text); font-weight: 600; }
+    code {
+      font-family: var(--mono);
+      font-size: 0.92em;
+      background: rgba(0,0,0,0.25);
+      border: 1px solid var(--border);
+      padding: 1px 6px;
+      border-radius: 3px;
+      color: var(--accent2);
+      overflow-wrap: anywhere;
+    }
+
+    /* LANGUAGE SWITCH AND SECTIONS (this page holds German and English) */
+    .lang-nav {
+      display: flex; flex-wrap: wrap; gap: 0.75rem;
+      margin-bottom: 2.5rem;
+      font-family: var(--mono); font-size: 0.75rem;
+    }
+    .lang-section + .lang-section {
+      margin-top: 4rem; padding-top: 3rem;
+      border-top: 1px solid var(--border);
+    }
+
+    /* VERSION BOX */
+    .meta-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--accent);
+      border-radius: 0 6px 6px 0;
+      padding: 1rem 1.25rem;
+      margin-bottom: 2rem;
+      font-family: var(--mono); font-size: 0.8rem;
+      color: var(--text-dim);
+    }
+
+    /* DATA TABLE */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 16px 0 22px;
+      font-size: 14.5px;
+    }
+    th, td {
+      text-align: left;
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+      color: var(--text);
+    }
+    th {
+      color: var(--accent);
+      font-family: var(--mono);
+      font-size: 11px;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      border-bottom: 1px solid rgba(200,168,75,0.35);
+    }
+    .key { display: block; margin-top: 0.3rem; font-weight: 400; }
+    .tag {
+      display: inline-block;
+      font-family: var(--mono); font-size: 0.72rem;
+      border: 1px solid var(--border); border-radius: 3px;
+      padding: 0.1rem 0.4rem;
+      color: var(--text-dim);
+    }
+    .tag.local  { color: var(--ok);   border-color: rgba(34,197,94,0.35); }
+    .tag.remote { color: var(--warn); border-color: rgba(245,158,11,0.35); }
+
+    /* RIGHTS */
+    .rights-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.6rem 1.5rem;
+      margin-bottom: 1rem;
+    }
+    .rights-ref { color: var(--text-dim); font-size: 0.88rem; }
+
+    /* Narrow screens: one block per table row, header row kept for screen
+       readers only; the first cell (the category) leads each block. */
+    @media (max-width: 600px) {
+      table { font-size: 13px; }
+      .table-scroll { overflow-x: auto; }
+      .table-scroll table, .table-scroll tbody,
+      .table-scroll tr, .table-scroll td { display: block; width: 100%; }
+      .table-scroll thead {
+        position: absolute; width: 1px; height: 1px; overflow: hidden;
+        clip-path: inset(50%); white-space: nowrap;
+      }
+      .table-scroll tr { padding: 0.75rem 0; border-bottom: 1px solid var(--border); }
+      .table-scroll td { border: 0; padding: 0.15rem 0; overflow-wrap: break-word; }
+      .table-scroll td:first-child { font-weight: 600; color: var(--accent2); }
+      .rights-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<nav class="site-nav" aria-label="Hauptnavigation">
+  <a href="/" class="nav-brand" aria-label="rheysoft - Home">
+    <img src="/assets/brand/lockup-horizontal-720x206.png" alt="rheysoft" width="119" height="34" />
+  </a>
+  <ul class="nav-links">
+    <li><a href="/impressum.html">Impressum</a></li>
+    <li><a href="/datenschutz.html">Datenschutz</a></li>
+    <li><a href="/privacy.html">Privacy</a></li>
+  </ul>
+</nav>
+
+<main>
+
+  <nav class="lang-nav" aria-label="Sprache / Language">
+    <a href="#de">Deutsch</a>
+    <a href="#en">English</a>
+  </nav>
+
+
+  <!-- Deutsch -->
+  <section class="lang-section" id="de" lang="de">
+  <div class="page-header">
+    <div class="label">Deutsch</div>
+    <h1>Datenschutzerklärung</h1>
+  </div>
+  <p>Session Widget ist eine Browser-Extension für Firefox, Chrome und Edge. Wo
+  sich ihr Verhalten in diesen Browsern unterscheidet, ist das im jeweiligen
+  Abschnitt angegeben. Diese Datenschutzerklärung erklärt, welche Daten bei der
+  Nutzung der Extension verarbeitet werden und welche Rechte Sie als betroffene
+  Person haben.</p>
+  <p>Session Widget hieß bis Version 1.1.0 "Session Depot". Für Session Depot gilt
+  weiterhin dessen eigene
+  <a href="/privacy-session-depot.html">Datenschutzerklärung</a>. In Firefox ist
+  Session Widget eine eigene Erweiterung neben Session Depot: Daten von Session
+  Depot gehen nicht von selbst auf Session Widget über. Sie können sie mit einer
+  Backup-Datei von Session Depot übernehmen (Abschnitt 4.10).</p>
+
+  <div class="meta-box">
+    <strong>Stand:</strong> [EFFECTIVE-DATE] |
+    <strong>Geltungsbereich:</strong> Session Widget, Version 1.2.0 und später,
+    bis zu einer Änderung dieser Datenschutzerklärung
+  </div>
+
+  <h2>1. Verantwortliche Stelle</h2>
+  <p>Verantwortlich für die Verarbeitung personenbezogener Daten im Sinne der
+  Datenschutz-Grundverordnung (DSGVO) ist:</p>
+  <p>
+    rheysoft UG (haftungsbeschränkt)<br />
+    Weinbergstr. 38<br />
+    01445 Radebeul, Deutschland<br />
+    E-Mail: <a href="mailto:rheysoft@gmail.com">rheysoft@gmail.com</a>
+  </p>
+
+  <h2>2. Grundsatz: Lokale Datenspeicherung</h2>
+  <p>Session Widget benötigt keinen Account, keine Registrierung und übermittelt
+  Ihre Browsing-Daten (gespeicherte Sessions, Tab-Adressen, Leseliste)
+  <strong>zu keinem Zeitpunkt an externe Server</strong>.</p>
+  <p>Alle Nutzungsdaten werden ausschließlich auf Ihrem Gerät gespeichert: im
+  lokalen Browser-Speicher der Extension (<code>storage.local</code>), für den
+  Fenster-Zwischenspeicher im Sitzungsspeicher des Browsers
+  (<code>storage.session</code>, Abschnitt 4.6) und in Dateien. Dateien entstehen
+  nur, wenn Sie ein Backup oder einen Export speichern (Abschnitt 4.3) oder die
+  Dateikopie des täglichen Auto-Backups einschalten (Abschnitt 4.4). Die Extension
+  nutzt keine Synchronisierung über den Browser (<code>storage.sync</code>), kein
+  <code>localStorage</code> und keine IndexedDB. Die Daten bleiben unter Ihrer
+  vollständigen Kontrolle.</p>
+  <p>Die Extension enthält keine Analyse-, Telemetrie- oder Tracking-Funktionen
+  und lädt keinen Code, keine Skripte und keine Schriftarten aus dem Netz. Ihre
+  Content Security Policy erlaubt nur die Skripte, die in der Extension enthalten
+  sind, und Verbindungen nur zu <code>https://api.gumroad.com</code>. Der Code
+  der Extension setzt und liest keine Cookies. Die einzige Netzwerkanfrage der
+  Extension ist die Lizenzprüfung (Abschnitt 4.2).</p>
+  <p>Aus privaten Fenstern speichert Session Widget nichts (Abschnitt 4.7).</p>
+
+  <h2>3. Verarbeitete Daten im Überblick</h2>
+  <p>Unter jeder Datenkategorie steht der Name, unter dem die Extension die Daten
+  im Browser-Speicher ablegt.</p>
+
+  <div class="table-scroll">
+  <table>
+    <thead>
+      <tr>
+        <th>Datenkategorie</th>
+        <th>Inhalt</th>
+        <th>Speicherort</th>
+        <th>Übertragung</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Session-Daten <code class="key">sessions</code></td>
+        <td>Name, Beschreibung, Tags, Sperr-Kennzeichen, Zeitpunkt der Erstellung
+        und der letzten Änderung; je Fenster die Tabs mit Adresse, Seitentitel,
+        eingebettetem Seitensymbol, Tab-Gruppe (Name und Farbe), Notiz und der
+        Angabe, ob der Tab angeheftet oder aktiv ist; Anzahl der beim Speichern
+        ausgelassenen Tabs ohne http- oder https-Adresse; bei automatisch
+        angelegten Sessions die Angabe, dass und auf welchem Weg sie entstanden
+        sind (Abschnitt 4.5)</td>
+        <td>Lokal auf Ihrem Gerät</td>
+        <td><span class="tag local">Nur lokal</span></td>
+      </tr>
+      <tr>
+        <td>Workspaces (Arbeitsbereiche) <code class="key">workspaces</code></td>
+        <td>Name, Farbe, zugeordnete Sessions, Zeitpunkt der Erstellung (bis zu 2
+        kostenlos, weitere mit Premium)</td>
+        <td>Lokal auf Ihrem Gerät</td>
+        <td><span class="tag local">Nur lokal</span></td>
+      </tr>
+      <tr>
+        <td>Leseliste <code class="key">readingQueue</code></td>
+        <td>Adresse, Seitentitel, eingebettetes Seitensymbol, Zeitpunkt des
+        Hinzufügens, Gelesen-Status, Notiz (bis zu 500 Zeichen), Zeitpunkt, bis
+        zu dem ein Eintrag zurückgestellt ist, und Zeitpunkt, zu dem er wieder
+        fällig wurde (Abschnitt 4.8); bis zu 3 Einträge kostenlos, weitere mit
+        Premium</td>
+        <td>Lokal auf Ihrem Gerät</td>
+        <td><span class="tag local">Nur lokal</span></td>
+      </tr>
+      <tr>
+        <td>Einstellungen <code class="key">settings</code></td>
+        <td>Theme (auch eigene Farben), Konfiguration des täglichen Auto-Backups
+        und seiner Dateikopie, Intervall der Backup-Erinnerung, Art des
+        Wiederherstellens (beim Anklicken oder sofort), Verhalten beim
+        Wiederherstellen mehrerer Fenster, die beim Browserstart zu öffnende
+        Session (Premium), Optionen des Fokusmodus, ob die Erinnerung an fällige
+        Einträge der Leseliste eingeschaltet ist, Breite des Detailbereichs im
+        "Session Manager", ob die Leiste der Workspaces eingeklappt ist; außerdem
+        voreingestellte Werte (Standardwerte) für Sprache und Gruppieren nach
+        Domain</td>
+        <td>Lokal auf Ihrem Gerät</td>
+        <td><span class="tag local">Nur lokal</span></td>
+      </tr>
+      <tr>
+        <td>Auto-Save-Konfiguration <code class="key">autoSave</code></td>
+        <td>Ob das Speichern im Intervall und das Speichern beim Schließen eines
+        Fensters eingeschaltet sind, Intervall, Anzahl der aufbewahrten Einträge
+        je Art, Zeitpunkt der letzten automatischen Speicherung. Nicht Teil von
+        Backups</td>
+        <td>Lokal auf Ihrem Gerät</td>
+        <td><span class="tag local">Nur lokal</span></td>
+      </tr>
+      <tr>
+        <td>Lizenzdaten (Premium) <code class="key">license</code></td>
+        <td>Lizenzschlüssel, Prüfstatus und Zeitpunkt der letzten erfolgreichen
+        Prüfung, Erstattungsvermerk, die auf diesem Gerät aktivierten Schlüssel;
+        keine E-Mail-Adresse. Nie Teil eines Backups (Abschnitt 4.2)</td>
+        <td>Lokal auf Ihrem Gerät</td>
+        <td><span class="tag remote">Schlüssel an Gumroad übermittelt</span></td>
+      </tr>
+      <tr>
+        <td>Auto-Backups (Premium, optional) <code class="key">autoBackups</code></td>
+        <td>Tägliche Kopie von Sessions, Leseliste, Workspaces und Einstellungen
+        mit Erstellungszeitpunkt, ohne Lizenzdaten; 3, 4 oder 5 Kopien
+        (Standard 5), die älteste wird zuerst entfernt (Abschnitt 4.3)</td>
+        <td>Lokal auf Ihrem Gerät</td>
+        <td><span class="tag local">Nur lokal</span></td>
+      </tr>
+      <tr>
+        <td>Wiederherstellungs-Snapshot <code class="key">crashRecovery</code></td>
+        <td>Adresse, Titel, Tab-Gruppe (Name und Farbe), eingebettetes
+        Seitensymbol und Angabe, ob angeheftet oder aktiv, je Tab der offenen
+        normalen, nicht privaten Fenster; Zeitpunkt der Speicherung. Nur solange
+        "Tabs beim Schließen eines Fensters speichern" eingeschaltet ist.
+        Speicherdauer: bis zur nächsten Speicherung, längstens bis zum nächsten
+        Browserstart oder bis zum Ausschalten der Option (Abschnitt 4.5)</td>
+        <td>Lokal auf Ihrem Gerät</td>
+        <td><span class="tag local">Nur lokal</span></td>
+      </tr>
+      <tr>
+        <td>Wiederherstellungs-Metadaten <code class="key">recoveryMeta</code></td>
+        <td>Zeitpunkt des zuletzt verarbeiteten Snapshots, damit derselbe Snapshot
+        nicht zweimal als Session gespeichert wird; keine Browsing-Daten</td>
+        <td>Lokal auf Ihrem Gerät</td>
+        <td><span class="tag local">Nur lokal</span></td>
+      </tr>
+      <tr>
+        <td>Backup-Erinnerung und Dateikopie <code class="key">backupMeta</code></td>
+        <td>Zeitpunkt der letzten Backup-Datei, Zeitpunkt des letzten "Später" bei
+        der Backup-Erinnerung (oder der Installation oder Aktualisierung, ab der
+        die Erinnerung zählt), Zeitpunkt und gegebenenfalls Fehler der letzten
+        Dateikopie (Abschnitte 4.4 und 4.12)</td>
+        <td>Lokal auf Ihrem Gerät</td>
+        <td><span class="tag local">Nur lokal</span></td>
+      </tr>
+      <tr>
+        <td>Datenprüfung nach einem Update <code class="key">updateCheck</code></td>
+        <td>Ergebnis der Prüfung beim letzten Update der Extension: Zeitpunkt,
+        alte und neue Versionsnummer, Anzahlen vor und nach dem Update (Abschnitt
+        4.12); keine Inhalte</td>
+        <td>Lokal auf Ihrem Gerät</td>
+        <td><span class="tag local">Nur lokal</span></td>
+      </tr>
+      <tr>
+        <td>Speicherproblem <code class="key">storageEvent</code></td>
+        <td>Art und Zeitpunkt des letzten Speicherproblems, bei entfernten
+        Auto-Backups deren Anzahl (Abschnitt 4.12); keine Inhalte</td>
+        <td>Lokal auf Ihrem Gerät</td>
+        <td><span class="tag local">Nur lokal</span></td>
+      </tr>
+      <tr>
+        <td>Fokusmodus-Zustand <code class="key">focusMode</code></td>
+        <td>Tabs der Fenster vor dem Aktivieren (für die Rückkehr), Fenster-IDs,
+        gewählter Workspace, zugehörige Sessions, Zeitpunkte des Aktivierens und
+        Verlassens. Speicherdauer: vom Aktivieren bis zum Verlassen des
+        Fokusmodus, auch über einen Neustart des Browsers hinweg
+        (Abschnitt 4.11)</td>
+        <td>Lokal auf Ihrem Gerät</td>
+        <td><span class="tag local">Nur lokal</span></td>
+      </tr>
+      <tr>
+        <td>Fokusmodus-Hinweis <code class="key">focusExitNote</code></td>
+        <td>Für den Hinweis nach dem letzten Verlassen des Fokusmodus: Name jeder
+        Session, die nicht überschrieben wurde, der Grund (gesperrt oder
+        geändert), der Name der dafür neu gespeicherten Session und der
+        Zeitpunkt; bis Sie den Hinweis schließen (Abschnitt 4.11)</td>
+        <td>Lokal auf Ihrem Gerät</td>
+        <td><span class="tag local">Nur lokal</span></td>
+      </tr>
+      <tr>
+        <td>Fenster-Zwischenspeicher <code class="key">windowCache</code>,
+        <code class="key">focusClosedWindows</code></td>
+        <td>Tab-Titel, Tab-Adressen, Tab-Gruppen (Name und Farbe), eingebettete
+        Seitensymbole und die Angabe, ob ein Tab angeheftet oder aktiv ist, der
+        offenen normalen Fenster; Fenstertyp und Privat-Kennzeichen; IDs der
+        Fenster, die der Fokusmodus selbst geschlossen hat (Abschnitt 4.6)</td>
+        <td>Sitzungsspeicher des Browsers, beim Beenden geleert</td>
+        <td><span class="tag local">Nur lokal</span></td>
+      </tr>
+      <tr>
+        <td>Bedienzustand <code class="key">lastPanelTab</code></td>
+        <td>Zuletzt geöffneter Reiter der Seitenleiste</td>
+        <td>Sitzungsspeicher des Browsers, beim Beenden geleert</td>
+        <td><span class="tag local">Nur lokal</span></td>
+      </tr>
+      <tr>
+        <td>Backup- und Export-Dateien</td>
+        <td>Von Ihnen gespeicherte Backups, heruntergeladene Auto-Backups und
+        exportierte Sessions (Abschnitt 4.3)</td>
+        <td>Datei an dem von Ihnen gewählten Ort</td>
+        <td><span class="tag local">Nur lokal</span></td>
+      </tr>
+      <tr>
+        <td>Dateikopie des Auto-Backups (Premium, optional)</td>
+        <td>Inhalt wie ein Backup, sieben Dateien, eine je Wochentag
+        (Abschnitt 4.4)</td>
+        <td>Ordner "Session Widget" im Download-Ordner</td>
+        <td><span class="tag local">Nur lokal</span></td>
+      </tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2>4. Einzelne Verarbeitungsvorgänge</h2>
+
+  <h3>4.1 Session-Speicherung (Kernfunktion)</h3>
+  <p>Wenn Sie eine Session speichern (im Popup das aktuelle Fenster, mit Premium
+  alle Fenster, oder per Tastenkürzel), liest die Extension die Adressen,
+  Seitentitel, Tab-Gruppen und die Angabe, ob ein Tab angeheftet oder aktiv ist,
+  aus Ihrem Browser aus. Diese Daten werden <strong>ausschließlich lokal</strong>
+  in <code>storage.local</code> gespeichert. Das Popup speichert nur Tabs mit
+  http- oder https-Adressen und nennt die Zahl der ausgelassenen Tabs.</p>
+  <p>Favicons (Seitensymbole) werden <strong>nicht</strong> als Adressen
+  gespeichert oder von externen Servern nachgeladen. Liefert der Browser ein
+  Seitensymbol bereits als eingebettetes Bild (<code>data:</code>-Adresse), wird
+  dieses Bild mit dem Tab gespeichert. Andernfalls zeigt die Extension in Chrome
+  und Edge das Seitensymbol aus dem lokalen Browser-Cache über die
+  Favicon-Schnittstelle des Browsers an; dieselbe Schnittstelle liefert auch das
+  Symbol eines noch nicht geladenen Tabs (Abschnitt 4.9). In Firefox wird
+  stattdessen ein neutrales Platzhaltersymbol angezeigt. Beim Anzeigen Ihrer
+  Sessions werden somit <strong>keine Verbindungen zu den gespeicherten
+  Websites</strong> aufgebaut.</p>
+  <p>Auch das Bearbeiten (Umbenennen, Sperren, Tags, Notizen zu Tabs, Gruppieren
+  und Sortieren, Zusammenführen), die Suche und die Statistik (Premium) laufen
+  lokal. Die Statistik wird beim Anzeigen aus den gespeicherten Daten berechnet
+  und nicht gespeichert.</p>
+  <ul>
+    <li>Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO (Vertragserfüllung: die
+    Session-Speicherung ist die Kernleistung der Extension)</li>
+    <li>Speicherdauer: Bis Sie die Session löschen oder die Extension deinstallieren</li>
+    <li>Externe Übermittlung: Keine</li>
+  </ul>
+
+  <h3>4.2 Lizenzprüfung (nur Premium)</h3>
+  <p>Wenn Sie in den Einstellungen im Abschnitt "Premium-Lizenz" einen
+  Lizenzschlüssel eingeben und auf "Prüfen" klicken, sendet die Extension eine
+  Anfrage an Gumroad (<code>api.gumroad.com</code>) zur Prüfung. Die Anfrage
+  enthält genau drei Angaben: den Lizenzschlüssel, die Produkt-ID und eine
+  Angabe, ob diese Prüfung den Aktivierungszähler von Gumroad erhöht (nur bei der
+  ersten Aktivierung des Schlüssels auf diesem Gerät). Die Extension sendet die
+  Anfrage ohne Cookies und ohne Referrer. Tab-Inhalte, gespeicherte Sessions oder
+  andere Browsing-Daten sind nicht Teil der Anfrage. Ist das Schlüsselfeld leer,
+  wird nichts gesendet. Die Extension hat keine Host-Berechtigung; die Anfrage ist
+  nur möglich, weil ihre Content Security Policy diese eine Adresse erlaubt.</p>
+  <p>In Firefox sendet die Extension die Anfrage nur mit Ihrer Zustimmung. Bei der
+  Installation fragt Firefox nichts. Firefox fragt die Zustimmung in einem eigenen
+  Dialog ab, wenn Sie zum ersten Mal auf "Prüfen" klicken (Datenkategorie
+  "Authentifizierungs-Informationen"). Lehnen Sie ab, wird nichts gesendet und
+  nichts gespeichert. Sie können die Zustimmung jederzeit in der
+  Add-on-Verwaltung von Firefox (<code>about:addons</code>) zurücknehmen. In
+  Chrome und Edge gibt es keinen solchen Dialog: Dort ist Ihr Klick auf "Prüfen"
+  die Zustimmung. In allen Browsern nennt ein Hinweis unter der Schaltfläche, was
+  gesendet wird.</p>
+  <p>Wie bei jeder HTTPS-Anfrage erhält Gumroad außerdem Ihre IP-Adresse und die
+  üblichen technischen Verbindungsdaten, zum Beispiel den Zeitpunkt der Anfrage
+  und übliche HTTP-Header.</p>
+  <p>Der Browser fügt der Anfrage außerdem einen Origin-Header hinzu, der die
+  Extension kennzeichnet. In Firefox enthält er eine Kennung, die für Ihre
+  Installation der Extension eindeutig ist. Die Extension kann diesen Header
+  nicht unterdrücken; sie erzeugt und speichert die Kennung nicht.</p>
+  <p>Gumroad antwortet mit dem Prüfergebnis und Angaben zum Kauf. Davon speichert
+  die Extension lokal: den Lizenzschlüssel, ob und wann er zuletzt erfolgreich
+  geprüft wurde, und ob der Kauf erstattet oder zurückgebucht wurde. Bei einem
+  erstatteten oder zurückgebuchten Kauf bleibt Premium deaktiviert. Die
+  E-Mail-Adresse des Kaufs, die Gumroad in der Antwort ebenfalls meldet, liest die
+  Extension nicht aus und speichert sie nicht; eine von einer älteren Version
+  gespeicherte E-Mail-Adresse wird bei der Installation oder Aktualisierung
+  gelöscht.</p>
+  <p>Ein Schlüssel kann auf bis zu 5 Geräten aktiviert werden; dafür wertet die
+  Extension den Aktivierungszähler in der Antwort von Gumroad aus. Ein Gerät ist
+  hier ein Browserprofil, in dem die Extension installiert ist. Zusätzlich vermerkt
+  die Extension, welche Schlüssel auf diesem Gerät bereits aktiviert wurden, damit
+  eine erneute Eingabe keine weitere Aktivierung verbraucht. Dieser Vermerk enthält
+  nur die Schlüssel, bleibt auch nach "Lizenzschlüssel entfernen" erhalten und
+  wird mit der Deinstallation der Extension gelöscht. Lizenzdaten sind nie Teil
+  eines Backups.</p>
+  <ul>
+    <li>Empfänger: Gumroad, Inc., USA</li>
+    <li>Übermittelte Daten: Lizenzschlüssel, Produkt-ID, Angabe zum
+    Aktivierungszähler (verschlüsselt per HTTPS); technisch bedingt die
+    IP-Adresse, die üblichen Verbindungsdaten einer HTTPS-Anfrage und der
+    Origin-Header des Browsers</li>
+    <li>Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO (Erfüllung des
+    Lizenzvertrags: Aktivierung, laufende Prüfung, Prüfung auf Erstattung und
+    Rückbuchung, Begrenzung auf 5 Geräte)</li>
+    <li>Wiederholung: Erstprüfung beim Klick auf "Prüfen". Danach prüft die
+    Extension erneut, wenn eine ihrer Seiten geöffnet wird, das Speichern im
+    Intervall läuft oder Sie einen Eintrag zur Leseliste hinzufügen, und die letzte
+    erfolgreiche Prüfung älter als 7 Tage ist. Beim Browserstart prüft sie nicht;
+    die übrigen Funktionen im Hintergrund lesen nur den gespeicherten Stand. Ist
+    Gumroad nicht erreichbar, bleibt Premium bis zu 30 Tage nach der letzten
+    erfolgreichen Prüfung aktiv. Danach ist Premium ohne weitere Anfrage aus, bis
+    Sie den Schlüssel erneut prüfen. Ohne Zustimmung in Firefox findet keine
+    erneute Prüfung statt: Der zuletzt geprüfte Stand bleibt bestehen, eine
+    Erstattung wird erst bei der nächsten Prüfung erkannt, die Gumroad erreicht,
+    und Premium endet 30 Tage nach der letzten erfolgreichen Prüfung.</li>
+    <li>Drittlandübermittlung: USA. Nach der Datenschutzerklärung von Gumroad
+    (Stand "Last revised: July 15, 2026") speichert Gumroad Daten auf Servern in
+    den USA und stützt Übermittlungen aus dem EWR in die USA auf
+    Standardvertragsklauseln der Europäischen Kommission. Siehe:
+    <a href="https://gumroad.com/privacy" target="_blank" rel="noopener noreferrer">gumroad.com/privacy</a></li>
+  </ul>
+
+  <h3>4.3 Backups, Exporte und tägliches Auto-Backup</h3>
+  <p><strong>Backup-Datei:</strong> "Backup erstellen" (in den Einstellungen unter
+  "Backup und Import" und in der Backup-Erinnerung) erstellt auf Ihre Aktion hin
+  eine JSON-Datei mit Ihren Sessions, der Leseliste, den Workspaces und den
+  Einstellungen, ohne Lizenzdaten. In Chrome und Edge öffnet sich der
+  Speichern-Dialog des Browsers, wo er verfügbar ist, und Sie wählen den
+  Speicherort; andernfalls speichert der Browser die Datei über den normalen
+  Download-Vorgang. In Firefox speichert der Browser die Datei über den normalen
+  Download-Vorgang; solange die optionale Berechtigung <code>downloads</code>
+  bereits erteilt ist (Abschnitt 4.4), über die Download-Schnittstelle mit
+  Speichern-Dialog. Ohne diese Berechtigung fragt die Extension in Firefox
+  danach "Datei gespeichert?"; Ihre Antwort setzt nur den Zeitpunkt der letzten
+  Backup-Datei für die Backup-Erinnerung.</p>
+  <p><strong>Export:</strong> Einzelne Sessions können Sie im "Session Manager" als
+  JSON- oder HTML-Datei exportieren; diese Dateien speichert der Browser über den
+  normalen Download-Vorgang.</p>
+  <p>Alle Dateien werden dort abgelegt, wo Sie es im Dialog oder in Ihren
+  Browser-Einstellungen festlegen. Es sind unverschlüsselte Dateien, die Adressen
+  und Titel Ihrer Tabs enthalten. Dabei werden keine Daten an externe Server
+  übermittelt.</p>
+  <p><strong>Tägliches Auto-Backup (Premium, optional, standardmäßig aus):</strong>
+  Zur eingestellten Uhrzeit legt die Extension eine Kopie Ihrer Sessions, der
+  Leseliste, der Workspaces und der Einstellungen im lokalen Browser-Speicher der
+  Extension (<code>storage.local</code>) ab, ohne Lizenzdaten. Es werden 3, 4
+  oder 5 Kopien vorgehalten (Standard 5); die älteste wird zuerst gelöscht. Ist
+  der Speicher voll, entfernt die Extension ältere Auto-Backups, damit das neue
+  Platz hat, und weist darauf hin. Diese Kopien verlassen Ihr Gerät nicht und
+  werden nur dann als Datei gespeichert, wenn Sie die Dateikopie einschalten
+  (Abschnitt 4.4) oder eine Kopie mit "Herunterladen" speichern. Ein Auto-Backup
+  können Sie aus der Liste unter "Backup und Import" wiederherstellen.</p>
+  <ul>
+    <li>Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO</li>
+    <li>Speicherdauer Auto-Backups: Bis sie durch neuere ersetzt werden oder bis
+    zur Deinstallation der Extension; Dateien bis Sie sie selbst löschen</li>
+    <li>Externe Übermittlung: Keine</li>
+  </ul>
+
+  <h3>4.4 Dateikopie des täglichen Auto-Backups (Premium, optional)</h3>
+  <p>Mit der Einstellung "Tägliches Auto-Backup zusätzlich als Datei speichern"
+  (standardmäßig aus) schreibt die Extension nach jedem täglichen Auto-Backup
+  denselben Inhalt (ohne Lizenzdaten) in eine Datei im Ordner "Session Widget"
+  Ihres Download-Ordners. Es gibt sieben Dateien, eine je Wochentag, mit dem
+  Namen <code>session-widget-auto-&lt;Browser&gt;-&lt;Nummer&gt;-&lt;Wochentag&gt;.json</code>
+  (Browser <code>chrome</code>, <code>edge</code> oder <code>firefox</code>,
+  Nummer 1 für Montag bis 7 für Sonntag, der Wochentag in der Sprache der
+  Extension). Die Datei eines Wochentags wird eine Woche später überschrieben.
+  Danach entfernt die Extension den Eintrag aus der Download-Liste des Browsers;
+  die Datei bleibt erhalten.</p>
+  <p>Beim Einschalten fragt der Browser nach der Berechtigung
+  <code>downloads</code>. Lehnen Sie ab, bleibt die Einstellung aus. Beim
+  Ausschalten gibt die Extension die Berechtigung zurück. Entziehen Sie die
+  Berechtigung in den Einstellungen des Browsers, schaltet sich die Dateikopie
+  aus. Ohne gültige Premium-Lizenz wird keine Datei geschrieben.</p>
+  <p>Ist in Chrome oder Edge eingestellt, dass der Browser bei jedem Download nach
+  dem Speicherort fragt, fragt er auch bei jeder Dateikopie; die Datei liegt dann
+  dort, wo Sie sie speichern. In Firefox erscheint für die Dateikopie kein
+  Dialog. Wechselt die Sprache der Extension, entstehen Dateien mit neuen Namen,
+  und die alten bleiben liegen. Zwei Profile desselben Browsers schreiben
+  dieselben Dateinamen und überschreiben sich gegenseitig.</p>
+  <ul>
+    <li>Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO</li>
+    <li>Speicherdauer: Bis die Datei eine Woche später überschrieben wird oder bis
+    Sie sie löschen; die Deinstallation der Extension löscht die Dateien
+    nicht</li>
+    <li>Externe Übermittlung: Keine</li>
+  </ul>
+
+  <h3>4.5 Automatische Speicherung</h3>
+  <p><strong>Wiederherstellungs-Snapshot:</strong> Solange die Option "Tabs beim
+  Schließen eines Fensters speichern" eingeschaltet ist, speichert die Extension
+  die Tabs aller offenen normalen, nicht privaten Fenster alle 5 Minuten lokal
+  als Wiederherstellungs-Snapshot. Gespeichert werden je Tab Adresse, Titel,
+  Tab-Gruppe und eingebettetes Seitensymbol sowie die Angabe, ob der Tab
+  angeheftet oder aktiv ist, dazu der Zeitpunkt der Speicherung. Jede Speicherung
+  ersetzt die vorige.</p>
+  <p>Der Snapshot dient nur einem Zweck: Die Fenster, die beim Beenden des Browsers
+  oder bei einem Absturz noch geöffnet waren, werden beim nächsten Start als
+  "Browser geschlossen" gespeichert, in der kostenlosen Version als ein Eintrag je
+  Fenster, mit Premium als ein gemeinsamer Eintrag. Dafür bleibt der Snapshot bis
+  zum nächsten Start erhalten, ohne zeitliche Begrenzung. Beim Start wertet die
+  Extension ihn aus und löscht ihn danach immer, auch wenn daraus keine Session
+  entsteht. Sie löscht ihn außerdem, wenn Sie die Option ausschalten. Mit der
+  Deinstallation der Extension wird er ebenfalls gelöscht.</p>
+  <p>Der Snapshot lässt sich nicht direkt wiederherstellen. Er ist nie Teil eines
+  Backups oder Exports und wird nicht an externe Server übermittelt. Die daraus
+  entstandene Session ist dagegen eine normale Session: Sie können sie
+  wiederherstellen und exportieren, und sie ist Teil Ihrer Backups.</p>
+  <p><strong>Speichern beim Schließen eines Fensters (optional, standardmäßig
+  aus):</strong> Ist die Option eingeschaltet, speichert die Extension ein
+  geschlossenes normales, nicht privates Fenster mit mindestens 2 Tabs mit http-
+  oder https-Adresse lokal als Session "Fenster geschlossen". Fenster, die der
+  Fokusmodus selbst schließt, werden dabei nicht gespeichert.</p>
+  <p><strong>Speichern im Intervall (optional, standardmäßig aus):</strong> Die
+  Extension speichert alle 15, 30, 60 oder 120 Minuten die Tabs als Session, in
+  der kostenlosen Version das zuletzt aktive nicht private Fenster, mit Premium
+  alle normalen, nicht privaten Fenster in einem Eintrag.</p>
+  <p><strong>"Fenster ersetzt":</strong> Wenn Sie beim Wiederherstellen einer
+  Session mit mehreren Fenstern das aktuelle Fenster ersetzen lassen, speichert
+  die Extension dessen Tabs vorher als automatischen Eintrag "Fenster ersetzt".
+  Ein privates Fenster wird nicht ersetzt.</p>
+  <p>Für die automatischen Sessions legen Sie in den Einstellungen fest, wie viele
+  Einträge aufbewahrt werden (beim Schließen von Fenstern standardmäßig 10, im
+  Intervall standardmäßig 3). Ist die Grenze erreicht, löscht die Extension
+  automatisch den ältesten nicht gesperrten Eintrag derselben Art. Gesperrte
+  Sessions werden nie automatisch gelöscht.</p>
+  <ul>
+    <li>Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO</li>
+    <li>Speicherdauer: Bis zur automatischen Löschung, bis Sie die Session
+    löschen oder die Extension deinstallieren</li>
+    <li>Speicherdauer Wiederherstellungs-Snapshot: Bis zur nächsten Speicherung,
+    längstens bis zum nächsten Browserstart, bis Sie die Option ausschalten oder
+    bis zur Deinstallation der Extension</li>
+    <li>Externe Übermittlung: Keine</li>
+  </ul>
+
+  <h3>4.6 Fenster-Zwischenspeicher</h3>
+  <p>Damit ein geschlossenes Fenster auch dann gespeichert werden kann, wenn der
+  Browser den Hintergrundprozess der Extension zwischenzeitlich beendet hat, hält
+  die Extension die Titel und Adressen der Tabs der offenen normalen Fenster (mit
+  Tab-Gruppen, eingebetteten Seitensymbolen und der Angabe, ob ein Tab angeheftet
+  oder aktiv ist) im Sitzungsspeicher des Browsers (<code>storage.session</code>)
+  vor. Das geschieht unabhängig davon, ob das Speichern beim Schließen
+  eingeschaltet ist. Private Fenster und Popup-Fenster erscheinen dort nur als
+  leere Einträge mit Fenstertyp und Privat-Kennzeichen, ohne Adressen oder Titel.
+  Der Eintrag eines Fensters wird entfernt, sobald es geschlossen wird. Dort
+  stehen außerdem die IDs der Fenster, die der Fokusmodus selbst geschlossen hat
+  (höchstens 200), damit für sie kein Eintrag "Fenster geschlossen" entsteht. Der
+  Sitzungsspeicher wird geleert, wenn der Browser beendet oder die Extension
+  aktualisiert oder neu geladen wird. Der Zwischenspeicher ist nie Teil eines
+  Backups oder Exports.</p>
+  <p>Im Sitzungsspeicher legt die Extension außerdem den zuletzt geöffneten
+  Reiter der Seitenleiste ab. Dieser Eintrag enthält keine Browsing-Daten.</p>
+  <ul>
+    <li>Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO</li>
+    <li>Speicherdauer: Bis zum Beenden des Browsers</li>
+    <li>Externe Übermittlung: Keine</li>
+  </ul>
+
+  <h3>4.7 Private Fenster (Inkognito)</h3>
+  <p>Session Widget speichert keine Daten aus privaten Fenstern (Firefox) oder
+  Inkognito-Fenstern (Chrome, Edge), auch wenn Sie die Extension dort zugelassen
+  haben. Das gilt für jeden Weg: Speichern des aktuellen Fensters oder aller
+  Fenster, Tastenkürzel, Hinzufügen zur Leseliste, Fokusmodus, die automatischen
+  Speicherungen, den Wiederherstellungs-Snapshot und damit auch für Backups.</p>
+  <p>Ein Speichern in einem privaten Fenster lehnt die Extension ab und zeigt
+  einen Hinweis; nach dem Tastenkürzel zeigt das Symbol der Extension auf diesem
+  Tab eine Minute lang "!". Werden mehrere Fenster gespeichert, bleiben private
+  Fenster außen vor. Der Fokusmodus erfasst, schließt und speichert private
+  Fenster nicht. Im Fenster-Zwischenspeicher erscheinen private Fenster nur als
+  leere Einträge (Abschnitt 4.6).</p>
+  <p>Beim Import übernimmt die Extension keine Fenster und Tabs, die in der Datei
+  als privat gekennzeichnet sind. Sessions, die vor Version 1.2.0 gespeichert
+  wurden, zum Beispiel in einer Backup-Datei von Session Depot, tragen keine
+  solche Kennzeichnung; sie werden so übernommen, wie sie in der Datei
+  stehen.</p>
+
+  <h3>4.8 Leseliste: Zurückstellen, Erinnerung und Notizen</h3>
+  <p><strong>Zurückstellen (Premium):</strong> Sie können einen Eintrag der
+  Leseliste bis zu einem gewählten Zeitpunkt zurückstellen. Dazu speichert die
+  Extension im Eintrag den Zeitpunkt (<code>snoozedUntil</code>). Eine Prüfung im
+  Hintergrund (alle 5 Minuten und zum frühesten Ende einer Zurückstellung)
+  markiert fällige Einträge mit dem Zeitpunkt, zu dem sie wieder erscheinen
+  (<code>resurfacedAt</code>); beim Öffnen des Eintrags oder mit "Hinweis
+  entfernen" wird diese Markierung gelöscht. Fällige Einträge erscheinen auch ohne
+  Premium wieder. Eine Zahl am Symbol der Extension in der Symbolleiste zeigt die
+  Anzahl fälliger Einträge.</p>
+  <p><strong>Erinnerung (Premium, optional, standardmäßig aus):</strong> Mit der
+  Einstellung "Benachrichtigen, wenn zurückgestellte Einträge wieder fällig sind"
+  fragt der Browser nach der Berechtigung <code>notifications</code>. Lehnen Sie
+  ab, bleibt die Einstellung aus. Beim Ausschalten gibt die Extension die
+  Berechtigung zurück. Ist die Erinnerung eingeschaltet und werden Einträge
+  fällig, zeigt die Extension eine Systembenachrichtigung mit dem Titel "Session
+  Widget: Leseliste" und nur der Anzahl der fälligen Einträge, nie Titel,
+  Adressen oder Notizen. Eine ältere Benachrichtigung wird vorher geschlossen. In
+  Chrome und Edge ist sie stumm; in Firefox entscheidet das System. Ein Klick
+  öffnet die Leseliste im "Session Manager". Die Benachrichtigung zeigen der
+  Browser und das Betriebssystem auf Ihrem Gerät an; die Extension sendet dabei
+  nichts. Diese Einstellung wird nie aus einem Backup übernommen.</p>
+  <p><strong>Notizen (Premium):</strong> Zu jedem Eintrag können Sie eine Notiz mit
+  bis zu 500 Zeichen speichern. Notizen aus einem Import bleiben erhalten und
+  sichtbar, auch ohne Premium.</p>
+  <p>Die Markierung, welche Workspaces Sessions mit derselben Adresse enthalten,
+  berechnet die Extension beim Anzeigen und speichert sie nicht. Entfernte
+  Einträge hält die geöffnete Seite 15 Sekunden lang für "Rückgängig" vor; sie
+  werden dafür nicht gespeichert.</p>
+  <ul>
+    <li>Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO</li>
+    <li>Speicherdauer: Bis Sie den Eintrag entfernen oder die Extension
+    deinstallieren</li>
+    <li>Externe Übermittlung: Keine</li>
+  </ul>
+
+  <h3>4.9 Wiederherstellen</h3>
+  <p><strong>Ohne Laden:</strong> Die Einstellung "Sessions wiederherstellen" legt
+  fest, ob beim Wiederherstellen alle Tabs sofort laden oder erst beim Anklicken
+  (Standard). Der aktive Tab jedes Fensters und angeheftete Tabs laden immer
+  sofort. Beim Laden beim Anklicken öffnet in Chrome und Edge jeder übrige Tab
+  zunächst eine lokale Seite der Extension, die die Zieladresse und den
+  Seitentitel in ihrer eigenen Adresse trägt. Diese Seite stellt selbst keine
+  Netzwerkanfrage und öffnet die eigentliche Webseite erst, wenn Sie den Tab
+  anzeigen. Bleibt der Tab im Hintergrund, entlädt die Seite ihren Tab selbst. In
+  privaten Fenstern laden die Tabs in Chrome und Edge sofort. In Firefox sind die
+  Tabs gewöhnliche Tabs, die ungeladen gestartet werden. In allen Fällen ist die
+  Zieladresse danach im geöffneten Tab des Browsers vorhanden, wie bei jedem
+  anderen geöffneten Tab. Gespeichert wird immer die eigentliche Adresse, nie die
+  Adresse der lokalen Seite.</p>
+  <p><strong>Beim Browserstart öffnen (Premium):</strong> Sie können eine Session
+  wählen, die sich beim Browserstart in neuen Fenstern öffnet, nachdem der
+  Browser seine eigenen Tabs wieder geöffnet hat; Tabs, die schon offen sind,
+  werden nicht ein zweites Mal geöffnet. Gespeichert wird nur, welche Session das
+  ist (in den Einstellungen).</p>
+  <p><strong>Tabs entladen (nur Chrome und Edge, Premium):</strong> Die Funktion
+  nutzt <code>tabs.discard()</code>, um die offenen Tabs einer Session aus dem
+  Arbeitsspeicher zu entladen, ohne sie zu schließen. Dabei werden keine Daten
+  übertragen. Der Tab-Inhalt wird bei Wiederaufruf neu geladen.</p>
+
+  <h3>4.10 Import</h3>
+  <p>Sie können Backup-Dateien von Session Widget und von Session Depot ganz oder
+  in Teilen importieren und wählen dabei, ob ergänzt oder ersetzt wird. Mit
+  Premium können Sie außerdem Sessions aus Dateien von OneTab (.txt), Tab Session
+  Manager (.json) und Session Buddy (.json) importieren; vorher zeigt eine
+  Vorschau, was übernommen wird. Die gewählte Datei wird lokal im Browser gelesen
+  und ausgewertet; es wird nichts hochgeladen. Übernommen werden nur Tabs mit
+  http- oder https-Adressen. Für jede Datei gelten feste Grenzen (64 MB, 10.000
+  Sessions, 100.000 Tabs, 10.000 Einträge der Leseliste, 1.000 Workspaces).
+  Lizenzdaten werden nie importiert. Die Einstellungen für die Dateikopie
+  (Abschnitt 4.4) und die Erinnerung (Abschnitt 4.8) werden nie übernommen, weil
+  ihre Berechtigungen nur ein Klick in den Einstellungen erteilen kann.</p>
+  <ul>
+    <li>Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO</li>
+    <li>Externe Übermittlung: Keine</li>
+  </ul>
+
+  <h3>4.11 Fokusmodus (Premium)</h3>
+  <p>Beim Aktivieren speichert die Extension die Tabs der offenen normalen, nicht
+  privaten Fenster (Adresse, Titel, Tab-Gruppe, eingebettetes Seitensymbol,
+  angeheftet oder aktiv) mit den Fenster-IDs, dem gewählten Workspace und dem
+  Zeitpunkt lokal in <code>storage.local</code>. Danach öffnet sie die gewählten
+  Sessions des Workspaces in neuen Fenstern und schließt die übrigen nicht
+  privaten Fenster. Beim Verlassen öffnet sie die gespeicherten Tabs wieder und
+  speichert die Fenster des Fokusmodus, je nach Einstellung "Fokusmodus: beim
+  Verlassen", als neue Sessions oder in den bestehenden Sessions. Eine gesperrte
+  oder während des Fokusmodus geänderte Session wird nicht überschrieben; das
+  Fenster wird stattdessen als neue Session gespeichert, und ein Hinweis nennt
+  deren Namen, bis Sie ihn schließen. Der Zustand des Fokusmodus ist nie Teil
+  eines Backups.</p>
+  <ul>
+    <li>Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO</li>
+    <li>Speicherdauer: Bis zum Verlassen des Fokusmodus, auch über einen Neustart
+    des Browsers hinweg</li>
+    <li>Externe Übermittlung: Keine</li>
+  </ul>
+
+  <h3>4.12 Hinweise in der Extension</h3>
+  <p><strong>Backup-Erinnerung:</strong> Ist seit 7, 14 (Standard) oder 30 Tagen
+  keine Backup-Datei entstanden, zeigt die Extension einen Hinweis; die Erinnerung
+  lässt sich ausschalten. Dafür speichert sie den Zeitpunkt der letzten
+  Backup-Datei und des letzten "Später".</p>
+  <p><strong>Datenprüfung nach einem Update:</strong> Bei einem Update der
+  Extension zählt sie vor und nach der Umstellung Sessions, Fenster, Tabs,
+  Workspaces, Zuordnungen, Einträge der Leseliste, zurückgestellte Einträge und
+  Auto-Backups und vergleicht die Zahlen. Gespeichert wird nur das Ergebnis der
+  letzten Prüfung; die Prüfung stellt nichts wieder her und löscht nichts.</p>
+  <p><strong>Speicherwarnung:</strong> Die Extension speichert Art und Zeitpunkt des
+  letzten Speicherproblems, um darauf hinzuweisen. Vorschläge zum Aufräumen
+  löschen nur nach Ihrer Bestätigung.</p>
+  <ul>
+    <li>Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO</li>
+    <li>Externe Übermittlung: Keine</li>
+  </ul>
+
+  <h2>5. Zugriffsberechtigungen der Extension</h2>
+  <p>Session Widget fordert bei der Installation folgende Browser-Berechtigungen
+  an:</p>
+  <ul>
+    <li><strong>tabs:</strong> Lesen von Adresse, Titel und Adresse des
+    Seitensymbols geöffneter Tabs (bei einem noch ladenden Tab auch der
+    Zieladresse, die der Browser meldet) für die Session-Speicherung und um zu
+    bestimmen, welche Tabs "Tabs entladen" entlädt und der Fokusmodus schließt.
+    Neben Ihren Aktionen nutzen auch die automatischen Funktionen diese
+    Berechtigung: der Wiederherstellungs-Snapshot, das Speichern im Intervall und
+    der Fenster-Zwischenspeicher (Abschnitte 4.5 und 4.6). Die Extension liest
+    keine Seiteninhalte.</li>
+    <li><strong>storage:</strong> Lokale Speicherung aller Extension-Daten
+    (<code>storage.local</code>) sowie des Fenster-Zwischenspeichers und des
+    zuletzt geöffneten Reiters der Seitenleiste (<code>storage.session</code>).</li>
+    <li><strong>alarms:</strong> Zeitgesteuert laufen das Speichern im Intervall,
+    der Wiederherstellungs-Snapshot (nur solange das Speichern beim Schließen
+    eingeschaltet ist), die Prüfung der Leseliste auf fällige Einträge, das
+    tägliche Auto-Backup, das Öffnen der Session beim Browserstart und das
+    Entfernen des Hinweises "!" nach einer Minute (Abschnitt 4.7).</li>
+    <li><strong>tabGroups:</strong> Lesen und Schreiben von Tab-Gruppen, um
+    Gruppen beim Speichern und Wiederherstellen zu erhalten.</li>
+    <li><strong>sidePanel (nur Chrome und Edge):</strong> Anzeige der Seitenleiste.
+    In Firefox wird die Seitenleiste über den Manifest-Eintrag
+    <code>sidebar_action</code> bereitgestellt, ohne eigene Berechtigung.</li>
+    <li><strong>favicon (nur Chrome und Edge):</strong> Anzeige des lokal
+    zwischengespeicherten Seitensymbols in der Vorschau und auf der lokalen Seite
+    nicht geladener Tabs (Abschnitt 4.9). Liest ausschließlich den lokalen
+    Browser-Cache; es werden keine Netzwerkanfragen an die gespeicherten Websites
+    gestellt.</li>
+    <li><strong>unlimitedStorage (nur Chrome und Edge):</strong> Hebt die Grenze
+    von 10 MB für den lokalen Speicher der Extension auf, damit eine große
+    Sammlung von Sessions nicht abgelehnt wird. Es verlassen dadurch keine Daten
+    das Gerät. Firefox hat diese Grenze nicht; dort fordert die Extension die
+    Berechtigung nicht an.</li>
+  </ul>
+  <p>Optionale Berechtigungen, die der Browser erst abfragt, wenn Sie die
+  zugehörige Einstellung einschalten, und die beim Ausschalten zurückgegeben
+  werden:</p>
+  <ul>
+    <li><strong>downloads (optional):</strong> Nur für die Dateikopie des täglichen
+    Auto-Backups (Abschnitt 4.4). Solange sie erteilt ist, speichert Firefox auch
+    die Backup-Datei über diese Schnittstelle (Abschnitt 4.3).</li>
+    <li><strong>notifications (optional):</strong> Nur für die Erinnerung an
+    fällige Einträge der Leseliste (Abschnitt 4.8).</li>
+  </ul>
+  <p>Chrome und Edge führen eine zurückgegebene optionale Berechtigung in den
+  Details der Extension weiterhin als erteilt; das zeigt nicht, dass sie genutzt
+  wird.</p>
+  <p>Die Extension hat <strong>keine Host-Berechtigung</strong> und damit keinen
+  Zugriff auf die Inhalte von Websites. Die Lizenzprüfung (Abschnitt 4.2) erlaubt
+  allein die Content Security Policy. Nicht angefordert werden außerdem unter
+  anderem Verlauf, Lesezeichen, Cookies, <code>webRequest</code>,
+  <code>scripting</code> und Inhaltsskripte.</p>
+  <p><strong>commands:</strong> Tastenkürzel (Manifest-Eintrag, keine eigene
+  Berechtigung). Es sind keine Tasten voreingestellt; Sie legen sie auf der Seite
+  des Browsers für Tastenkürzel fest, die "Tastenkürzel festlegen" in den
+  Einstellungen öffnet.</p>
+
+  <h2>6. Datenweitergabe an Dritte</h2>
+  <p>Eine Weitergabe personenbezogener Daten an Dritte erfolgt
+  <strong>ausschließlich</strong> im Rahmen der Lizenzprüfung über die
+  Gumroad-API (siehe Abschnitt 4.2). Eine darüber hinausgehende Datenweitergabe
+  findet nicht statt.</p>
+  <p>Die folgenden Links öffnen sich erst bei einem Klick in einem neuen Tab. Ihre
+  Adressen sind fest; die Extension hängt keine Daten oder Kennungen an, und der
+  Browser sendet keinen Referrer. Vor dem Klick wird nichts geladen. Für den
+  Besuch der Seite gilt die Datenschutzerklärung ihres Anbieters.</p>
+  <ul>
+    <li><strong>"Premium bei Gumroad kaufen" und "Premium freischalten":</strong>
+    öffnen die Seite von Session Widget Premium bei Gumroad. Der Kauf findet auf
+    der Website von Gumroad statt; es gilt die Datenschutzerklärung von Gumroad
+    (<a href="https://gumroad.com/privacy" target="_blank" rel="noopener noreferrer">gumroad.com/privacy</a>).
+    Gumroad wickelt den Verkauf als Händler (Merchant of Record) ab (Quelle:
+    Nutzungsbedingungen von Gumroad, Stand "Last Updated Date: December 15,
+    2026").</li>
+    <li><strong>"Entwicklung auf Ko-fi unterstützen"</strong> (in der
+    Seitenleiste und im "Session Manager"): öffnet die Seite von rheysoft bei
+    Ko-fi.</li>
+    <li><strong>"Mehr von rheysoft"</strong> (im Bereich "Über" der
+    Einstellungen): öffnet die Seite von Radio Widget im Add-on-Store des
+    Browsers, den Sie verwenden (Firefox Add-ons, Microsoft Edge Add-ons oder
+    Chrome Web Store). Die Extension prüft dafür nicht, welche Erweiterungen
+    installiert sind.</li>
+    <li><strong>"Datenschutzerklärung" und "Impressum"</strong> (im Bereich
+    "Über"): öffnen diese Seite und das Impressum auf rheysoft.com. Für die
+    Website gilt die <a href="/datenschutz.html">Datenschutzerklärung der
+    Website</a>.</li>
+    <li><strong>"rheysoft@gmail.com"</strong> (im Bereich "Über"): öffnet das auf
+    Ihrem Gerät eingestellte E-Mail-Programm mit dieser Empfängeradresse. Die
+    Extension sendet selbst nichts und fügt weder Betreff noch Text noch andere
+    Daten wie die Versionsnummer oder Sessions hinzu.</li>
+  </ul>
+
+  <h2>7. Daten löschen und Deinstallation</h2>
+  <p>Sessions, einzelne Tabs, Einträge der Leseliste und Workspaces löschen Sie
+  direkt in der Extension, zum Beispiel im "Session Manager" mit "Löschen". Den
+  Lizenzschlüssel entfernen Sie in den Einstellungen mit "Lizenzschlüssel
+  entfernen"; der Vermerk der auf diesem Gerät aktivierten Schlüssel bleibt bis
+  zur Deinstallation (Abschnitt 4.2). Der Sitzungsspeicher wird beim Beenden des
+  Browsers geleert.</p>
+  <p>Wenn Sie die Extension deinstallieren, löscht der Browser ihren gesamten
+  Speicher, also alle in Abschnitt 3 genannten Daten im Browser-Speicher
+  einschließlich der Auto-Backups und der Lizenzdaten. Dateien, die Sie gespeichert
+  haben, und die Dateikopien im Ordner "Session Widget" bleiben erhalten, bis Sie
+  sie selbst löschen.</p>
+  <p>Die optionalen Berechtigungen und in Firefox die Zustimmung zur Lizenzprüfung
+  können Sie jederzeit in den Einstellungen des Browsers für Erweiterungen
+  zurücknehmen.</p>
+
+  <h2>8. Ihre Rechte als betroffene Person</h2>
+  <p>Sie haben gegenüber dem Verantwortlichen folgende Rechte:</p>
+  <div class="rights-grid">
+    <div>
+      <strong>Auskunftsrecht</strong><br />
+      <span class="rights-ref">Art. 15 DSGVO</span>
+    </div>
+    <div>
+      <strong>Berichtigungsrecht</strong><br />
+      <span class="rights-ref">Art. 16 DSGVO</span>
+    </div>
+    <div>
+      <strong>Recht auf Löschung</strong><br />
+      <span class="rights-ref">Art. 17 DSGVO</span>
+    </div>
+    <div>
+      <strong>Einschränkung der Verarbeitung</strong><br />
+      <span class="rights-ref">Art. 18 DSGVO</span>
+    </div>
+    <div>
+      <strong>Datenübertragbarkeit</strong><br />
+      <span class="rights-ref">Art. 20 DSGVO</span>
+    </div>
+    <div>
+      <strong>Widerspruchsrecht</strong><br />
+      <span class="rights-ref">Art. 21 DSGVO</span>
+    </div>
+  </div>
+  <p>Da Session-Daten ausschließlich lokal auf Ihrem Gerät gespeichert werden,
+  können Sie diese jederzeit selbst einsehen, ändern, als Datei mitnehmen oder
+  löschen (Abschnitte 4.3 und 7). rheysoft erhält über die Extension keine dieser
+  Daten.</p>
+  <p>Für Anfragen zur Verarbeitung im Rahmen der Lizenzprüfung wenden Sie sich an:
+  <a href="mailto:rheysoft@gmail.com">rheysoft@gmail.com</a></p>
+
+  <h2>9. Beschwerderecht</h2>
+  <p>Sie haben das Recht, sich bei einer Datenschutz-Aufsichtsbehörde zu beschweren.
+  Die für den Verantwortlichen zuständige Aufsichtsbehörde ist:</p>
+  <p>
+    Sächsische Datenschutz- und Transparenzbeauftragte<br />
+    Postfach 11 01 32, 01330 Dresden<br />
+    <a href="https://www.datenschutz.sachsen.de" target="_blank" rel="noopener noreferrer">www.datenschutz.sachsen.de</a>
+  </p>
+  <p>Sie können sich auch an die Aufsichtsbehörde Ihres Wohnsitzes oder Arbeitsplatzes wenden.</p>
+
+  <h2>10. Änderungen dieser Datenschutzerklärung</h2>
+  <p>Diese Datenschutzerklärung kann bei wesentlichen Änderungen der Extension
+  (z. B. neue Funktionen mit Datenzugriff) aktualisiert werden. Das Datum der
+  letzten Änderung ist oben angegeben. Wir empfehlen, diese Seite regelmäßig
+  aufzurufen.</p>
+
+  </section>
+
+  <!-- English -->
+  <section class="lang-section" id="en" lang="en">
+    <div class="page-header">
+      <div class="label">English</div>
+      <h1>Privacy Policy</h1>
+    </div>
+    <p>Session Widget is a browser extension for Firefox, Chrome and Edge. Where
+    its behavior differs between these browsers, this is stated in the relevant
+    section. This Privacy Policy explains what data is processed when you use the
+    extension and what rights you have as a data subject.</p>
+    <p>Up to version 1.1.0 Session Widget was called "Session Depot". Session
+    Depot keeps its own <a href="/privacy-session-depot.html">privacy policy</a>.
+    In Firefox, Session Widget is a separate extension next to Session Depot: data
+    from Session Depot does not move to Session Widget by itself. You can take it
+    over with a Session Depot backup file (section 4.10).</p>
+
+    <div class="meta-box">
+      Effective [EFFECTIVE-DATE] | Last updated December 2026 |
+      <strong>Scope:</strong> Session Widget, version 1.2.0 and later, until this
+      policy is changed
+    </div>
+
+    <h2>1. Data Controller</h2>
+    <p>The controller responsible for the processing of personal data under the
+    General Data Protection Regulation (GDPR) is:</p>
+    <p>
+      rheysoft UG (haftungsbeschränkt)<br />
+      Weinbergstr. 38<br />
+      01445 Radebeul, Germany<br />
+      Email: <a href="mailto:rheysoft@gmail.com">rheysoft@gmail.com</a>
+    </p>
+
+    <h2>2. Core Principle: Local-Only Storage</h2>
+    <p>Session Widget requires no account or registration and <strong>never
+    transmits your browsing data</strong> (saved sessions, tab addresses, Reading
+    List) to any external server.</p>
+    <p>All user data is stored exclusively on your device: in the extension's
+    local browser storage (<code>storage.local</code>), for the window cache in
+    the browser's session storage (<code>storage.session</code>, section 4.6) and
+    in files. Files are only created when you save a backup or an export
+    (section 4.3) or switch on the file copy of the daily auto-backup
+    (section 4.4). The extension uses no browser sync (<code>storage.sync</code>),
+    no <code>localStorage</code> and no IndexedDB. The data remains entirely under
+    your control.</p>
+    <p>The extension contains no analytics, telemetry or tracking and loads no
+    code, scripts or fonts from the network. Its Content Security Policy allows
+    only the scripts packaged with the extension, and connections only to
+    <code>https://api.gumroad.com</code>. The extension's code sets and reads no
+    cookies. The only network request the extension makes is the license check
+    (section 4.2).</p>
+    <p>Session Widget stores nothing from private windows (section 4.7).</p>
+
+    <h2>3. Data Processed</h2>
+    <p>Below each category is the name under which the extension keeps the data in
+    browser storage.</p>
+
+    <div class="table-scroll">
+    <table>
+      <thead>
+        <tr>
+          <th>Category</th>
+          <th>Contents</th>
+          <th>Storage location</th>
+          <th>Transmission</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Session data <code class="key">sessions</code></td>
+          <td>Name, description, tags, lock flag, time of creation and of the last
+          change; per window the tabs with address, page title, embedded site
+          icon, tab group (name and color), note and whether the tab is pinned or
+          active; number of tabs without an http or https address left out when
+          saving; for automatically created sessions, that and by which path they
+          were created (section 4.5)</td>
+          <td>Local device only</td>
+          <td><span class="tag local">Local only</span></td>
+        </tr>
+        <tr>
+          <td>Workspaces <code class="key">workspaces</code></td>
+          <td>Name, color, assigned sessions, time of creation (up to 2 free, more
+          with Premium)</td>
+          <td>Local device only</td>
+          <td><span class="tag local">Local only</span></td>
+        </tr>
+        <tr>
+          <td>Reading List <code class="key">readingQueue</code></td>
+          <td>Address, page title, embedded site icon, time of adding, read state,
+          note (up to 500 characters), the time an item is snoozed until and the
+          time it came back (section 4.8); up to 3 items free, more with
+          Premium</td>
+          <td>Local device only</td>
+          <td><span class="tag local">Local only</span></td>
+        </tr>
+        <tr>
+          <td>Settings <code class="key">settings</code></td>
+          <td>Theme (including custom colors), configuration of the daily
+          auto-backup and its file copy, backup reminder interval, restore mode
+          (on click or immediately), behavior when restoring several windows, the
+          session to open at browser start (Premium), Focus Mode options, whether
+          the reminder for due Reading List items is on, width of the detail pane
+          in the "Session Manager", whether the workspace sidebar is collapsed;
+          also preset values (defaults) for language and grouping by domain</td>
+          <td>Local device only</td>
+          <td><span class="tag local">Local only</span></td>
+        </tr>
+        <tr>
+          <td>Auto-save configuration <code class="key">autoSave</code></td>
+          <td>Whether the interval auto-save and the save on window close are on,
+          the interval, the number of entries kept per kind, the time of the last
+          automatic save. Not part of backups</td>
+          <td>Local device only</td>
+          <td><span class="tag local">Local only</span></td>
+        </tr>
+        <tr>
+          <td>License data (Premium) <code class="key">license</code></td>
+          <td>License key, verification status and time of the last successful
+          check, refund marker, the keys activated on this device; no email
+          address. Never part of a backup (section 4.2)</td>
+          <td>Local device only</td>
+          <td><span class="tag remote">Key sent to Gumroad</span></td>
+        </tr>
+        <tr>
+          <td>Auto-backups (Premium, optional) <code class="key">autoBackups</code></td>
+          <td>Daily copy of sessions, Reading List, workspaces and settings with
+          time of creation, without license data; 3, 4 or 5 copies (default 5),
+          the oldest is removed first (section 4.3)</td>
+          <td>Local device only</td>
+          <td><span class="tag local">Local only</span></td>
+        </tr>
+        <tr>
+          <td>Recovery snapshot <code class="key">crashRecovery</code></td>
+          <td>Address, title, tab group (name and color), embedded site icon and
+          whether pinned or active, per tab of the open normal, non-private
+          windows; time of the save. Only while "Save tabs when a window is
+          closed" is switched on. Retention: until the next save, at most until
+          the next browser start or until the option is switched off
+          (section 4.5)</td>
+          <td>Local device only</td>
+          <td><span class="tag local">Local only</span></td>
+        </tr>
+        <tr>
+          <td>Recovery metadata <code class="key">recoveryMeta</code></td>
+          <td>Time of the most recently processed snapshot, so that the same
+          snapshot is not saved as a session twice; no browsing data</td>
+          <td>Local device only</td>
+          <td><span class="tag local">Local only</span></td>
+        </tr>
+        <tr>
+          <td>Backup reminder and file copy <code class="key">backupMeta</code></td>
+          <td>Time of the last backup file, time of the last "Later" on the
+          backup reminder (or of the install or update from which the reminder
+          counts), time and any error of the last file copy (sections 4.4 and
+          4.12)</td>
+          <td>Local device only</td>
+          <td><span class="tag local">Local only</span></td>
+        </tr>
+        <tr>
+          <td>Data check after an update <code class="key">updateCheck</code></td>
+          <td>Result of the check at the last update of the extension: time, old
+          and new version number, counts before and after the update
+          (section 4.12); no content</td>
+          <td>Local device only</td>
+          <td><span class="tag local">Local only</span></td>
+        </tr>
+        <tr>
+          <td>Storage problem <code class="key">storageEvent</code></td>
+          <td>Kind and time of the last storage problem, for removed auto-backups
+          their number (section 4.12); no content</td>
+          <td>Local device only</td>
+          <td><span class="tag local">Local only</span></td>
+        </tr>
+        <tr>
+          <td>Focus Mode state <code class="key">focusMode</code></td>
+          <td>Tabs of the windows before activation (for the return), window IDs,
+          selected workspace, related sessions, times of activation and exit.
+          Retention: from activation until Focus Mode is exited, also across a
+          browser restart (section 4.11)</td>
+          <td>Local device only</td>
+          <td><span class="tag local">Local only</span></td>
+        </tr>
+        <tr>
+          <td>Focus Mode notice <code class="key">focusExitNote</code></td>
+          <td>For the notice after the last Focus Mode exit: the name of each
+          session that was not overwritten, the reason (locked or changed), the
+          name of the new session saved instead, and the time; until you dismiss
+          the notice (section 4.11)</td>
+          <td>Local device only</td>
+          <td><span class="tag local">Local only</span></td>
+        </tr>
+        <tr>
+          <td>Window cache <code class="key">windowCache</code>,
+          <code class="key">focusClosedWindows</code></td>
+          <td>Tab titles, tab addresses, tab groups (name and color), embedded
+          site icons and whether a tab is pinned or active, of the open normal
+          windows; window type and private flag; IDs of the windows Focus Mode
+          closed itself (section 4.6)</td>
+          <td>Browser session storage, cleared on exit</td>
+          <td><span class="tag local">Local only</span></td>
+        </tr>
+        <tr>
+          <td>UI state <code class="key">lastPanelTab</code></td>
+          <td>Last opened side panel tab</td>
+          <td>Browser session storage, cleared on exit</td>
+          <td><span class="tag local">Local only</span></td>
+        </tr>
+        <tr>
+          <td>Backup and export files</td>
+          <td>Backups you save, downloaded auto-backups and exported sessions
+          (section 4.3)</td>
+          <td>File at the location you choose</td>
+          <td><span class="tag local">Local only</span></td>
+        </tr>
+        <tr>
+          <td>File copy of the auto-backup (Premium, optional)</td>
+          <td>Same content as a backup, seven files, one per weekday
+          (section 4.4)</td>
+          <td>Folder "Session Widget" in the download folder</td>
+          <td><span class="tag local">Local only</span></td>
+        </tr>
+      </tbody>
+    </table>
+    </div>
+
+    <h2>4. Individual Processing Operations</h2>
+
+    <h3>4.1 Session saving (core function)</h3>
+    <p>When you save a session (the current window from the popup, all windows
+    with Premium, or with a keyboard shortcut), the extension reads the
+    addresses, page titles, tab groups and whether a tab is pinned or active from
+    your browser. This data is stored <strong>exclusively locally</strong> in
+    <code>storage.local</code>. The popup saves only tabs with http or https
+    addresses and states how many tabs it left out.</p>
+    <p>Favicons (site icons) are <strong>not</strong> stored as addresses or
+    fetched from external servers. If the browser already supplies a site icon as
+    an embedded image (<code>data:</code> address), that image is stored with the
+    tab. Otherwise, in Chrome and Edge the extension displays the site icon from
+    the local browser cache via the browser's favicon interface; the same
+    interface also supplies the icon of a tab that has not loaded yet
+    (section 4.9). In Firefox a neutral placeholder icon is shown instead. As a
+    result, viewing your sessions establishes <strong>no connections to the saved
+    websites</strong>.</p>
+    <p>Editing (renaming, locking, tags, notes on tabs, grouping and reordering,
+    merging), search and the statistics (Premium) also run locally. The
+    statistics are computed from the stored data when shown and are not
+    stored.</p>
+    <ul>
+      <li>Legal basis: Art. 6(1)(b) GDPR (performance of contract: session saving
+      is the core service of the extension)</li>
+      <li>Retention: Until you delete the session or uninstall the extension</li>
+      <li>External transmission: None</li>
+    </ul>
+
+    <h3>4.2 License check (Premium only)</h3>
+    <p>When you enter a license key in the "Premium license" section of the
+    settings and click "Verify", the extension sends a request to Gumroad
+    (<code>api.gumroad.com</code>) to check it. The request contains exactly
+    three items: the license key, the product ID and a flag stating whether this
+    check increases Gumroad's activation counter (only on the first activation of
+    the key on this device). The extension sends the request without cookies and
+    without a referrer. Tab content, saved sessions or other browsing data are not
+    part of the request. If the key field is empty, nothing is sent. The extension
+    has no host permission; the request is possible only because its Content
+    Security Policy allows this one address.</p>
+    <p>In Firefox the extension sends the request only with your consent. Firefox
+    asks nothing at install. It asks for consent in its own dialog the first time
+    you click "Verify" (data category "authentication information"). If you
+    decline, nothing is sent and nothing is stored. You can take back this consent
+    at any time in the Firefox add-on manager (<code>about:addons</code>). Chrome
+    and Edge have no such dialog: there your click on "Verify" is your consent. In
+    every browser a notice below the button says what is sent.</p>
+    <p>As with every HTTPS request, Gumroad also receives your IP address and the
+    usual technical connection data, for example the time of the request and
+    standard HTTP headers.</p>
+    <p>The browser also adds an Origin header to the request that identifies the
+    extension. In Firefox it contains an identifier that is unique to your
+    installation of the extension. The extension cannot suppress this header; it
+    does not create or store the identifier.</p>
+    <p>Gumroad replies with the verification result and details of the purchase.
+    Of these, the extension stores locally: the license key, whether and when it
+    was last verified successfully, and whether the purchase was refunded or
+    charged back. For a refunded or charged-back purchase, Premium stays disabled.
+    The purchase email address, which Gumroad also returns, is not read and not
+    stored by the extension; an email address stored by an earlier version is
+    deleted on install or update.</p>
+    <p>A key can be activated on up to 5 devices; for this the extension reads the
+    activation count in Gumroad's answer. A device here is a browser profile with
+    the extension installed. In addition, the extension records which keys have
+    already been activated on this device, so that entering a key again does not
+    use up another activation. This record holds the keys only, is kept after
+    "Remove license key" and is deleted when you uninstall the extension. License
+    data is never part of a backup.</p>
+    <ul>
+      <li>Recipient: Gumroad, Inc., USA</li>
+      <li>Data transmitted: License key, product ID, activation counter flag
+      (encrypted via HTTPS); for technical reasons the IP address, the usual
+      connection data of an HTTPS request and the browser's Origin header</li>
+      <li>Legal basis: Art. 6(1)(b) GDPR (performance of the license contract:
+      activation, ongoing verification, check for refunds and chargebacks, limit
+      of 5 devices)</li>
+      <li>Frequency: Initial check when you click "Verify". After that the
+      extension checks again when one of its pages opens, the interval auto-save
+      runs or you add an item to the Reading List, and the last successful check
+      is older than 7 days. It does not check at browser start; the other
+      background functions read the stored state only. If Gumroad cannot be
+      reached, Premium stays active for up to 30 days after the last successful
+      check. After that Premium is off without a further request until you
+      verify the key again. Without consent in Firefox no re-check takes place:
+      the last verified state stands, a refund is only detected at the next check
+      that reaches Gumroad, and Premium ends 30 days after the last successful
+      check.</li>
+      <li>International transfer: USA. According to Gumroad's privacy policy
+      ("Last revised: July 15, 2026"), Gumroad stores data on servers in the
+      United States and bases transfers from the EEA to the United States on
+      standard contractual clauses adopted by the European Commission. See:
+      <a href="https://gumroad.com/privacy" target="_blank" rel="noopener noreferrer">gumroad.com/privacy</a></li>
+    </ul>
+
+    <h3>4.3 Backups, exports and daily auto-backup</h3>
+    <p><strong>Backup file:</strong> "Create backup" (in the settings under "Backup
+    and import" and in the backup reminder) creates, on your action, a JSON file
+    with your sessions, Reading List, workspaces and settings, without license
+    data. In Chrome and Edge the browser's save dialog opens where it is
+    available, and you choose where the file goes; otherwise the browser saves the
+    file via the normal download process. In Firefox the browser saves the file
+    via the normal download process; while the optional <code>downloads</code>
+    permission is already granted (section 4.4), through the downloads interface
+    with a save dialog. Without that permission the extension asks "File saved?"
+    in Firefox afterwards; your answer only sets the time of the last backup file
+    for the backup reminder.</p>
+    <p><strong>Export:</strong> You can export single sessions in the "Session
+    Manager" as a JSON or HTML file; the browser saves these files via the normal
+    download process.</p>
+    <p>All files are stored where you specify in the dialog or in your browser
+    settings. They are unencrypted files that contain the addresses and titles of
+    your tabs. No data is transmitted to external servers in this case.</p>
+    <p><strong>Daily auto-backup (Premium, optional, off by default):</strong> At
+    the configured time the extension stores a copy of your sessions, Reading
+    List, workspaces and settings in the extension's local browser storage
+    (<code>storage.local</code>), without license data. 3, 4 or 5 copies are kept
+    (default 5); the oldest is deleted first. If storage is full, the extension
+    removes older auto-backups so that the new one fits, and says so. These copies
+    do not leave your device and are saved as a file only if you switch on the
+    file copy (section 4.4) or save one with "Download". You can restore an
+    auto-backup from the list under "Backup and import".</p>
+    <ul>
+      <li>Legal basis: Art. 6(1)(b) GDPR</li>
+      <li>Retention of auto-backups: Until newer ones replace them or until you
+      uninstall the extension; files until you delete them yourself</li>
+      <li>External transmission: None</li>
+    </ul>
+
+    <h3>4.4 File copy of the daily auto-backup (Premium, optional)</h3>
+    <p>With the setting "Also save the daily auto-backup as a file" (off by
+    default) the extension writes, after each daily auto-backup, the same content
+    (without license data) to a file in the folder "Session Widget" of your
+    download folder. There are seven files, one per weekday, named
+    <code>session-widget-auto-&lt;browser&gt;-&lt;number&gt;-&lt;weekday&gt;.json</code>
+    (browser <code>chrome</code>, <code>edge</code> or <code>firefox</code>,
+    number 1 for Monday to 7 for Sunday, the weekday in the language of the
+    extension). The file of a weekday is overwritten a week later. The extension
+    then removes the entry from the browser's download list; the file stays.</p>
+    <p>When you switch it on, the browser asks for the <code>downloads</code>
+    permission. If you decline, the setting stays off. When you switch it off, the
+    extension gives the permission back. If you take the permission away in the
+    browser's settings, the file copy switches off. Without a valid Premium license
+    no file is written.</p>
+    <p>If Chrome or Edge is set to ask where to save each download, it also asks
+    for each file copy; the file is then where you save it. In Firefox no dialog
+    appears for the file copy. If the language of the extension changes, files
+    with new names are created and the old ones stay. Two profiles of the same
+    browser write the same file names and overwrite each other.</p>
+    <ul>
+      <li>Legal basis: Art. 6(1)(b) GDPR</li>
+      <li>Retention: Until the file is overwritten a week later or until you
+      delete it; uninstalling the extension does not delete the files</li>
+      <li>External transmission: None</li>
+    </ul>
+
+    <h3>4.5 Automatic saving</h3>
+    <p><strong>Recovery snapshot:</strong> While the option "Save tabs when a
+    window is closed" is switched on, the extension stores the tabs of all open
+    normal, non-private windows locally every 5 minutes as a recovery snapshot.
+    For each tab it stores the address, title, tab group and embedded site icon
+    as well as whether the tab is pinned or active, together with the time of the
+    save. Each save replaces the previous one.</p>
+    <p>The snapshot serves one purpose only: the windows still open when the
+    browser exits or crashes are saved at the next start as "Browser closed", in
+    the free version as one entry per window, with Premium as one combined entry.
+    For this the snapshot is kept until the next start, with no time limit. At the
+    start the extension evaluates it and then always deletes it, even if no
+    session results from it. It also deletes it when you switch the option off.
+    It is likewise deleted when you uninstall the extension.</p>
+    <p>The snapshot cannot be restored directly. It is never part of a backup or
+    export and is not transmitted to external servers. The session created from
+    it, however, is a normal session: you can restore and export it, and it is
+    part of your backups.</p>
+    <p><strong>Save on window close (optional, off by default):</strong> When the
+    option is on, the extension saves a closed normal, non-private window with at
+    least 2 tabs with an http or https address locally as the session "Window
+    closed". Windows that Focus Mode closes itself are not saved.</p>
+    <p><strong>Interval auto-save (optional, off by default):</strong> Every 15,
+    30, 60 or 120 minutes the extension saves the tabs as a session, in the free
+    version the last active non-private window, with Premium all normal,
+    non-private windows in one entry.</p>
+    <p><strong>"Window replaced":</strong> When you let a restore of a session with
+    several windows replace the current window, the extension first saves that
+    window's tabs as the automatic entry "Window replaced". A private window is
+    not replaced.</p>
+    <p>For the automatic sessions you set in the settings how many entries are
+    kept (on window close 10 by default, at the interval 3 by default). When the
+    limit is reached, the extension automatically deletes the oldest unlocked
+    entry of the same kind. Locked sessions are never deleted automatically.</p>
+    <ul>
+      <li>Legal basis: Art. 6(1)(b) GDPR</li>
+      <li>Retention: Until automatic deletion, until you delete the session or
+      until you uninstall the extension</li>
+      <li>Retention of the recovery snapshot: Until the next save, at most until
+      the next browser start, until you switch the option off or until you
+      uninstall the extension</li>
+      <li>External transmission: None</li>
+    </ul>
+
+    <h3>4.6 Window cache</h3>
+    <p>So that a closed window can still be saved after the browser has stopped
+    the extension's background process in the meantime, the extension keeps the
+    titles and addresses of the tabs of the open normal windows (with tab groups,
+    embedded site icons and whether a tab is pinned or active) in the browser's
+    session storage (<code>storage.session</code>). This happens regardless of
+    whether save on window close is switched on. Private windows and popup
+    windows appear there only as empty entries with window type and private flag,
+    without addresses or titles. A window's entry is removed as soon as the window
+    closes. The session storage also holds the IDs of the windows Focus Mode
+    closed itself (at most 200), so that no "Window closed" entry is created for
+    them. The session storage is cleared when the browser exits or when the
+    extension is updated or reloaded. The cache is never part of a backup or
+    export.</p>
+    <p>The extension also keeps the last opened side panel tab in the session
+    storage. This entry contains no browsing data.</p>
+    <ul>
+      <li>Legal basis: Art. 6(1)(b) GDPR</li>
+      <li>Retention: Until the browser exits</li>
+      <li>External transmission: None</li>
+    </ul>
+
+    <h3>4.7 Private windows (incognito)</h3>
+    <p>Session Widget stores no data from private windows (Firefox) or incognito
+    windows (Chrome, Edge), also when you have allowed the extension there. This
+    applies to every path: saving the current window or all windows, the keyboard
+    shortcut, adding to the Reading List, Focus Mode, the automatic saves, the
+    recovery snapshot and therefore also backups.</p>
+    <p>The extension refuses a save in a private window and shows a notice; after
+    the keyboard shortcut the extension's icon shows "!" on that tab for one
+    minute. When several windows are saved, private windows are left out. Focus
+    Mode does not capture, close or save private windows. In the window cache
+    private windows appear only as empty entries (section 4.6).</p>
+    <p>On import the extension takes over no windows and tabs that are marked as
+    private in the file. Sessions saved before version 1.2.0, for example in a
+    Session Depot backup file, carry no such mark; they are taken over as they are
+    in the file.</p>
+
+    <h3>4.8 Reading List: snooze, reminder and notes</h3>
+    <p><strong>Snooze (Premium):</strong> You can put a Reading List item aside
+    until a chosen time. For this, the extension stores the time in the item
+    (<code>snoozedUntil</code>). A background check (every 5 minutes and at the
+    earliest end of a snooze) marks due items with the time they came back
+    (<code>resurfacedAt</code>); opening the item or "Dismiss" clears this
+    marker. Due items also come back without Premium. A number on the extension's
+    toolbar icon shows the number of due items.</p>
+    <p><strong>Reminder (Premium, optional, off by default):</strong> With the
+    setting "Notify me when snoozed items are due again" the browser asks for the
+    <code>notifications</code> permission. If you decline, the setting stays off.
+    When you switch it off, the extension gives the permission back. When the
+    reminder is on and items become due, the extension shows one system
+    notification titled "Session Widget: Reading List" with only the number of due
+    items, never titles, addresses or notes. An older notification is closed
+    first. In Chrome and Edge it is silent; in Firefox the system decides. A click
+    opens the Reading List in the "Session Manager". The browser and the operating
+    system show the notification on your device; the extension sends nothing. This
+    setting is never taken from a backup.</p>
+    <p><strong>Notes (Premium):</strong> You can store a note of up to 500
+    characters on each item. Notes from an import are kept and stay visible, also
+    without Premium.</p>
+    <p>The mark that names the workspaces whose sessions hold the same address is
+    computed when the list is shown and is not stored. Removed items are held by
+    the open page for 15 seconds for "Undo"; they are not stored for this.</p>
+    <ul>
+      <li>Legal basis: Art. 6(1)(b) GDPR</li>
+      <li>Retention: Until you remove the item or uninstall the extension</li>
+      <li>External transmission: None</li>
+    </ul>
+
+    <h3>4.9 Restoring</h3>
+    <p><strong>Without loading:</strong> The setting "Restoring sessions"
+    determines whether all tabs load at once when a session is restored or only
+    when clicked (default). The active tab of each window and pinned tabs always
+    load at once. With loading on click, in Chrome and Edge every other tab first
+    opens a local page of the extension that carries the target address and the
+    page title in its own address. This page makes no network request itself and
+    opens the real web page only when you show the tab. If the tab stays in the
+    background, the page unloads its own tab. In private windows the tabs load at
+    once in Chrome and Edge. In Firefox the tabs are ordinary tabs started
+    unloaded. In every case the target address then exists in the open browser
+    tab, as with any other open tab. The real address is always what is saved,
+    never the address of the local page.</p>
+    <p><strong>Open at browser start (Premium):</strong> You can choose a session
+    that opens in new windows when the browser starts, after the browser has
+    reopened its own tabs; tabs that are already open are not opened a second
+    time. Only which session this is gets stored (in the settings).</p>
+    <p><strong>Hibernate tabs (Chrome and Edge only, Premium):</strong> This
+    feature uses <code>tabs.discard()</code> to unload the open tabs of a session
+    from memory without closing them. No data is transmitted. Tab content reloads
+    when revisited.</p>
+
+    <h3>4.10 Import</h3>
+    <p>You can import Session Widget and Session Depot backup files in whole or in
+    part and choose whether to merge or replace. With Premium you can also import
+    sessions from OneTab (.txt), Tab Session Manager (.json) and Session Buddy
+    (.json) files; a preview first shows what will be taken over. The chosen file
+    is read and evaluated locally in the browser; nothing is uploaded. Only tabs
+    with http or https addresses are taken over. Fixed limits apply to every file
+    (64 MB, 10,000 sessions, 100,000 tabs, 10,000 Reading List items, 1,000
+    workspaces). License data is never imported. The settings for the file copy
+    (section 4.4) and the reminder (section 4.8) are never taken over, because
+    only a click in the settings can grant their permissions.</p>
+    <ul>
+      <li>Legal basis: Art. 6(1)(b) GDPR</li>
+      <li>External transmission: None</li>
+    </ul>
+
+    <h3>4.11 Focus Mode (Premium)</h3>
+    <p>On activation the extension stores the tabs of the open normal, non-private
+    windows (address, title, tab group, embedded site icon, pinned or active) with
+    the window IDs, the selected workspace and the time locally in
+    <code>storage.local</code>. It then opens the selected sessions of the
+    workspace in new windows and closes the other non-private windows. On exit it
+    opens the stored tabs again and saves the Focus Mode windows, depending on the
+    setting "Focus Mode: on exit", as new sessions or into the existing sessions.
+    A session that is locked or was changed during Focus Mode is not overwritten;
+    the window is saved as a new session instead, and a notice names it until you
+    dismiss it. The Focus Mode state is never part of a backup.</p>
+    <ul>
+      <li>Legal basis: Art. 6(1)(b) GDPR</li>
+      <li>Retention: Until Focus Mode is exited, also across a browser restart</li>
+      <li>External transmission: None</li>
+    </ul>
+
+    <h3>4.12 Notices in the extension</h3>
+    <p><strong>Backup reminder:</strong> If no backup file was made for 7, 14
+    (default) or 30 days, the extension shows a notice; the reminder can be
+    switched off. For this it stores the time of the last backup file and of the
+    last "Later".</p>
+    <p><strong>Data check after an update:</strong> When the extension is updated,
+    it counts sessions, windows, tabs, workspaces, assignments, Reading List
+    items, snoozed items and auto-backups before and after the migration and
+    compares the numbers. Only the result of the last check is stored; the check
+    restores nothing and deletes nothing.</p>
+    <p><strong>Storage warning:</strong> The extension stores the kind and time of
+    the last storage problem in order to point it out. Clean-up suggestions delete
+    only after your confirmation.</p>
+    <ul>
+      <li>Legal basis: Art. 6(1)(b) GDPR</li>
+      <li>External transmission: None</li>
+    </ul>
+
+    <h2>5. Extension Permissions</h2>
+    <p>Session Widget requests the following browser permissions at install:</p>
+    <ul>
+      <li><strong>tabs:</strong> Read the address, title and site icon address of
+      open tabs (for a tab that is still loading, also the target address the
+      browser reports) for session saving and to determine which tabs "Hibernate
+      tabs" unloads and Focus Mode closes. Besides your actions, the automatic
+      functions also use this permission: the recovery snapshot, the interval
+      auto-save and the window cache (sections 4.5 and 4.6). The extension reads
+      no page content.</li>
+      <li><strong>storage:</strong> Local storage of all extension data
+      (<code>storage.local</code>) and of the window cache and the last opened
+      side panel tab (<code>storage.session</code>).</li>
+      <li><strong>alarms:</strong> Scheduled runs of the interval auto-save, the
+      recovery snapshot (only while save on window close is switched on), the
+      check of the Reading List for due items, the daily auto-backup, opening the
+      session at browser start and removing the "!" notice after one minute
+      (section 4.7).</li>
+      <li><strong>tabGroups:</strong> Reading and writing tab groups to preserve
+      groups when saving and restoring sessions.</li>
+      <li><strong>sidePanel (Chrome and Edge only):</strong> Display of the side
+      panel. In Firefox the sidebar is provided through the manifest entry
+      <code>sidebar_action</code>, without a permission of its own.</li>
+      <li><strong>favicon (Chrome and Edge only):</strong> Display of the locally
+      cached site icon in previews and on the local page of tabs that have not
+      loaded yet (section 4.9). Reads the local browser cache only; no network
+      requests are made to the saved websites.</li>
+      <li><strong>unlimitedStorage (Chrome and Edge only):</strong> Lifts the 10 MB
+      limit of the extension's local storage, so that a large session library is
+      not refused. No data leaves the device because of it. Firefox has no such
+      limit; there the extension does not request the permission.</li>
+    </ul>
+    <p>Optional permissions, which the browser asks for only when you switch on
+    the related setting, and which are given back when you switch it off:</p>
+    <ul>
+      <li><strong>downloads (optional):</strong> Only for the file copy of the daily
+      auto-backup (section 4.4). While it is granted, Firefox also saves the
+      backup file through this interface (section 4.3).</li>
+      <li><strong>notifications (optional):</strong> Only for the reminder of due
+      Reading List items (section 4.8).</li>
+    </ul>
+    <p>Chrome and Edge keep listing an optional permission that was given back as
+    granted in the extension's details; this does not mean that it is used.</p>
+    <p>The extension has <strong>no host permission</strong> and therefore no
+    access to the content of websites. The license check (section 4.2) is allowed
+    by the Content Security Policy alone. Also not requested are, among others,
+    history, bookmarks, cookies, <code>webRequest</code>, <code>scripting</code>
+    and content scripts.</p>
+    <p><strong>commands:</strong> Keyboard shortcuts (manifest entry, not a
+    permission of its own). No keys are preset; you assign them on the browser's
+    shortcut page, which "Configure shortcuts" in the settings opens.</p>
+
+    <h2>6. Third-Party Disclosure</h2>
+    <p>Personal data is disclosed to third parties <strong>exclusively</strong>
+    through the license check via the Gumroad API (see section 4.2). No further
+    disclosure takes place.</p>
+    <p>The following links open in a new tab only when you click them. Their
+    addresses are fixed; the extension appends no data or identifier, and the
+    browser sends no referrer. Nothing is loaded before the click. The privacy
+    policy of the site's provider applies to the visit.</p>
+    <ul>
+      <li><strong>"Buy Premium on Gumroad" and "Unlock Premium":</strong> open the
+      Session Widget Premium page on Gumroad. The purchase takes place on the
+      Gumroad website; Gumroad's privacy policy applies
+      (<a href="https://gumroad.com/privacy" target="_blank" rel="noopener noreferrer">gumroad.com/privacy</a>).
+      Gumroad handles the sale as merchant of record (source: Gumroad Terms of
+      Service, "Last Updated Date: December 15, 2026").</li>
+      <li><strong>"Support development on Ko-fi"</strong> (in the side panel and
+      in the "Session Manager"): opens the rheysoft page on Ko-fi.</li>
+      <li><strong>"More from rheysoft"</strong> (in the "About" area of the
+      settings): opens the Radio Widget page in the add-on store of the browser
+      you use (Firefox Add-ons, Microsoft Edge Add-ons or Chrome Web Store). The
+      extension does not check which extensions are installed for this.</li>
+      <li><strong>"Privacy policy" and "Imprint"</strong> (in the "About" area):
+      open this page and the legal notice on rheysoft.com. The
+      <a href="/privacy.html">website privacy policy</a> applies to the
+      website.</li>
+      <li><strong>"rheysoft@gmail.com"</strong> (in the "About" area): opens the
+      email program set up on your device with this recipient address. The
+      extension sends nothing itself and adds no subject, no text and no other
+      data such as the version number or sessions.</li>
+    </ul>
+
+    <h2>7. Deleting Data and Uninstalling</h2>
+    <p>You delete sessions, single tabs, Reading List items and workspaces directly
+    in the extension, for example with "Delete" in the "Session Manager". You
+    remove the license key in the settings with "Remove license key"; the record
+    of the keys activated on this device stays until you uninstall (section 4.2).
+    The session storage is cleared when the browser exits.</p>
+    <p>When you uninstall the extension, the browser deletes all of its storage,
+    that is all data named in section 3 that is kept in browser storage, including
+    the auto-backups and the license data. Files you saved and the file copies in
+    the folder "Session Widget" stay until you delete them yourself.</p>
+    <p>You can take back the optional permissions and, in Firefox, the consent to
+    the license check at any time in the browser's extension settings.</p>
+
+    <h2>8. Your Rights</h2>
+    <p>You have the following rights under GDPR:</p>
+    <div class="rights-grid">
+      <div>
+        <strong>Right of access</strong><br />
+        <span class="rights-ref">Art. 15 GDPR</span>
+      </div>
+      <div>
+        <strong>Right to rectification</strong><br />
+        <span class="rights-ref">Art. 16 GDPR</span>
+      </div>
+      <div>
+        <strong>Right to erasure</strong><br />
+        <span class="rights-ref">Art. 17 GDPR</span>
+      </div>
+      <div>
+        <strong>Restriction of processing</strong><br />
+        <span class="rights-ref">Art. 18 GDPR</span>
+      </div>
+      <div>
+        <strong>Data portability</strong><br />
+        <span class="rights-ref">Art. 20 GDPR</span>
+      </div>
+      <div>
+        <strong>Right to object</strong><br />
+        <span class="rights-ref">Art. 21 GDPR</span>
+      </div>
+    </div>
+    <p>Since session data is stored exclusively on your device, you can view,
+    edit, take along as a file or delete it at any time yourself (sections 4.3 and
+    7). rheysoft receives none of this data through the extension.</p>
+    <p>For inquiries about processing for the license check, contact:
+    <a href="mailto:rheysoft@gmail.com">rheysoft@gmail.com</a></p>
+
+    <h2>9. Right to Lodge a Complaint</h2>
+    <p>You have the right to lodge a complaint with a supervisory authority.
+    The competent supervisory authority for the controller is:</p>
+    <p>
+      Sächsische Datenschutz- und Transparenzbeauftragte<br />
+      Postfach 11 01 32, 01330 Dresden, Germany<br />
+      <a href="https://www.datenschutz.sachsen.de" target="_blank" rel="noopener noreferrer">www.datenschutz.sachsen.de</a>
+    </p>
+    <p>You may also contact the supervisory authority of your habitual residence or place of work.</p>
+
+    <h2>10. Changes to This Policy</h2>
+    <p>This Privacy Policy may be updated for material changes to the extension
+    (e.g. new features involving data access). The date of the last update is
+    shown above. We recommend checking this page periodically.</p>
+  </section>
+
+</main>
+
+<footer>
+  <p>
+    <a href="/impressum.html">Impressum</a><span class="sep" aria-hidden="true">|</span><a href="/datenschutz.html">Datenschutz</a><span class="sep" aria-hidden="true">|</span><a href="/privacy.html">Privacy Policy</a>
+  </p>
+  <p>
+    Produkt-Datenschutzerklärungen: <a href="/privacy_radio-widget_en.html">Radio Widget</a><span class="sep" aria-hidden="true">|</span><a href="/privacy-session-depot.html">Session Depot</a><span class="sep" aria-hidden="true">|</span><a href="/privacy-session-widget.html">Session Widget</a>
+  </p>
+  <p>© 2026 rheysoft UG (haftungsbeschränkt) | Alle Rechte vorbehalten</p>
+</footer>
+
+</body>
+</html>
