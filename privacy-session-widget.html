@@ -754,8 +754,10 @@
     bestimmen, welche Tabs "Tabs entladen" entlädt und der Fokusmodus schließt.
     Neben Ihren Aktionen nutzen auch die automatischen Funktionen diese
     Berechtigung: der Wiederherstellungs-Snapshot, das Speichern im Intervall und
-    der Fenster-Zwischenspeicher (Abschnitte 4.5 und 4.6). Die Extension liest
-    keine Seiteninhalte.</li>
+    der Fenster-Zwischenspeicher (Abschnitte 4.5 und 4.6). Ab Version 1.2.2 nutzt
+    auch die Start-Session diese Berechtigung, um die offenen Tabs mit der Session
+    zu vergleichen und zu ersetzen (Abschnitt 4.9). Die Extension liest keine
+    Seiteninhalte.</li>
     <li><strong>storage:</strong> Lokale Speicherung aller Extension-Daten
     (<code>storage.local</code>) sowie des Fenster-Zwischenspeichers und des
     zuletzt geöffneten Reiters der Seitenleiste (<code>storage.session</code>).</li>
@@ -1487,8 +1489,10 @@
       browser reports) for session saving and to determine which tabs "Hibernate
       tabs" unloads and Focus Mode closes. Besides your actions, the automatic
       functions also use this permission: the recovery snapshot, the interval
-      auto-save and the window cache (sections 4.5 and 4.6). The extension reads
-      no page content.</li>
+      auto-save and the window cache (sections 4.5 and 4.6). From version 1.2.2 on,
+      the start session also uses this permission to compare the open tabs with
+      the session and to replace them (section 4.9). The extension reads no page
+      content.</li>
       <li><strong>storage:</strong> Local storage of all extension data
       (<code>storage.local</code>) and of the window cache and the last opened
       side panel tab (<code>storage.session</code>).</li>
