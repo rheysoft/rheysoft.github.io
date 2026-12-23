@@ -144,7 +144,7 @@
   Person haben.</p>
 
   <div class="meta-box">
-    <strong>Stand:</strong> 22.12.2026 |
+    <strong>Stand:</strong> 23.12.2026 |
     <strong>Geltungsbereich:</strong> Session Widget, Version 1.2.0 und später,
     bis zu einer Änderung dieser Datenschutzerklärung
   </div>
@@ -330,7 +330,8 @@
         <td>Tab-Titel, Tab-Adressen, Tab-Gruppen (Name und Farbe), eingebettete
         Seitensymbole und die Angabe, ob ein Tab angeheftet oder aktiv ist, der
         offenen normalen Fenster; Fenstertyp und Privat-Kennzeichen; IDs der
-        Fenster, die der Fokusmodus selbst geschlossen hat (Abschnitt 4.6)</td>
+        Fenster, die der Fokusmodus oder die Start-Session selbst geschlossen
+        hat (Abschnitt 4.6)</td>
         <td>Sitzungsspeicher des Browsers, beim Beenden geleert</td>
         <td><span class="tag local">Nur lokal</span></td>
       </tr>
@@ -549,7 +550,8 @@
   aus):</strong> Ist die Option eingeschaltet, speichert die Extension ein
   geschlossenes normales, nicht privates Fenster mit mindestens 2 Tabs mit http-
   oder https-Adresse lokal als Session "Fenster geschlossen". Fenster, die der
-  Fokusmodus selbst schließt, werden dabei nicht gespeichert.</p>
+  Fokusmodus oder die Start-Session selbst schließt, werden dabei nicht
+  gespeichert.</p>
   <p><strong>Speichern im Intervall (optional, standardmäßig aus):</strong> Die
   Extension speichert alle 15, 30, 60 oder 120 Minuten die Tabs als Session, in
   der kostenlosen Version das zuletzt aktive nicht private Fenster, mit Premium
@@ -557,7 +559,13 @@
   <p><strong>"Fenster ersetzt":</strong> Wenn Sie beim Wiederherstellen einer
   Session mit mehreren Fenstern das aktuelle Fenster ersetzen lassen, speichert
   die Extension dessen Tabs vorher als automatischen Eintrag "Fenster ersetzt".
-  Ein privates Fenster wird nicht ersetzt.</p>
+  Ein privates Fenster wird nicht ersetzt. Ab Version 1.2.2 ersetzt auch die
+  Start-Session (Premium, Abschnitt 4.9) offene Fenster. Ist darunter eine
+  Webseite, die nicht zur Start-Session gehört, speichert die Extension vorher
+  die Tabs aller ersetzten Fenster als einen gemeinsamen Eintrag "Fenster
+  ersetzt". Das entfällt, wenn der neueste Eintrag dieser Art schon dieselben
+  Seiten enthält. Beides geschieht unabhängig davon, ob das Speichern beim
+  Schließen eingeschaltet ist.</p>
   <p>Für die automatischen Sessions legen Sie in den Einstellungen fest, wie viele
   Einträge aufbewahrt werden (beim Schließen von Fenstern standardmäßig 10, im
   Intervall standardmäßig 3). Ist die Grenze erreicht, löscht die Extension
@@ -583,11 +591,11 @@
   eingeschaltet ist. Private Fenster und Popup-Fenster erscheinen dort nur als
   leere Einträge mit Fenstertyp und Privat-Kennzeichen, ohne Adressen oder Titel.
   Der Eintrag eines Fensters wird entfernt, sobald es geschlossen wird. Dort
-  stehen außerdem die IDs der Fenster, die der Fokusmodus selbst geschlossen hat
-  (höchstens 200), damit für sie kein Eintrag "Fenster geschlossen" entsteht. Der
-  Sitzungsspeicher wird geleert, wenn der Browser beendet oder die Extension
-  aktualisiert oder neu geladen wird. Der Zwischenspeicher ist nie Teil eines
-  Backups oder Exports.</p>
+  stehen außerdem die IDs der Fenster, die der Fokusmodus oder die Start-Session
+  selbst geschlossen hat (höchstens 200), damit für sie kein Eintrag "Fenster
+  geschlossen" entsteht. Der Sitzungsspeicher wird geleert, wenn der Browser
+  beendet oder die Extension aktualisiert oder neu geladen wird. Der
+  Zwischenspeicher ist nie Teil eines Backups oder Exports.</p>
   <p>Im Sitzungsspeicher legt die Extension außerdem den zuletzt geöffneten
   Reiter der Seitenleiste ab. Dieser Eintrag enthält keine Browsing-Daten.</p>
   <ul>
@@ -663,11 +671,18 @@
   Zieladresse danach im geöffneten Tab des Browsers vorhanden, wie bei jedem
   anderen geöffneten Tab. Gespeichert wird immer die eigentliche Adresse, nie die
   Adresse der lokalen Seite.</p>
-  <p><strong>Beim Browserstart öffnen (Premium):</strong> Sie können eine Session
-  wählen, die sich beim Browserstart in neuen Fenstern öffnet, nachdem der
-  Browser seine eigenen Tabs wieder geöffnet hat; Tabs, die schon offen sind,
-  werden nicht ein zweites Mal geöffnet. Gespeichert wird nur, welche Session das
-  ist (in den Einstellungen).</p>
+  <p><strong>Beim Browserstart öffnen (Premium):</strong> Sie können eine
+  Session wählen, die sich beim Browserstart öffnet (Start-Session). Ab Version
+  1.2.2 ersetzt die Start-Session alle Tabs, die der Browser beim Start öffnet.
+  Das gilt auch für angeheftete Tabs, Gruppen und Fenster aus der zuletzt
+  geschlossenen Browsersitzung und für Links, die den Browser starten. Dafür
+  vergleicht die Extension die Adressen der offenen Tabs lokal mit der
+  Start-Session. Sind genau die Tabs der Start-Session schon offen, ändert sich
+  nichts. Gespeichert wird in den Einstellungen, welche Session gewählt ist, und
+  gegebenenfalls der Eintrag "Fenster ersetzt" (Abschnitt 4.5). Private Fenster
+  werden nicht berücksichtigt. In früheren Versionen öffnet sich die Session in
+  neuen Fenstern, und schon offene Tabs werden nicht ein zweites Mal
+  geöffnet.</p>
   <p><strong>Tabs entladen (nur Chrome und Edge, Premium):</strong> Die Funktion
   nutzt <code>tabs.discard()</code>, um die offenen Tabs einer Session aus dem
   Arbeitsspeicher zu entladen, ohne sie zu schließen. Dabei werden keine Daten
@@ -904,7 +919,7 @@
     extension and what rights you have as a data subject.</p>
 
     <div class="meta-box">
-      Effective 2026-12-22 | Last updated December 2026 |
+      Effective 2026-12-23 | Last updated December 2026 |
       <strong>Scope:</strong> Session Widget, version 1.2.0 and later, until this
       policy is changed
     </div>
@@ -1082,8 +1097,8 @@
           <code class="key">focusClosedWindows</code></td>
           <td>Tab titles, tab addresses, tab groups (name and color), embedded
           site icons and whether a tab is pinned or active, of the open normal
-          windows; window type and private flag; IDs of the windows Focus Mode
-          closed itself (section 4.6)</td>
+          windows; window type and private flag; IDs of the windows that Focus
+          Mode or the start session closed itself (section 4.6)</td>
           <td>Browser session storage, cleared on exit</td>
           <td><span class="tag local">Local only</span></td>
         </tr>
@@ -1284,18 +1299,24 @@
     export and is not transmitted to external servers. The session created from
     it, however, is a normal session: you can restore and export it, and it is
     part of your backups.</p>
-    <p><strong>Save on window close (optional, off by default):</strong> When the
-    option is on, the extension saves a closed normal, non-private window with at
-    least 2 tabs with an http or https address locally as the session "Window
-    closed". Windows that Focus Mode closes itself are not saved.</p>
+    <p><strong>Save on window close (optional, off by default):</strong> When
+    the option is on, the extension saves a closed normal, non-private window
+    with at least 2 tabs with an http or https address locally as the session
+    "Window closed". Windows that Focus Mode or the start session closes itself
+    are not saved.</p>
     <p><strong>Interval auto-save (optional, off by default):</strong> Every 15,
     30, 60 or 120 minutes the extension saves the tabs as a session, in the free
     version the last active non-private window, with Premium all normal,
     non-private windows in one entry.</p>
-    <p><strong>"Window replaced":</strong> When you let a restore of a session with
-    several windows replace the current window, the extension first saves that
-    window's tabs as the automatic entry "Window replaced". A private window is
-    not replaced.</p>
+    <p><strong>"Window replaced":</strong> When you let a restore of a session
+    with several windows replace the current window, the extension first saves
+    that window's tabs as the automatic entry "Window replaced". A private
+    window is not replaced. From version 1.2.2 on, the start session (Premium,
+    section 4.9) also replaces open windows. If they hold a web page that is not
+    part of the start session, the extension first saves the tabs of all
+    replaced windows as one entry "Window replaced". This is skipped when the
+    newest entry of this kind already holds the same pages. Both happen whether
+    or not save on window close is switched on.</p>
     <p>For the automatic sessions you set in the settings how many entries are
     kept (on window close 10 by default, at the interval 3 by default). When the
     limit is reached, the extension automatically deletes the oldest unlocked
@@ -1319,11 +1340,11 @@
     whether save on window close is switched on. Private windows and popup
     windows appear there only as empty entries with window type and private flag,
     without addresses or titles. A window's entry is removed as soon as the window
-    closes. The session storage also holds the IDs of the windows Focus Mode
-    closed itself (at most 200), so that no "Window closed" entry is created for
-    them. The session storage is cleared when the browser exits or when the
-    extension is updated or reloaded. The cache is never part of a backup or
-    export.</p>
+    closes. The session storage also holds the IDs of the windows that Focus
+    Mode or the start session closed itself (at most 200), so that no "Window
+    closed" entry is created for them. The session storage is cleared when the
+    browser exits or when the extension is updated or reloaded. The cache is
+    never part of a backup or export.</p>
     <p>The extension also keeps the last opened side panel tab in the session
     storage. This entry contains no browsing data.</p>
     <ul>
@@ -1391,10 +1412,17 @@
     unloaded. In every case the target address then exists in the open browser
     tab, as with any other open tab. The real address is always what is saved,
     never the address of the local page.</p>
-    <p><strong>Open at browser start (Premium):</strong> You can choose a session
-    that opens in new windows when the browser starts, after the browser has
-    reopened its own tabs; tabs that are already open are not opened a second
-    time. Only which session this is gets stored (in the settings).</p>
+    <p><strong>Open at browser start (Premium):</strong> You can choose a
+    session that opens when the browser starts (start session). From version
+    1.2.2 on, the start session replaces all tabs the browser opens at its
+    start. This also applies to pinned tabs, groups and windows from the last
+    closed browser session and to links that start the browser. For this the
+    extension compares the addresses of the open tabs with the start session
+    locally. If exactly the tabs of the start session are already open, nothing
+    changes. The settings store which session is chosen, and where it applies
+    the entry "Window replaced" is stored (section 4.5). Private windows are not
+    taken into account. In earlier versions the session opens in new windows,
+    and tabs that are already open are not opened a second time.</p>
     <p><strong>Hibernate tabs (Chrome and Edge only, Premium):</strong> This
     feature uses <code>tabs.discard()</code> to unload the open tabs of a session
     from memory without closing them. No data is transmitted. Tab content reloads
